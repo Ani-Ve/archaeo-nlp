@@ -1,0 +1,16 @@
+{
+  "id": "rigveda_griffith:10:180",
+  "corpus_id": "rigveda_griffith",
+  "corpus_name": "Rig Veda",
+  "translator": "Ralph T.H. Griffith",
+  "year": 1896,
+  "title": "HYMN CLXXX. Indra.",
+  "book": 10,
+  "hymn": 180,
+  "section": "rv10180",
+  "text": "2 Like a dread wild beast roaming on the mountain thou hast approached us from the farthest distance\n3 Thou, mighty Indra, sprangest into being as strength for lovely lordship o’er the people",
+  "line_count": 2,
+  "char_count": 191,
+  "source_url": "https://www.sacred-texts.com/hin/rigveda/rv10180.htm",
+  "scraped_at": "2026-05-31T06:59:13.264909+00:00"
+}

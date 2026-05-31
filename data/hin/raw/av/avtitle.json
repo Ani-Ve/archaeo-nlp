@@ -1,0 +1,16 @@
+{
+  "id": "av:avtitle",
+  "corpus_id": "av",
+  "corpus_name": "The Hymns of the Atharvaveda",
+  "translator": null,
+  "year": null,
+  "title": "The Hymns of the Atharvaveda",
+  "book": null,
+  "hymn": null,
+  "section": "avtitle",
+  "text": "Hymns of the Atharva Veda\nby Ralph T.H. Griffith\nScanned, proofed and formatted , April 2007, by John Bruno Hare. This text is in the public domain because it was published prior to 1923",
+  "line_count": 3,
+  "char_count": 186,
+  "source_url": "https://www.sacred-texts.com/hin/av/avtitle.htm",
+  "scraped_at": "2026-05-31T07:34:24.968966+00:00"
+}

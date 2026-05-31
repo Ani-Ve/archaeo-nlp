@@ -1,0 +1,16 @@
+{
+  "id": "rigveda_griffith:1:172",
+  "corpus_id": "rigveda_griffith",
+  "corpus_name": "Rig Veda",
+  "translator": "Ralph T.H. Griffith",
+  "year": 1896,
+  "title": "HYMN CLXXII. Maruts.",
+  "book": 1,
+  "hymn": 172,
+  "section": "rv01172",
+  "text": "2 Far be from us, O Maruts, ye free givers, your impetuous shaft;\n3 O Bounteous Givers, touch ye not, O Maruts, Tṛṇskanda's folk;",
+  "line_count": 2,
+  "char_count": 129,
+  "source_url": "https://www.sacred-texts.com/hin/rigveda/rv01172.htm",
+  "scraped_at": "2026-05-31T06:48:19.014311+00:00"
+}

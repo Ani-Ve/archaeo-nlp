@@ -201,7 +201,6 @@ class HinduCorpusScraper:
                 extracted = extract_page_text(html, url)
                 if not extracted["text"]:
                     stats.skipped += 1
-                    done.add(url)
                     continue
                 record = {
                     "id": self._record_id(collection.id, slug),

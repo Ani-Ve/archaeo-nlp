@@ -1,0 +1,917 @@
+MASTER PLACE GLOSSARY
+Ancient / traditional names → modern names, with archaeological notes.
+Updated: 2026-05-31T16:07:46.189334+00:00
+Places mentioned in scraped passages: 93
+
+PART A — PLACES FOUND IN YOUR CORPUS TEXT
+------------------------------------------------------------------------
+========================================================================
+PLACE ID: andhra
+Ancient names: Andhra
+Modern name: Andhra Pradesh / Telangana
+Region: Andhra Pradesh | India
+Archaeology: Satavahana and Ikshvaku of Nagarjunakonda archaeology.
+Sites: Amaravati, Nagarjunakonda
+Dating: 3rd century BCE onward.
+========================================================================
+PLACE ID: ang
+Ancient names: Anga
+Modern name: Bhagalpur / Munger region, Bihar
+Region: Bihar | India
+Archaeology: Eastern Mahajanapada.
+Sites: Champa (tradition)
+Dating: Iron Age.
+========================================================================
+PLACE ID: asikni
+Ancient names: Asikni
+Modern name: Chenab River
+Region: Punjab | India / Pakistan
+Archaeology: Rigvedic eastern tributary of the Indus system.
+Sites: 
+Dating: Vedic period.
+========================================================================
+PLACE ID: assam_region
+Ancient names: Assam
+Modern name: Assam, India
+Region: Assam | India
+Archaeology: Ahom and earlier Kamakhya and Ambari urban archaeology.
+Sites: Ambari, Madan Kamdev
+Dating: Early historic–medieval.
+========================================================================
+PLACE ID: ayodhya
+Ancient names: Ayodhya
+Modern name: Ayodhya, Uttar Pradesh
+Region: Uttar Pradesh | India
+Archaeology: Ramayana capital; extensive multi-period excavation (Saketa layers).
+Sites: Ayodhya mound
+Dating: Early historic through medieval.
+========================================================================
+PLACE ID: bactria
+Ancient names: Bactria
+Modern name: Northern Afghanistan / Tajikistan
+Region: Central Asia | Afghanistan
+Archaeology: Greco-Bactrian and Kushan archaeology; Balkh ancient city.
+Sites: Balkh, Ai-Khanoum
+Dating: 2nd millennium BCE–Kushan.
+========================================================================
+PLACE ID: balhika
+Ancient names: Balhika
+Modern name: Balkh, Afghanistan (Bactria)
+Region: Afghanistan | Afghanistan
+Archaeology: Bactrian city with deep Bronze Age–Islamic strata.
+Sites: Balkh ancient city
+Dating: 2nd millennium BCE–medieval.
+========================================================================
+PLACE ID: bengal_region
+Ancient names: Bengal
+Modern name: West Bengal and Bangladesh
+Region: Bengal | India / Bangladesh
+Archaeology: Colonial and historic name cluster for Vanga.
+Sites: Mahasthan
+Dating: Early historic.
+========================================================================
+PLACE ID: burma_ancient
+Ancient names: Burma
+Modern name: Myanmar
+Region: Southeast Asia | Myanmar
+Archaeology: Suvarnabhumi traditions; Pagan and Pyu archaeology.
+Sites: Bagan, Sri Ksetra
+Dating: Pyu 2nd century BCE–9th century CE.
+========================================================================
+PLACE ID: ceylon
+Ancient names: Ceylon
+Modern name: Sri Lanka
+Region: Sri Lanka | Sri Lanka
+Archaeology: Ramayana and Buddhist chronicles; Anuradhapura archaeology.
+Sites: Anuradhapura, Sigiriya
+Dating: 3rd century BCE onward.
+========================================================================
+PLACE ID: chambal
+Ancient names: Chambal
+Modern name: Chambal River
+Region: Madhya Pradesh / Rajasthan | India
+Archaeology: Yamuna tributary; Mesolithic rock shelters and Rajput-era forts.
+Sites: Bhimlat, Chambal ravines surveys
+Dating: Multi-period.
+========================================================================
+PLACE ID: champa
+Ancient names: Champa
+Modern name: Bhagalpur region, Bihar (traditional Anga capital)
+Region: Bihar | India
+Archaeology: Capital of Anga; historic mound sites debated.
+Sites: Champa (tradition)
+Dating: Iron Age.
+========================================================================
+PLACE ID: chedi
+Ancient names: Chedi
+Modern name: Bundelkhand / Madhya Pradesh (traditional)
+Region: Madhya Pradesh | India
+Archaeology: Epic kingdom of Shishupala; mahajanapada in Buddhist lists.
+Sites: 
+Dating: Iron Age.
+========================================================================
+PLACE ID: chera
+Ancient names: Chera
+Modern name: Kerala / western Tamil Nadu
+Region: Kerala | India
+Archaeology: West-coast Sangam kingdom; spice trade ports.
+Sites: Muziris (Pattanam debates)
+Dating: Early historic trade.
+========================================================================
+PLACE ID: chola
+Ancient names: Chola
+Modern name: Tamil Nadu (Kaveri delta)
+Region: Tamil Nadu | India
+Archaeology: Major dynasty; temple urbanism and maritime trade archaeology.
+Sites: Tanjore, Gangaikonda Cholapuram
+Dating: Sangam through medieval Chola.
+========================================================================
+PLACE ID: dasharna
+Ancient names: Dasharna
+Modern name: Malwa / Narmada region (traditional)
+Region: Madhya Pradesh | India
+Archaeology: Epic kingdom on Narmada fringes.
+Sites: Ujjain region
+Dating: Epic.
+========================================================================
+PLACE ID: deccan
+Ancient names: Deccan
+Modern name: Deccan plateau, India
+Region: South India | India
+Archaeology: Broad region; diverse megalithic and early historic cultures.
+Sites: Brahmagiri, Hallur
+Dating: 1st millennium BCE onward.
+========================================================================
+PLACE ID: dwarka
+Ancient names: Dwarka
+Modern name: Dwarka, Gujarat
+Region: Gujarat | India
+Archaeology: Krishna's city; offshore and onshore archaeological investigations.
+Sites: Bet Dwarka, Dwarka temple mound
+Dating: Debate on 'historic Krishna' layer.
+========================================================================
+PLACE ID: gandaki
+Ancient names: Gandaki
+Modern name: Gandaki River, Nepal/India
+Region: Nepal / Bihar border | Nepal / India
+Archaeology: Major Himalayan tributary; saligram stones and pilgrimage archaeology.
+Sites: Muktinath corridor
+Dating: Historic pilgrimage landscape.
+========================================================================
+PLACE ID: gandhara
+Ancient names: Gandhara
+Modern name: Peshawar Valley and northwest Pakistan / eastern Afghanistan
+Region: Khyber Pakhtunkhwa, Pakistan | Pakistan / Afghanistan
+Archaeology: Crossroads of South and Central Asia; Rigvedic hymns and later Buddhist art flourished here.
+Sites: Taxila, Charsadda (Pushkalavati), Butkara Stupa (Swat)
+Dating: Iron Age through Kushan period (c. 6th century BCE–5th century CE peak for Buddhist material).
+========================================================================
+PLACE ID: ganges
+Ancient names: Ganga
+Modern name: Ganges (Ganga) River
+Region: Northern and eastern India | India / Bangladesh
+Archaeology: Major ritual and settlement corridor since the 1st millennium BCE; early urban centers appear along tributaries in the Gangetic plain.
+Sites: Kaushambi, Rajghat (Varanasi), Sarnath, Chirand
+Dating: Second urbanization of the Gangetic plain c. 600–300 BCE; Vedic texts reference gradual opening of the eastern plains.
+========================================================================
+PLACE ID: girivraja
+Ancient names: Girivraja
+Modern name: Rajgir, Bihar
+Region: Bihar | India
+Archaeology: Alternate name for Rajagriha; cyclopean walls and monasteries.
+Sites: Rajgir
+Dating: 6th century BCE.
+========================================================================
+PLACE ID: godavari
+Ancient names: Godavari
+Modern name: Godavari River
+Region: Maharashtra / Telangana / Andhra Pradesh | India
+Archaeology: Major Deccan river; Buddhist and Hindu sacred sites along course.
+Sites: Paithan (ancient Pratishthana), Nasik (Panchavati tradition)
+Dating: Early historic through Satavahana.
+========================================================================
+PLACE ID: gokula
+Ancient names: Gokula
+Modern name: Gokul / Mathura district, Uttar Pradesh
+Region: Uttar Pradesh | India
+Archaeology: Krishna youth traditions; part of Braj archaeology cluster.
+Sites: Mathura region
+Dating: Medieval pilgrimage landscape.
+========================================================================
+PLACE ID: gomati_rigvedic
+Ancient names: Gomati
+Modern name: Gomal River (Afghanistan/Pakistan)
+Region: Afghanistan borderlands | Afghanistan / Pakistan
+Archaeology: Not the Uttar Pradesh Gomati; northwest tributary system.
+Sites: 
+Dating: Vedic northwest.
+========================================================================
+PLACE ID: hastinapura
+Ancient names: Hastinapura
+Modern name: Hastinapur, Uttar Pradesh
+Region: Uttar Pradesh | India
+Archaeology: Traditional Kuru capital in Mahabharata; excavations show long occupation.
+Sites: Hastinapur mound
+Dating: Iron Age–early historic.
+========================================================================
+PLACE ID: himalaya
+Ancient names: Himalaya
+Modern name: Himalaya mountain range
+Region: South Asia | Nepal / India / Bhutan / Tibet
+Archaeology: Vedic 'abode of snow' framing the northern ritual geography; high-altitude transhumance archaeology in foothills.
+Sites: Uttarakhand rock shelters, Mustang caves, Burzahom (Kashmir)
+Dating: Holocene occupation from Mesolithic; Burzahom Neolithic c. 3000–1000 BCE.
+========================================================================
+PLACE ID: indraprastha
+Ancient names: Indraprastha
+Modern name: Delhi (Purana Qila / Old Delhi tradition)
+Region: Delhi | India
+Archaeology: Pandava capital in Mahabharata; identified with Purana Qila excavations.
+Sites: Purana Qila
+Dating: Early historic.
+========================================================================
+PLACE ID: indus
+Ancient names: Sindhu
+Modern name: Indus River
+Region: Pakistan (Punjab and Sindh) | Pakistan
+Archaeology: Namesake of the Indus (Harappan) Civilization; Rigvedic 'Sindhu' refers to the river and sometimes the surrounding peoples.
+Sites: Mohenjo-daro, Harappa, Chanhu-daro, Dholavira
+Dating: Mature Harappan ~2600–1900 BCE; Vedic texts post-date collapse of many Indus cities.
+========================================================================
+PLACE ID: kailasa
+Ancient names: Kailasa
+Modern name: Mount Kailash, Tibet
+Region: Himalaya | China (Tibet)
+Archaeology: Sacred peak; archaeological focus on surrounding monasteries rather than summit.
+Sites: Darchen
+Dating: Historic pilgrimage.
+========================================================================
+PLACE ID: kalinga
+Ancient names: Kalinga
+Modern name: Odisha
+Region: Odisha | India
+Archaeology: Ashokan war; rock edicts; early historic urbanism.
+Sites: Sisupalgarh
+Dating: 3rd century BCE Ashoka.
+========================================================================
+PLACE ID: kamboja
+Ancient names: Kamboja
+Modern name: Eastern Afghanistan / northwest Pakistan (traditional)
+Region: Gandhara frontier | Afghanistan / Pakistan
+Archaeology: Northwest frontier mahajanapada in Buddhist lists; horse-trade polity in texts.
+Sites: Taxila region
+Dating: 6th century BCE–CE historic.
+========================================================================
+PLACE ID: kampilya
+Ancient names: Kampilya
+Modern name: Kampil, Uttar Pradesh
+Region: Uttar Pradesh | India
+Archaeology: Traditional South Panchala capital.
+Sites: Kampilya mound
+Dating: Iron Age.
+========================================================================
+PLACE ID: kapilavastu
+Ancient names: Kapilavastu
+Modern name: Kapilvastu district (Nepal/India border)
+Region: Nepal / Uttar Pradesh | Nepal / India
+Archaeology: Buddha's childhood city; contested Tilaurakot vs Piprahwa excavations.
+Sites: Tilaurakot, Piprahwa
+Dating: 6th–5th century BCE.
+========================================================================
+PLACE ID: kashi
+Ancient names: Kashi
+Modern name: Varanasi, Uttar Pradesh
+Region: Uttar Pradesh | India
+Archaeology: Vedic name for Varanasi; same material culture as Kashi.
+Sites: Rajghat, Sarnath
+Dating: Early historic.
+========================================================================
+PLACE ID: kashmir
+Ancient names: Kashmir
+Modern name: Kashmir Valley
+Region: Jammu and Kashmir | India
+Archaeology: Burzahom Neolithic; historic temple and urban sites.
+Sites: Burzahom, Martand
+Dating: Neolithic–medieval.
+========================================================================
+PLACE ID: kaveri
+Ancient names: Kaveri
+Modern name: Kaveri River
+Region: Karnataka / Tamil Nadu | India
+Archaeology: Core river of Chola heartland; irrigation and urban temple landscapes.
+Sites: Tanjore, Srirangam
+Dating: Sangam through Chola periods.
+========================================================================
+PLACE ID: kishkindha
+Ancient names: Kishkindha
+Modern name: Hampi region, Karnataka (traditional)
+Region: Karnataka | India
+Archaeology: Vanara kingdom in Ramayana; identified with Vijayanagara–Hampi landscape.
+Sites: Hampi
+Dating: Epic tradition; Vijayanagara medieval.
+========================================================================
+PLACE ID: konkan
+Ancient names: Konkan
+Modern name: Konkan coast (Maharashtra / Goa / Karnataka)
+Region: West India | India
+Archaeology: Coastal trade and cave monasteries.
+Sites: Elephanta, Kanheri
+Dating: Early historic.
+========================================================================
+PLACE ID: kosala
+Ancient names: Kosala
+Modern name: Awadh region (eastern Uttar Pradesh)
+Region: Uttar Pradesh, India | India
+Archaeology: Epic and Buddhist heartland kingdom; Shravasti is a major monastic archaeology complex.
+Sites: Shravasti, Ayodhya, Sohgaura copper plate find area
+Dating: 6th century BCE onward for Buddhist layers; earlier PGW horizons debated.
+========================================================================
+PLACE ID: krishna_river
+Ancient names: Krishna River
+Modern name: Krishna River
+Region: Maharashtra / Karnataka / Andhra Pradesh | India
+Archaeology: Major peninsular river; Satavahana and medieval capitals on banks.
+Sites: Amaravati, Vijayawada region
+Dating: 3rd century BCE onward.
+========================================================================
+PLACE ID: krumu
+Ancient names: Krumu
+Modern name: Kurram River
+Region: Pakistan frontier | Pakistan
+Archaeology: Frontier river in Rigvedic lists.
+Sites: 
+Dating: Vedic.
+========================================================================
+PLACE ID: kubha
+Ancient names: Kubha
+Modern name: Kabul River
+Region: Afghanistan | Afghanistan
+Archaeology: Northwestern Rigvedic river; Kabul basin archaeology spans Bronze Age–Islamic.
+Sites: Mes Aynak
+Dating: Long-term settlement corridor.
+========================================================================
+PLACE ID: kurukshetra
+Ancient names: Kurukshetra
+Modern name: Kurukshetra, Haryana
+Region: Haryana, India | India
+Archaeology: Epic battlefield of the Mahabharata; modern city and pilgrimage center with long historic occupation.
+Sites: Bhirrana (early Harappan antecedents nearby), Thanesar mounds, Sheikh Chilli's Tomb area surveys
+Dating: Material cultures from Harappan decline through early historic kingdoms; epic events not directly attested archaeologically.
+========================================================================
+PLACE ID: lahore
+Ancient names: Lahore
+Modern name: Lahore, Pakistan
+Region: Punjab, Pakistan | Pakistan
+Archaeology: Tradition links to Lav; Mughal and earlier urban layers.
+Sites: Lahore Fort
+Dating: Medieval peak visibility.
+========================================================================
+PLACE ID: lanka
+Ancient names: Lanka
+Modern name: Sri Lanka (traditionally identified with Lanka)
+Region: Sri Lanka | Sri Lanka
+Archaeology: Ramayana island kingdom; not a single agreed archaeological correlate.
+Sites: Anuradhapura, Sigiriya (historic Sri Lanka)
+Dating: Epic geography vs. historic Sri Lanka.
+========================================================================
+PLACE ID: madra
+Ancient names: Madra
+Modern name: Sialkot / central Punjab (Pakistan)
+Region: Punjab | Pakistan
+Archaeology: Mahabharata ally kingdom; northwest Punjab archaeology.
+Sites: Sialkot
+Dating: Early historic.
+========================================================================
+PLACE ID: magadha
+Ancient names: Magadha
+Modern name: South Bihar (Patna-Gaya region)
+Region: Bihar, India | India
+Archaeology: Political core of the Mauryan Empire; extensive early historic urban archaeology.
+Sites: Rajgir, Pataliputra (Patna), Nalanda
+Dating: Rise from 6th century BCE; Mauryan peak 3rd century BCE.
+========================================================================
+PLACE ID: malabar
+Ancient names: Malabar
+Modern name: Kerala coast
+Region: Kerala | India
+Archaeology: Pepper trade coast; historic port archaeology.
+Sites: Pattanam
+Dating: Early centuries CE.
+========================================================================
+PLACE ID: malla
+Ancient names: Malla
+Modern name: Kushinagar / Gorakhpur region
+Region: Uttar Pradesh | India
+Archaeology: Buddha's death site; republican mahajanapada.
+Sites: Kushinagar
+Dating: 5th century BCE.
+========================================================================
+PLACE ID: manasa_sarovara
+Ancient names: Manasa
+Modern name: Lake Manasarovar, Tibet
+Region: Tibet / Himalaya | China / India
+Archaeology: Pilgrimage lake with Kailash; Tibetan Buddhist and Hindu sacred geography.
+Sites: Lake Manasarovar
+Dating: Historic pilgrimage.
+========================================================================
+PLACE ID: maru
+Ancient names: Maru
+Modern name: Thar Desert / Rajasthan
+Region: Rajasthan | India
+Archaeology: Desert polities; oasis and trade archaeology.
+Sites: Kalibangan (edge of aridity)
+Dating: Multi-period.
+========================================================================
+PLACE ID: mathura
+Ancient names: Mathura
+Modern name: Mathura, Uttar Pradesh
+Region: Uttar Pradesh | India
+Archaeology: Major city; Krishna traditions; Kushan archaeology.
+Sites: Mathura mound
+Dating: 6th century BCE–Kushan peak.
+========================================================================
+PLACE ID: matsya
+Ancient names: Matsya
+Modern name: Rajasthan (Alwar/Bharatpur region)
+Region: Rajasthan | India
+Archaeology: Mahajanapada; Virata's kingdom in Mahabharata.
+Sites: Viratanagari (tradition)
+Dating: 6th century BCE Mahajanapada.
+========================================================================
+PLACE ID: mithila
+Ancient names: Mithila
+Modern name: Tirhut / Janakpur region (Bihar / Nepal)
+Region: Bihar / Nepal | India / Nepal
+Archaeology: Sita's kingdom; Janakpur archaeology and Maithili tradition.
+Sites: Janakpur
+Dating: Epic through medieval.
+========================================================================
+PLACE ID: nalanda
+Ancient names: Nalanda
+Modern name: Nalanda, Bihar
+Region: Bihar | India
+Archaeology: Great monastic university; extensive brick monastery excavations.
+Sites: Nalanda ruins
+Dating: 5th–12th century CE peak.
+========================================================================
+PLACE ID: narmada
+Ancient names: Narmada
+Modern name: Narmada River
+Region: Madhya Pradesh / Gujarat | India
+Archaeology: Sacred west-flowing river; Mesolithic–historic rock art and cities on banks.
+Sites: Bhimbetka (nearby), Mandu, Omkareshwar
+Dating: Upper Paleolithic art to medieval capitals.
+========================================================================
+PLACE ID: nepal
+Ancient names: Nepal
+Modern name: Nepal (Kathmandu Valley and hills)
+Region: Nepal | Nepal
+Archaeology: Kathmandu Valley UNESCO sites; Licchavi inscriptions.
+Sites: Pashupatinath, Swayambhu
+Dating: Licchavi 4th–9th century CE.
+========================================================================
+PLACE ID: panchala
+Ancient names: Panchala
+Modern name: Rohilkhand / Kannauj region, Uttar Pradesh
+Region: Uttar Pradesh | India
+Archaeology: Mahajanapada between Kuru and Kosala.
+Sites: Ahichchhatra
+Dating: Iron Age.
+========================================================================
+PLACE ID: panchanada
+Ancient names: Panchanada
+Modern name: Punjab (India and Pakistan)
+Region: Punjab | India / Pakistan
+Archaeology: Synonym for Punjab; overlaps Sapta Sindhu concept.
+Sites: Harappa
+Dating: Harappan–historic.
+========================================================================
+PLACE ID: pandya
+Ancient names: Pandya
+Modern name: Tamil Nadu (south)
+Region: Tamil Nadu | India
+Archaeology: Sangam polity; Madurai megalithic and early historic inscriptions.
+Sites: Madurai, Korkai
+Dating: 3rd century BCE–3rd century CE historic.
+========================================================================
+PLACE ID: parushni
+Ancient names: Parushni
+Modern name: Ravi River
+Region: Punjab | India / Pakistan
+Archaeology: Site of the Battle of the Ten Kings (Dasarajna) in tradition.
+Sites: 
+Dating: Early Vedic conflict geography.
+========================================================================
+PLACE ID: patala
+Ancient names: Patala
+Modern name: Hyderabad / Indus delta region (debated)
+Region: Sindh / Gujarat | Pakistan / India
+Archaeology: Alexander-era port city identification debated between Indus delta sites.
+Sites: 
+Dating: 4th century BCE Greek accounts.
+========================================================================
+PLACE ID: pataliputra
+Ancient names: Pataliputra
+Modern name: Patna, Bihar
+Region: Bihar, India | India
+Archaeology: Mauryan imperial capital; wooden palisades and megahabitats described in texts, partially excavated.
+Sites: Bulandi Bagh, Kumrahar, Agam Kuan
+Dating: Peak visibility 4th–2nd centuries BCE; Gupta layers overlie Mauryan.
+========================================================================
+PLACE ID: persia_ancient
+Ancient names: Persia
+Modern name: Iran (Achaemenid and later empires)
+Region: Iran | Iran
+Archaeology: Referenced in later epics and trade; Persepolis and Achaemenid archaeology.
+Sites: Persepolis, Susa
+Dating: 6th century BCE Achaemenid.
+========================================================================
+PLACE ID: pompeii
+Ancient names: Pompeii
+Modern name: Pompeii, Campania, Italy
+Region: Campania, Italy | Italy
+Archaeology: Roman city buried by Vesuvius AD 79; exceptional preservation of architecture and daily life.
+Sites: Forum, Villa of the Mysteries, House of the Faun
+Dating: Samnite origins; Roman colony from 80 BCE; destroyed 79 CE.
+========================================================================
+PLACE ID: punjab_region
+Ancient names: Punjab
+Modern name: Punjab (India and Pakistan)
+Region: Punjab | India / Pakistan
+Archaeology: Five-river region; core Rigvedic and Harappan archaeology.
+Sites: Harappa, Ropar
+Dating: 3rd millennium BCE onward.
+========================================================================
+PLACE ID: raivataka
+Ancient names: Raivataka
+Modern name: Girnar hill, Gujarat
+Region: Gujarat | India
+Archaeology: Hill with Ashokan rock edicts.
+Sites: Girnar
+Dating: 3rd century BCE.
+========================================================================
+PLACE ID: rajagriha
+Ancient names: Rajagriha
+Modern name: Rajgir, Bihar
+Region: Bihar | India
+Archaeology: Magadhan capital before Pataliputra; cyclopean walls.
+Sites: Rajgir hills
+Dating: 6th century BCE.
+========================================================================
+PLACE ID: rasa
+Ancient names: Rasa
+Modern name: Oxus (Amu Darya) or mythical river (disputed)
+Region: Central Asia / Vedic cosmography | Afghanistan / Tajikistan (if Oxus)
+Archaeology: Rigvedic river in Nadistuti; often linked to Oxus or a western stream.
+Sites: 
+Dating: Rigvedic geography debate.
+========================================================================
+PLACE ID: sahya
+Ancient names: Sahya
+Modern name: Western Ghats (Sahyadri)
+Region: West India | India
+Archaeology: Coastal escarpment; Buddhist caves and monsoon ecology.
+Sites: Ajanta, Ellora
+Dating: 2nd century BCE onward.
+========================================================================
+PLACE ID: sarayu
+Ancient names: Sarayu
+Modern name: Sarayu / Ghaghara river system
+Region: Uttar Pradesh | India
+Archaeology: River of Ayodhya in Ramayana; historic ghats and multi-period settlement.
+Sites: Ayodhya
+Dating: Early historic through medieval.
+========================================================================
+PLACE ID: shravasti
+Ancient names: Shravasti
+Modern name: Sahet-Mahet, Uttar Pradesh
+Region: Uttar Pradesh | India
+Archaeology: Major Buddhist monastic complex.
+Sites: Sahet-Mahet
+Dating: 6th century BCE onward.
+========================================================================
+PLACE ID: shutudri
+Ancient names: Shutudri
+Modern name: Sutlej River
+Region: Punjab / Himachal Pradesh | India
+Archaeology: Easternmost of the classic seven rivers in many lists.
+Sites: 
+Dating: Vedic.
+========================================================================
+PLACE ID: siam_ancient
+Ancient names: Suvarnabhumi
+Modern name: Thailand / Myanmar region (traditional)
+Region: Southeast Asia | Thailand / Myanmar
+Archaeology: Buddhist golden land legends; overlaps Pyu and Dvaravati archaeology.
+Sites: 
+Dating: Early historic SE Asia.
+========================================================================
+PLACE ID: sindh
+Ancient names: Sindh
+Modern name: Sindh province, Pakistan
+Region: Pakistan | Pakistan
+Archaeology: Lower Indus region; post-Harappan and Islamic archaeology.
+Sites: Mohenjo-daro, Chanhu-daro
+Dating: Multi-period.
+========================================================================
+PLACE ID: sindhu_sea
+Ancient names: Arabian Sea
+Modern name: Arabian Sea
+Region: Indian Ocean | International waters
+Archaeology: Maritime trade with Rome and Arabia; port sites on Gujarat and Kerala.
+Sites: Lothal dock (Harappan)
+Dating: Harappan through historic trade.
+========================================================================
+PLACE ID: tamilakam
+Ancient names: Tamilakam
+Modern name: Tamil Nadu and Kerala
+Region: South India | India
+Archaeology: Sangam literary culture; megalithic burials and port sites.
+Sites: Adichanallur, Korkai
+Dating: Iron Age–early historic.
+========================================================================
+PLACE ID: tapti
+Ancient names: Tapti
+Modern name: Tapti River
+Region: Gujarat / Maharashtra | India
+Archaeology: West-coast river opening to Surat trade archaeology.
+Sites: Surat historic port
+Dating: Historic maritime trade.
+========================================================================
+PLACE ID: taxila
+Ancient names: Taxila
+Modern name: Taxila, Punjab (Pakistan)
+Region: Punjab, Pakistan | Pakistan
+Archaeology: Renowned ancient university city; multi-period urban mounds (Bhir, Sirkap, Sirsukh).
+Sites: Bhir Mound, Dharmarajika Stupa, Jaulian monastery
+Dating: 6th century BCE through Kushan periods; UNESCO World Heritage Site.
+========================================================================
+PLACE ID: trigarta
+Ancient names: Trigarta
+Modern name: Kangra valley, Himachal Pradesh
+Region: Himachal Pradesh | India
+Archaeology: Himalayan foothill kingdom in Mahabharata.
+Sites: Kangra Fort
+Dating: Medieval fort on older sites.
+========================================================================
+PLACE ID: troy
+Ancient names: Troy
+Modern name: Hisarlik, Çanakkale Province, Turkey
+Region: Northwest Anatolia, Turkey | Turkey
+Archaeology: Multi-period tell identified with Homeric Troy; Schliemann and later excavations exposed nine cities.
+Sites: Troy VI–VII citadel, fortification walls
+Dating: Occupation c. 3000–500 BCE; Troy VI–VIIa often discussed for 'Trojan War' layer (~1300–1180 BCE).
+========================================================================
+PLACE ID: uajjeni
+Ancient names: Ujjayini
+Modern name: Ujjain, Madhya Pradesh
+Region: Madhya Pradesh | India
+Archaeology: Mahajanapada capital of Avanti; astronomically important historic city.
+Sites: Mahakal area excavations
+Dating: 6th century BCE onward.
+========================================================================
+PLACE ID: vanga
+Ancient names: Vanga
+Modern name: Bengal (West Bengal / Bangladesh)
+Region: West Bengal | India / Bangladesh
+Archaeology: Eastern mahajanapada; early historic ports and Buddhist missions.
+Sites: Mahasthan, Tamralipti (tradition)
+Dating: 6th century BCE onward.
+========================================================================
+PLACE ID: varanasi
+Ancient names: Kashi
+Modern name: Varanasi (Banaras), Uttar Pradesh
+Region: Uttar Pradesh, India | India
+Archaeology: Among the world's longest continuously occupied cities; Vedic and Buddhist texts reference Kashi.
+Sites: Rajghat, Sarnath (nearby), Ramnagar
+Dating: Occupation traced from c. 800 BCE (Rajghat) with major historic growth.
+========================================================================
+PLACE ID: vatsa
+Ancient names: Vatsa
+Modern name: Kosam (near Allahabad), Uttar Pradesh
+Region: Uttar Pradesh | India
+Archaeology: Mahajanapada capital Kausambi excavations.
+Sites: Kausambi
+Dating: 6th–2nd century BCE.
+========================================================================
+PLACE ID: vidarbha
+Ancient names: Vidarbha
+Modern name: Vidarbha (Maharashtra)
+Region: Maharashtra | India
+Archaeology: Rukmini's kingdom in Mahabharata; Deccan megalithic and early historic sites.
+Sites: Nagpur area mounds
+Dating: Iron Age Deccan.
+========================================================================
+PLACE ID: videha
+Ancient names: Videha
+Modern name: Mithila region (north Bihar / Nepal)
+Region: Bihar | India / Nepal
+Archaeology: Late Vedic kingdom of Janaka; overlaps Mithila.
+Sites: Janakpur
+Dating: Vedic–epic.
+========================================================================
+PLACE ID: vindhya
+Ancient names: Vindhya
+Modern name: Vindhya Range, central India
+Region: Madhya Pradesh | India
+Archaeology: Boundary between north and south in texts; rock shelters and forts.
+Sites: Bhimbetka
+Dating: Paleolithic through historic.
+========================================================================
+PLACE ID: vipash
+Ancient names: Vipash
+Modern name: Beas River
+Region: Punjab | India
+Archaeology: Rigvedic river of the Punjab pentapotamia.
+Sites: 
+Dating: Vedic.
+========================================================================
+PLACE ID: vitasta
+Ancient names: Vitasta
+Modern name: Jhelum River
+Region: Jammu & Kashmir / Punjab | India / Pakistan
+Archaeology: One of the five major Punjab tributaries in Vedic geography.
+Sites: 
+Dating: Rigvedic hymn geography.
+========================================================================
+PLACE ID: vrindavan
+Ancient names: Vrindavan
+Modern name: Vrindavan, Uttar Pradesh
+Region: Uttar Pradesh | India
+Archaeology: Krishna pilgrimage center; medieval temple archaeology.
+Sites: Vrindavan ghats
+Dating: Medieval through modern pilgrimage.
+========================================================================
+PLACE ID: yamuna
+Ancient names: Yamuna
+Modern name: Yamuna River
+Region: Delhi, Uttar Pradesh, Haryana (India) | India
+Archaeology: Key tributary of the Ganga; paired with the Sarasvati and Ganga in Vedic geography. Dense historic and prehistoric settlement on its banks.
+Sites: Indraprastha (Purana Qila, Delhi), Mathura, Baghpat
+Dating: PGW cultures often associated with early Iron Age (~1200–600 BCE) in the upper Gangetic plain.
+
+PART A2 — UNMAPPED FORMS (mentioned in text, not in gazetteer)
+------------------------------------------------------------------------
+
+PART B — FULL GAZETTEER (all mapped ancient names)
+------------------------------------------------------------------------
+========================================================================
+PLACE ID: sarasvati
+Ancient names: Sarasvati
+Modern name: Ghaggar-Hakra river system (often identified with Rigvedic Sarasvati)
+Region: Haryana, Rajasthan, and Punjab (India/Pakistan) | India / Pakistan
+Archaeology: The 'lost' Vedic river is widely—but not universally—linked to the monsoon-fed Ghaggar-Hakra. Along its course lie numerous Chalcolithic and Harappan settlements.
+Sites: Kalibangan, Banawali, Rakhigarhi (nearby drainage)
+Dating: Harappan Phase (~2600–1900 BCE) with Late Harappan persistence; Rigvedic references traditionally placed earlier (scholarly dates vary).
+========================================================================
+PLACE ID: ganges
+Ancient names: Ganga
+Modern name: Ganges (Ganga) River
+Region: Northern and eastern India | India / Bangladesh
+Archaeology: Major ritual and settlement corridor since the 1st millennium BCE; early urban centers appear along tributaries in the Gangetic plain.
+Sites: Kaushambi, Rajghat (Varanasi), Sarnath, Chirand
+Dating: Second urbanization of the Gangetic plain c. 600–300 BCE; Vedic texts reference gradual opening of the eastern plains.
+========================================================================
+PLACE ID: yamuna
+Ancient names: Yamuna
+Modern name: Yamuna River
+Region: Delhi, Uttar Pradesh, Haryana (India) | India
+Archaeology: Key tributary of the Ganga; paired with the Sarasvati and Ganga in Vedic geography. Dense historic and prehistoric settlement on its banks.
+Sites: Indraprastha (Purana Qila, Delhi), Mathura, Baghpat
+Dating: PGW cultures often associated with early Iron Age (~1200–600 BCE) in the upper Gangetic plain.
+========================================================================
+PLACE ID: indus
+Ancient names: Sindhu
+Modern name: Indus River
+Region: Pakistan (Punjab and Sindh) | Pakistan
+Archaeology: Namesake of the Indus (Harappan) Civilization; Rigvedic 'Sindhu' refers to the river and sometimes the surrounding peoples.
+Sites: Mohenjo-daro, Harappa, Chanhu-daro, Dholavira
+Dating: Mature Harappan ~2600–1900 BCE; Vedic texts post-date collapse of many Indus cities.
+========================================================================
+PLACE ID: kurukshetra
+Ancient names: Kurukshetra
+Modern name: Kurukshetra, Haryana
+Region: Haryana, India | India
+Archaeology: Epic battlefield of the Mahabharata; modern city and pilgrimage center with long historic occupation.
+Sites: Bhirrana (early Harappan antecedents nearby), Thanesar mounds, Sheikh Chilli's Tomb area surveys
+Dating: Material cultures from Harappan decline through early historic kingdoms; epic events not directly attested archaeologically.
+========================================================================
+PLACE ID: panchala
+Ancient names: Panchala
+Modern name: Rohilkhand and upper Gangetic plain (Uttar Pradesh)
+Region: Uttar Pradesh, India | India
+Archaeology: Mentioned in Vedic and epic literature as a powerful kingdom; archaeological correlates sought in PGW–early historic horizons.
+Sites: Ahichchhatra (often linked to North Panchala), Kampilya (tradition)
+Dating: PGW and early historic layers c. 1000–500 BCE in the central Gangetic plain.
+========================================================================
+PLACE ID: gandhara
+Ancient names: Gandhara
+Modern name: Peshawar Valley and northwest Pakistan / eastern Afghanistan
+Region: Khyber Pakhtunkhwa, Pakistan | Pakistan / Afghanistan
+Archaeology: Crossroads of South and Central Asia; Rigvedic hymns and later Buddhist art flourished here.
+Sites: Taxila, Charsadda (Pushkalavati), Butkara Stupa (Swat)
+Dating: Iron Age through Kushan period (c. 6th century BCE–5th century CE peak for Buddhist material).
+========================================================================
+PLACE ID: magadha
+Ancient names: Magadha
+Modern name: South Bihar (Patna-Gaya region)
+Region: Bihar, India | India
+Archaeology: Political core of the Mauryan Empire; extensive early historic urban archaeology.
+Sites: Rajgir, Pataliputra (Patna), Nalanda
+Dating: Rise from 6th century BCE; Mauryan peak 3rd century BCE.
+========================================================================
+PLACE ID: kosala
+Ancient names: Kosala
+Modern name: Awadh region (eastern Uttar Pradesh)
+Region: Uttar Pradesh, India | India
+Archaeology: Epic and Buddhist heartland kingdom; Shravasti is a major monastic archaeology complex.
+Sites: Shravasti, Ayodhya, Sohgaura copper plate find area
+Dating: 6th century BCE onward for Buddhist layers; earlier PGW horizons debated.
+========================================================================
+PLACE ID: prayaga
+Ancient names: Prayaga
+Modern name: Prayagraj (Allahabad), Uttar Pradesh
+Region: Uttar Pradesh, India | India
+Archaeology: Sacred confluence (Triveni) of Ganga, Yamuna, and mythical Sarasvati; long pilgrimage and fort archaeology.
+Sites: Allahabad Fort (Ashokan pillar), Jhusi mound
+Dating: Ashokan epigraphy 3rd century BCE; deeper mounds with earlier ceramics.
+========================================================================
+PLACE ID: varanasi
+Ancient names: Kashi
+Modern name: Varanasi (Banaras), Uttar Pradesh
+Region: Uttar Pradesh, India | India
+Archaeology: Among the world's longest continuously occupied cities; Vedic and Buddhist texts reference Kashi.
+Sites: Rajghat, Sarnath (nearby), Ramnagar
+Dating: Occupation traced from c. 800 BCE (Rajghat) with major historic growth.
+========================================================================
+PLACE ID: taxila
+Ancient names: Taxila
+Modern name: Taxila, Punjab (Pakistan)
+Region: Punjab, Pakistan | Pakistan
+Archaeology: Renowned ancient university city; multi-period urban mounds (Bhir, Sirkap, Sirsukh).
+Sites: Bhir Mound, Dharmarajika Stupa, Jaulian monastery
+Dating: 6th century BCE through Kushan periods; UNESCO World Heritage Site.
+========================================================================
+PLACE ID: pataliputra
+Ancient names: Pataliputra
+Modern name: Patna, Bihar
+Region: Bihar, India | India
+Archaeology: Mauryan imperial capital; wooden palisades and megahabitats described in texts, partially excavated.
+Sites: Bulandi Bagh, Kumrahar, Agam Kuan
+Dating: Peak visibility 4th–2nd centuries BCE; Gupta layers overlie Mauryan.
+========================================================================
+PLACE ID: himalaya
+Ancient names: Himalaya
+Modern name: Himalaya mountain range
+Region: South Asia | Nepal / India / Bhutan / Tibet
+Archaeology: Vedic 'abode of snow' framing the northern ritual geography; high-altitude transhumance archaeology in foothills.
+Sites: Uttarakhand rock shelters, Mustang caves, Burzahom (Kashmir)
+Dating: Holocene occupation from Mesolithic; Burzahom Neolithic c. 3000–1000 BCE.
+========================================================================
+PLACE ID: pompeii
+Ancient names: Pompeii
+Modern name: Pompeii, Campania, Italy
+Region: Campania, Italy | Italy
+Archaeology: Roman city buried by Vesuvius AD 79; exceptional preservation of architecture and daily life.
+Sites: Forum, Villa of the Mysteries, House of the Faun
+Dating: Samnite origins; Roman colony from 80 BCE; destroyed 79 CE.
+========================================================================
+PLACE ID: catalhoyuk
+Ancient names: Çatalhöyük
+Modern name: Çatalhöyük, Konya Province, Turkey
+Region: Central Anatolia, Turkey | Turkey
+Archaeology: Large Neolithic tell with dense mudbrick houses and symbolic murals.
+Sites: South and North mounds
+Dating: c. 7100–5700 BCE (Cal).
+========================================================================
+PLACE ID: gobekli_tepe
+Ancient names: Göbekli Tepe
+Modern name: Göbekli Tepe, Şanlıurfa Province, Turkey
+Region: Southeastern Anatolia, Turkey | Turkey
+Archaeology: Monumental T-shaped pillars predating pottery and agriculture at scale—reshaping Neolithic origins debates.
+Sites: Enclosures A–D
+Dating: c. 9500–8000 BCE (PPNA–PPNB).
+========================================================================
+PLACE ID: uruk
+Ancient names: Uruk
+Modern name: Warka (Uruk mound), Iraq
+Region: Dhi Qar Governorate, Iraq | Iraq
+Archaeology: Early Mesopotamian city giving its name to the Uruk period; writing and urbanism milestones.
+Sites: Eanna district, White Temple
+Dating: Uruk period c. 4000–3100 BCE; major Sumerian center through 4th millennium BCE.
+========================================================================
+PLACE ID: knossos
+Ancient names: Knossos
+Modern name: Knossos, Crete, Greece
+Region: Crete, Greece | Greece
+Archaeology: Largest Minoan palace complex; Arthur Evans excavations revealed frescoes and Linear B precursors.
+Sites: Palace of Knossos, Royal Road, Throne Room
+Dating: Neopalatial peak c. 1700–1450 BCE; Bronze Age Aegean.
+========================================================================
+PLACE ID: troy
+Ancient names: Troy
+Modern name: Hisarlik, Çanakkale Province, Turkey
+Region: Northwest Anatolia, Turkey | Turkey
+Archaeology: Multi-period tell identified with Homeric Troy; Schliemann and later excavations exposed nine cities.
+Sites: Troy VI–VII citadel, fortification walls
+Dating: Occupation c. 3000–500 BCE; Troy VI–VIIa often discussed for 'Trojan War' layer (~1300–1180 BCE).

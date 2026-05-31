@@ -1,0 +1,16 @@
+{
+  "id": "rigveda_griffith:5:22",
+  "corpus_id": "rigveda_griffith",
+  "corpus_name": "Rig Veda",
+  "translator": "Ralph T.H. Griffith",
+  "year": 1896,
+  "title": "HYMN XXII. Agni.",
+  "book": 5,
+  "hymn": 22,
+  "section": "rv05022",
+  "text": "2 Set Jātavedas in his place, Agni the God and Minister\n3 All mortals come to thee for aid, the God of most observant mind\n4 Mark with attention this our speech, O Agni, thou victorious One",
+  "line_count": 3,
+  "char_count": 189,
+  "source_url": "https://www.sacred-texts.com/hin/rigveda/rv05022.htm",
+  "scraped_at": "2026-05-31T06:50:56.791086+00:00"
+}

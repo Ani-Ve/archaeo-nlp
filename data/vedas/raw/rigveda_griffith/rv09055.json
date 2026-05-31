@@ -1,0 +1,16 @@
+{
+  "id": "rigveda_griffith:9:55",
+  "corpus_id": "rigveda_griffith",
+  "corpus_name": "Rig Veda",
+  "translator": "Ralph T.H. Griffith",
+  "year": 1896,
+  "title": "HYMN LV. Soma Pavamana.",
+  "book": 9,
+  "hymn": 55,
+  "section": "rv09055",
+  "text": "2 As thine, O Indu, is the praise, and thine what springeth from the juice\n3 And, finding for us kine and steeds, O Soma, with thy juice flow on\n4 As one who conquers, ne’er subdued, attacks and stays the enemy",
+  "line_count": 3,
+  "char_count": 210,
+  "source_url": "https://www.sacred-texts.com/hin/rigveda/rv09055.htm",
+  "scraped_at": "2026-05-31T06:56:07.758100+00:00"
+}

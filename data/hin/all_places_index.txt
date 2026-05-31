@@ -1,0 +1,1031 @@
+ALL PLACES MENTIONED IN CORPUS
+Unique forms: 171
+Mapped to modern/archaeology: 171
+Unmapped (need gazetteer entry): 0
+
+============================================================
+Ganga  (×595)  [mapped]
+  Confidence: high
+  Modern: Ganges (Ganga) River
+  Archaeology: Major ritual and settlement corridor since the 1st millennium BCE; early urban centers appear along tributaries in the Gangetic plain.
+  Corpora: db, dutt, iml, maha_ganguli
+============================================================
+Ganges  (×354)  [mapped]
+  Confidence: high
+  Modern: Ganges (Ganga) River
+  Archaeology: Major ritual and settlement corridor since the 1st millennium BCE; early urban centers appear along tributaries in the Gangetic plain.
+  Corpora: bain, cjw, dast, db, dutt
+============================================================
+Bengal  (×342)  [mapped]
+  Confidence: high
+  Modern: West Bengal and Bangladesh
+  Archaeology: Colonial and historic name cluster for Vanga.
+  Corpora: dutt, gork, hm, hmvp, ift
+============================================================
+Panchala  (×296)  [mapped]
+  Confidence: literary_historical
+  Modern: Rohilkhand / Kannauj region, Uttar Pradesh
+  Archaeology: Mahajanapada between Kuru and Kosala.
+  Corpora: dutt, iml, maha_ganguli
+============================================================
+Himavat  (×225)  [mapped]
+  Confidence: high
+  Modern: Himalaya mountain range
+  Archaeology: Vedic 'abode of snow' framing the northern ritual geography; high-altitude transhumance archaeology in foothills.
+  Corpora: hmvp, iml, maha_ganguli
+============================================================
+Matsyas  (×169)  [mapped]
+  Confidence: literary_historical
+  Modern: Rajasthan (Alwar/Bharatpur region)
+  Archaeology: Mahajanapada; Virata's kingdom in Mahabharata.
+  Corpora: dutt, maha_ganguli
+============================================================
+Sindhu  (×158)  [mapped]
+  Confidence: high
+  Modern: Indus River
+  Archaeology: Namesake of the Indus (Harappan) Civilization; Rigvedic 'Sindhu' refers to the river and sometimes the surrounding peoples.
+  Corpora: av, db, dutt, hmvp, iml
+============================================================
+Dwarka  (×139)  [mapped]
+  Confidence: literary_historical
+  Modern: Dwarka, Gujarat
+  Archaeology: Krishna's city; offshore and onshore archaeological investigations.
+  Corpora: dutt, kmu, maha_ganguli, psa
+============================================================
+Matsya  (×139)  [mapped]
+  Confidence: literary_historical
+  Modern: Rajasthan (Alwar/Bharatpur region)
+  Archaeology: Mahajanapada; Virata's kingdom in Mahabharata.
+  Corpora: db, dutt, hmvp, maha_ganguli
+============================================================
+Lanka  (×125)  [mapped]
+  Confidence: literary_traditional
+  Modern: Sri Lanka (traditionally identified with Lanka)
+  Archaeology: Ramayana island kingdom; not a single agreed archaeological correlate.
+  Corpora: db, dutt, gork, hmvp, iml
+============================================================
+Ayodhya  (×119)  [mapped]
+  Confidence: high
+  Modern: Ayodhya, Uttar Pradesh
+  Archaeology: Ramayana capital; extensive multi-period excavation (Saketa layers).
+  Corpora: db, dutt, iml, maha_ganguli
+============================================================
+Benares  (×119)  [mapped]
+  Confidence: high
+  Modern: Varanasi (Banaras), Uttar Pradesh
+  Archaeology: Among the world's longest continuously occupied cities; Vedic and Buddhist texts reference Kashi.
+  Corpora: brk, cjw, db, dutt, gork
+============================================================
+Kasi  (×114)  [mapped]
+  Confidence: high
+  Modern: Varanasi, Uttar Pradesh
+  Archaeology: Vedic name for Varanasi; same material culture as Kashi.
+  Corpora: dutt, gita_2, hmvp, iml, maha_ganguli
+============================================================
+Trigartas  (×108)  [mapped]
+  Confidence: literary_historical
+  Modern: Kangra valley, Himachal Pradesh
+  Archaeology: Himalayan foothill kingdom in Mahabharata.
+  Corpora: dutt, maha_ganguli
+============================================================
+Chedis  (×106)  [mapped]
+  Confidence: literary_historical
+  Modern: Bundelkhand / Madhya Pradesh (traditional)
+  Archaeology: Epic kingdom of Shishupala; mahajanapada in Buddhist lists.
+  Corpora: db, dutt, maha_ganguli
+============================================================
+Kurukshetra  (×101)  [mapped]
+  Confidence: traditional_literary
+  Modern: Kurukshetra, Haryana
+  Archaeology: Epic battlefield of the Mahabharata; modern city and pilgrimage center with long historic occupation.
+  Corpora: gita_2, hmvp, iml, kyog, maha_ganguli
+============================================================
+Kosala  (×93)  [mapped]
+  Confidence: literary_historical
+  Modern: Awadh region (eastern Uttar Pradesh)
+  Archaeology: Epic and Buddhist heartland kingdom; Shravasti is a major monastic archaeology complex.
+  Corpora: db, dutt, hmvp, ift, iml
+============================================================
+Hastinapura  (×92)  [mapped]
+  Confidence: literary_historical
+  Modern: Hastinapur, Uttar Pradesh
+  Archaeology: Traditional Kuru capital in Mahabharata; excavations show long occupation.
+  Corpora: dutt, maha_ganguli
+============================================================
+Dwaraka  (×87)  [mapped]
+  Confidence: literary_historical
+  Modern: Dwarka, Gujarat
+  Archaeology: Krishna's city; offshore and onshore archaeological investigations.
+  Corpora: hmvp, iml, maha_ganguli
+============================================================
+Mithila  (×84)  [mapped]
+  Confidence: literary_historical
+  Modern: Tirhut / Janakpur region (Bihar / Nepal)
+  Archaeology: Sita's kingdom; Janakpur archaeology and Maithili tradition.
+  Corpora: dutt, hmvp, iml, maha_ganguli, psa
+============================================================
+videha  (×82)  [mapped]
+  Confidence: literary_historical
+  Modern: Tirhut / Janakpur region (Bihar / Nepal)
+  Archaeology: Sita's kingdom; Janakpur archaeology and Maithili tradition.
+  Corpora: brk, db, dutt, hmvp, iml
+============================================================
+Kailasa  (×80)  [mapped]
+  Confidence: traditional
+  Modern: Mount Kailash, Tibet
+  Archaeology: Sacred peak; archaeological focus on surrounding monasteries rather than summit.
+  Corpora: dutt, hmvp, iml, maha_ganguli
+============================================================
+Yamuna  (×79)  [mapped]
+  Confidence: high
+  Modern: Yamuna River
+  Archaeology: Key tributary of the Ganga; paired with the Sarasvati and Ganga in Vedic geography. Dense historic and prehistoric settlement on its banks.
+  Corpora: hmvp, hyp, maha_ganguli, rigveda_griffith
+============================================================
+Magadha  (×76)  [mapped]
+  Confidence: high
+  Modern: South Bihar (Patna-Gaya region)
+  Archaeology: Political core of the Mauryan Empire; extensive early historic urban archaeology.
+  Corpora: db, dutt, hmvp, iml, maha_ganguli
+============================================================
+Madra  (×73)  [mapped]
+  Confidence: literary_historical
+  Modern: Sialkot / central Punjab (Pakistan)
+  Archaeology: Mahabharata ally kingdom; northwest Punjab archaeology.
+  Corpora: db, dutt, hmvp, iml, maha_ganguli
+============================================================
+Jumna  (×72)  [mapped]
+  Confidence: high
+  Modern: Yamuna River
+  Archaeology: Key tributary of the Ganga; paired with the Sarasvati and Ganga in Vedic geography. Dense historic and prehistoric settlement on its banks.
+  Corpora: dutt, hmvp, iml, psa, rama
+============================================================
+Kausalya  (×64)  [mapped]
+  Confidence: literary_historical
+  Modern: Awadh region (eastern Uttar Pradesh)
+  Archaeology: Epic and Buddhist heartland kingdom; Shravasti is a major monastic archaeology complex.
+  Corpora: dutt, hmvp, iml, maha_ganguli
+============================================================
+Ceylon  (×62)  [mapped]
+  Confidence: high
+  Modern: Sri Lanka
+  Archaeology: Ramayana and Buddhist chronicles; Anuradhapura archaeology.
+  Corpora: db, dutt, gork, hmvp, htss
+============================================================
+Chedi  (×61)  [mapped]
+  Confidence: literary_historical
+  Modern: Bundelkhand / Madhya Pradesh (traditional)
+  Archaeology: Epic kingdom of Shishupala; mahajanapada in Buddhist lists.
+  Corpora: db, dutt, iml, maha_ganguli
+============================================================
+Gandhara  (×59)  [mapped]
+  Confidence: high
+  Modern: Peshawar Valley and northwest Pakistan / eastern Afghanistan
+  Archaeology: Crossroads of South and Central Asia; Rigvedic hymns and later Buddhist art flourished here.
+  Corpora: dutt, iml, maha_ganguli
+============================================================
+Vidarbha  (×57)  [mapped]
+  Confidence: literary_historical
+  Modern: Vidarbha (Maharashtra)
+  Archaeology: Rukmini's kingdom in Mahabharata; Deccan megalithic and early historic sites.
+  Corpora: db, dutt, iml, maha_ganguli, rama
+============================================================
+Avanti  (×55)  [mapped]
+  Confidence: high
+  Modern: Ujjain, Madhya Pradesh
+  Archaeology: Mahajanapada capital of Avanti; astronomically important historic city.
+  Corpora: dutt, lcc, maha_ganguli
+============================================================
+Anga  (×45)  [mapped]
+  Confidence: literary_historical
+  Modern: Bhagalpur / Munger region, Bihar
+  Archaeology: Eastern Mahajanapada.
+  Corpora: db, dutt, iml, maha_ganguli, rama
+============================================================
+Videhas  (×44)  [mapped]
+  Confidence: literary_historical
+  Modern: Mithila region (north Bihar / Nepal)
+  Archaeology: Late Vedic kingdom of Janaka; overlaps Mithila.
+  Corpora: dutt, iml, maha_ganguli
+============================================================
+Pandya  (×41)  [mapped]
+  Confidence: literary_historical
+  Modern: Tamil Nadu (south)
+  Archaeology: Sangam polity; Madurai megalithic and early historic inscriptions.
+  Corpora: maha_ganguli
+============================================================
+Indraprastha  (×38)  [mapped]
+  Confidence: literary_historical
+  Modern: Delhi (Purana Qila / Old Delhi tradition)
+  Archaeology: Pandava capital in Mahabharata; identified with Purana Qila excavations.
+  Corpora: db, hmvp, maha_ganguli
+============================================================
+Madrakas  (×37)  [mapped]
+  Confidence: literary_historical
+  Modern: Sialkot / central Punjab (Pakistan)
+  Archaeology: Mahabharata ally kingdom; northwest Punjab archaeology.
+  Corpora: maha_ganguli
+============================================================
+Mathura  (×37)  [mapped]
+  Confidence: high
+  Modern: Mathura, Uttar Pradesh
+  Archaeology: Major city; Krishna traditions; Kushan archaeology.
+  Corpora: dutt, gork, hm, hmvp, iml
+============================================================
+Vindhya  (×37)  [mapped]
+  Confidence: high
+  Modern: Vindhya Range, central India
+  Archaeology: Boundary between north and south in texts; rock shelters and forts.
+  Corpora: db, hmvp, iml, maha_ganguli, rama
+============================================================
+Kalinga  (×36)  [mapped]
+  Confidence: high
+  Modern: Odisha
+  Archaeology: Ashokan war; rock edicts; early historic urbanism.
+  Corpora: db, dutt, maha_ganguli
+============================================================
+Manasa  (×34)  [mapped]
+  Confidence: high
+  Modern: Lake Manasarovar, Tibet
+  Archaeology: Pilgrimage lake with Kailash; Tibetan Buddhist and Hindu sacred geography.
+  Corpora: hmvp, maha_ganguli, rigveda_griffith
+============================================================
+Vidarbhas  (×32)  [mapped]
+  Confidence: literary_historical
+  Modern: Vidarbha (Maharashtra)
+  Archaeology: Rukmini's kingdom in Mahabharata; Deccan megalithic and early historic sites.
+  Corpora: db, maha_ganguli
+============================================================
+Champa  (×31)  [mapped]
+  Confidence: literary_historical
+  Modern: Bhagalpur region, Bihar (traditional Anga capital)
+  Archaeology: Capital of Anga; historic mound sites debated.
+  Corpora: maha_ganguli, odd
+============================================================
+Gangā  (×31)  [mapped]
+  Confidence: high
+  Modern: Ganges (Ganga) River
+  Archaeology: Major ritual and settlement corridor since the 1st millennium BCE; early urban centers appear along tributaries in the Gangetic plain.
+  Corpora: hmvp, htss
+============================================================
+Trigarta  (×31)  [mapped]
+  Confidence: literary_historical
+  Modern: Kangra valley, Himachal Pradesh
+  Archaeology: Himalayan foothill kingdom in Mahabharata.
+  Corpora: dutt, maha_ganguli
+============================================================
+Sarayu  (×27)  [mapped]
+  Confidence: high
+  Modern: Sarayu / Ghaghara river system
+  Archaeology: River of Ayodhya in Ramayana; historic ghats and multi-period settlement.
+  Corpora: db, dutt, hmvp, iml, maha_ganguli
+============================================================
+GODAVARI  (×26)  [mapped]
+  Confidence: high
+  Modern: Godavari River
+  Archaeology: Major Deccan river; Buddhist and Hindu sacred sites along course.
+  Corpora: dutt, iml, maha_ganguli
+============================================================
+Seven Rivers  (×26)  [mapped]
+  Confidence: high
+  Modern: Indus River
+  Archaeology: Namesake of the Indus (Harappan) Civilization; Rigvedic 'Sindhu' refers to the river and sometimes the surrounding peoples.
+  Corpora: av, db, rigveda_griffith
+============================================================
+Gomati  (×24)  [mapped]
+  Confidence: high
+  Modern: Gomal River (Afghanistan/Pakistan)
+  Archaeology: Not the Uttar Pradesh Gomati; northwest tributary system.
+  Corpora: hmvp, maha_ganguli
+============================================================
+Himalaya  (×24)  [mapped]
+  Confidence: high
+  Modern: Himalaya mountain range
+  Archaeology: Vedic 'abode of snow' framing the northern ritual geography; high-altitude transhumance archaeology in foothills.
+  Corpora: bain, db, dutt, ift, iml
+============================================================
+Gokula  (×23)  [mapped]
+  Confidence: literary_historical
+  Modern: Gokul / Mathura district, Uttar Pradesh
+  Archaeology: Krishna youth traditions; part of Braj archaeology cluster.
+  Corpora: db, hmvp, maha_ganguli
+============================================================
+Surasenas  (×23)  [mapped]
+  Confidence: literary_historical
+  Modern: Mathura region, Uttar Pradesh
+  Archaeology: Krishna–Vrishni heartland; Kushan archaeology peak.
+  Corpora: maha_ganguli
+============================================================
+Indus  (×21)  [mapped]
+  Confidence: high
+  Modern: Indus River
+  Archaeology: Namesake of the Indus (Harappan) Civilization; Rigvedic 'Sindhu' refers to the river and sometimes the surrounding peoples.
+  Corpora: av, db, dutt, hmvp, iml
+============================================================
+Narmada  (×21)  [mapped]
+  Confidence: high
+  Modern: Narmada River
+  Archaeology: Sacred west-flowing river; Mesolithic–historic rock art and cities on banks.
+  Corpora: db, dutt, hmvp, maha_ganguli
+============================================================
+Prayaga  (×21)  [mapped]
+  Confidence: high
+  Modern: Prayagraj (Allahabad), Uttar Pradesh
+  Archaeology: Sacred confluence (Triveni) of Ganga, Yamuna, and mythical Sarasvati; long pilgrimage and fort archaeology.
+  Corpora: dutt, maha_ganguli
+============================================================
+Punjab  (×21)  [mapped]
+  Confidence: high
+  Modern: Punjab (India and Pakistan)
+  Archaeology: Five-river region; core Rigvedic and Harappan archaeology.
+  Corpora: dutt, gork, hmvp, iml, maha_ganguli
+============================================================
+Madraka  (×19)  [mapped]
+  Confidence: literary_historical
+  Modern: Sialkot / central Punjab (Pakistan)
+  Archaeology: Mahabharata ally kingdom; northwest Punjab archaeology.
+  Corpora: maha_ganguli
+============================================================
+Kurujangala  (×18)  [mapped]
+  Confidence: literary_historical
+  Modern: Thorn-forest Kuru country (Haryana)
+  Archaeology: Subtype of Kuru territory in Mahabharata.
+  Corpora: maha_ganguli
+============================================================
+Deccan  (×17)  [mapped]
+  Confidence: high
+  Modern: Deccan plateau, India
+  Archaeology: Broad region; diverse megalithic and early historic cultures.
+  Corpora: dutt, gork, ift, iml, odd
+============================================================
+Ravi  (×17)  [mapped]
+  Confidence: high
+  Modern: Ravi River
+  Archaeology: Site of the Battle of the Ten Kings (Dasarajna) in tradition.
+  Corpora: hm, hmvp, maha_ganguli
+============================================================
+Kamboja  (×16)  [mapped]
+  Confidence: literary_historical
+  Modern: Eastern Afghanistan / northwest Pakistan (traditional)
+  Archaeology: Northwest frontier mahajanapada in Buddhist lists; horse-trade polity in texts.
+  Corpora: dutt, iml, maha_ganguli
+============================================================
+Kambojas  (×16)  [mapped]
+  Confidence: literary_historical
+  Modern: Eastern Afghanistan / northwest Pakistan (traditional)
+  Archaeology: Northwest frontier mahajanapada in Buddhist lists; horse-trade polity in texts.
+  Corpora: dutt, maha_ganguli
+============================================================
+Pragjyotisha  (×16)  [mapped]
+  Confidence: literary_historical
+  Modern: Assam (Guwahati region)
+  Archaeology: Narakasura kingdom in epics; Ahom and earlier Kamakhya landscapes.
+  Corpora: maha_ganguli
+============================================================
+Girivraja  (×15)  [mapped]
+  Confidence: high
+  Modern: Rajgir, Bihar
+  Archaeology: Alternate name for Rajagriha; cyclopean walls and monasteries.
+  Corpora: maha_ganguli, rama
+============================================================
+Rasa  (×15)  [mapped]
+  Confidence: disputed_identification
+  Modern: Oxus (Amu Darya) or mythical river (disputed)
+  Archaeology: Rigvedic river in Nadistuti; often linked to Oxus or a western stream.
+  Corpora: dast, db, dg, gork, gpu
+============================================================
+UJJAYINĪ  (×15)  [mapped]
+  Confidence: high
+  Modern: Ujjain, Madhya Pradesh
+  Archaeology: Mahajanapada capital of Avanti; astronomically important historic city.
+  Corpora: lcc
+============================================================
+Raivataka  (×14)  [mapped]
+  Confidence: literary_historical
+  Modern: Girnar hill, Gujarat
+  Archaeology: Hill with Ashokan rock edicts.
+  Corpora: db, iml, maha_ganguli
+============================================================
+Vipasa  (×14)  [mapped]
+  Confidence: high
+  Modern: Beas River
+  Archaeology: Rigvedic river of the Punjab pentapotamia.
+  Corpora: maha_ganguli
+============================================================
+Five Rivers  (×13)  [mapped]
+  Confidence: high
+  Modern: Punjab (India and Pakistan)
+  Archaeology: Five-river region; core Rigvedic and Harappan archaeology.
+  Corpora: iml, maha_ganguli
+============================================================
+Varanasi  (×13)  [mapped]
+  Confidence: high
+  Modern: Varanasi (Banaras), Uttar Pradesh
+  Archaeology: Among the world's longest continuously occupied cities; Vedic and Buddhist texts reference Kashi.
+  Corpora: maha_ganguli
+============================================================
+Vatsa  (×13)  [mapped]
+  Confidence: high
+  Modern: Kosam (near Allahabad), Uttar Pradesh
+  Archaeology: Mahajanapada capital Kausambi excavations.
+  Corpora: av, db, maha_ganguli, rigveda_griffith
+============================================================
+KISHKINDHA  (×12)  [mapped]
+  Confidence: literary_traditional
+  Modern: Hampi region, Karnataka (traditional)
+  Archaeology: Vanara kingdom in Ramayana; identified with Vijayanagara–Hampi landscape.
+  Corpora: dutt, hmvp
+============================================================
+Vindhya mountains  (×12)  [mapped]
+  Confidence: high
+  Modern: Vindhya Range, central India
+  Archaeology: Boundary between north and south in texts; rock shelters and forts.
+  Corpora: dutt, hmvp, ift, iml, maha_ganguli
+============================================================
+Vitasta  (×12)  [mapped]
+  Confidence: high
+  Modern: Jhelum River
+  Archaeology: One of the five major Punjab tributaries in Vedic geography.
+  Corpora: maha_ganguli
+============================================================
+Chandrabhaga  (×10)  [mapped]
+  Confidence: high
+  Modern: Chenab River
+  Archaeology: Rigvedic eastern tributary of the Indus system.
+  Corpora: lad, maha_ganguli
+============================================================
+Paruṣṇī  (×10)  [mapped]
+  Confidence: high
+  Modern: Ravi River
+  Archaeology: Site of the Battle of the Ten Kings (Dasarajna) in tradition.
+  Corpora: rigveda_griffith
+============================================================
+Vanga  (×10)  [mapped]
+  Confidence: literary_historical
+  Modern: Bengal (West Bengal / Bangladesh)
+  Archaeology: Eastern mahajanapada; early historic ports and Buddhist missions.
+  Corpora: maha_ganguli
+============================================================
+Andhras  (×9)  [mapped]
+  Confidence: literary_historical
+  Modern: Andhra Pradesh / Telangana
+  Archaeology: Satavahana and Ikshvaku of Nagarjunakonda archaeology.
+  Corpora: hm, maha_ganguli
+============================================================
+Bahlika  (×9)  [mapped]
+  Confidence: literary_historical
+  Modern: Balkh, Afghanistan (Bactria)
+  Archaeology: Bactrian city with deep Bronze Age–Islamic strata.
+  Corpora: maha_ganguli
+============================================================
+Dvaraka  (×9)  [mapped]
+  Confidence: literary_historical
+  Modern: Dwarka, Gujarat
+  Archaeology: Krishna's city; offshore and onshore archaeological investigations.
+  Corpora: hm, maha_ganguli
+============================================================
+Himālaya  (×9)  [mapped]
+  Confidence: high
+  Modern: Himalaya mountain range
+  Archaeology: Vedic 'abode of snow' framing the northern ritual geography; high-altitude transhumance archaeology in foothills.
+  Corpora: gpu, hmvp
+============================================================
+Patala  (×9)  [mapped]
+  Confidence: disputed_identification
+  Modern: Hyderabad / Indus delta region (debated)
+  Archaeology: Alexander-era port city identification debated between Indus delta sites.
+  Corpora: iml, maha_ganguli
+============================================================
+Persia  (×9)  [mapped]
+  Confidence: high
+  Modern: Iran (Achaemenid and later empires)
+  Archaeology: Referenced in later epics and trade; Persepolis and Achaemenid archaeology.
+  Corpora: hmvp, iml, rama
+============================================================
+Tamil country  (×9)  [mapped]
+  Confidence: literary_historical
+  Modern: Tamil Nadu and Kerala
+  Archaeology: Sangam literary culture; megalithic burials and port sites.
+  Corpora: htss
+============================================================
+Kishkindhya  (×8)  [mapped]
+  Confidence: literary_traditional
+  Modern: Hampi region, Karnataka (traditional)
+  Archaeology: Vanara kingdom in Ramayana; identified with Vijayanagara–Hampi landscape.
+  Corpora: maha_ganguli
+============================================================
+Rasā  (×8)  [mapped]
+  Confidence: disputed_identification
+  Modern: Oxus (Amu Darya) or mythical river (disputed)
+  Archaeology: Rigvedic river in Nadistuti; often linked to Oxus or a western stream.
+  Corpora: rigveda_griffith
+============================================================
+Cauvery  (×7)  [mapped]
+  Confidence: high
+  Modern: Kaveri River
+  Archaeology: Core river of Chola heartland; irrigation and urban temple landscapes.
+  Corpora: htss
+============================================================
+Kaveri  (×7)  [mapped]
+  Confidence: high
+  Modern: Kaveri River
+  Archaeology: Core river of Chola heartland; irrigation and urban temple landscapes.
+  Corpora: dutt, maha_ganguli
+============================================================
+Pandyas  (×7)  [mapped]
+  Confidence: literary_historical
+  Modern: Tamil Nadu (south)
+  Archaeology: Sangam polity; Madurai megalithic and early historic inscriptions.
+  Corpora: dutt, maha_ganguli
+============================================================
+Sahya  (×7)  [mapped]
+  Confidence: high
+  Modern: Western Ghats (Sahyadri)
+  Archaeology: Coastal escarpment; Buddhist caves and monsoon ecology.
+  Corpora: db, lcc, maha_ganguli
+============================================================
+Surasena  (×7)  [mapped]
+  Confidence: literary_historical
+  Modern: Mathura region, Uttar Pradesh
+  Archaeology: Krishna–Vrishni heartland; Kushan archaeology peak.
+  Corpora: maha_ganguli
+============================================================
+Cholas  (×6)  [mapped]
+  Confidence: literary_historical
+  Modern: Tamil Nadu (Kaveri delta)
+  Archaeology: Major dynasty; temple urbanism and maritime trade archaeology.
+  Corpora: dutt, lcc, maha_ganguli
+============================================================
+Gandaki  (×6)  [mapped]
+  Confidence: high
+  Modern: Gandaki River, Nepal/India
+  Archaeology: Major Himalayan tributary; saligram stones and pilgrimage archaeology.
+  Corpora: maha_ganguli
+============================================================
+Iravati  (×6)  [mapped]
+  Confidence: high
+  Modern: Ravi River
+  Archaeology: Site of the Battle of the Ten Kings (Dasarajna) in tradition.
+  Corpora: maha_ganguli
+============================================================
+Anarta  (×5)  [mapped]
+  Confidence: literary_historical
+  Modern: North Gujarat / Kathiawar
+  Archaeology: Region of Dvaraka in Puranic geography; Harappan post-urban coasts nearby.
+  Corpora: maha_ganguli
+============================================================
+Asikni  (×5)  [mapped]
+  Confidence: high
+  Modern: Chenab River
+  Archaeology: Rigvedic eastern tributary of the Indus system.
+  Corpora: hmvp, maha_ganguli, rigveda_griffith
+============================================================
+Asmaka  (×5)  [mapped]
+  Confidence: literary_historical
+  Modern: Godavari valley (Andhra / Telangana)
+  Archaeology: Southernmost mahajanapada in traditional lists.
+  Corpora: maha_ganguli
+============================================================
+Kailasa mountain  (×5)  [mapped]
+  Confidence: traditional
+  Modern: Mount Kailash, Tibet
+  Archaeology: Sacred peak; archaeological focus on surrounding monasteries rather than summit.
+  Corpora: maha_ganguli
+============================================================
+Nepal  (×5)  [mapped]
+  Confidence: high
+  Modern: Nepal (Kathmandu Valley and hills)
+  Archaeology: Kathmandu Valley UNESCO sites; Licchavi inscriptions.
+  Corpora: db, dg, hmvp, ktm
+============================================================
+Sind  (×5)  [mapped]
+  Confidence: high
+  Modern: Sindh province, Pakistan
+  Archaeology: Lower Indus region; post-Harappan and Islamic archaeology.
+  Corpora: hmvp, odd, rama
+============================================================
+Ujjain  (×5)  [mapped]
+  Confidence: high
+  Modern: Ujjain, Madhya Pradesh
+  Archaeology: Mahajanapada capital of Avanti; astronomically important historic city.
+  Corpora: db, dg, gpu
+============================================================
+Yamunā  (×5)  [mapped]
+  Confidence: high
+  Modern: Yamuna River
+  Archaeology: Key tributary of the Ganga; paired with the Sarasvati and Ganga in Vedic geography. Dense historic and prehistoric settlement on its banks.
+  Corpora: av, hmvp, hyp, rigveda_griffith
+============================================================
+Anartas  (×4)  [mapped]
+  Confidence: literary_historical
+  Modern: North Gujarat / Kathiawar
+  Archaeology: Region of Dvaraka in Puranic geography; Harappan post-urban coasts nearby.
+  Corpora: maha_ganguli
+============================================================
+Brindaban  (×4)  [mapped]
+  Confidence: literary_historical
+  Modern: Vrindavan, Uttar Pradesh
+  Archaeology: Krishna pilgrimage center; medieval temple archaeology.
+  Corpora: hm, iml
+============================================================
+Dravida  (×4)  [mapped]
+  Confidence: literary_historical
+  Modern: Tamil Nadu and Kerala
+  Archaeology: Sangam literary culture; megalithic burials and port sites.
+  Corpora: maha_ganguli
+============================================================
+Kampilya  (×4)  [mapped]
+  Confidence: literary_historical
+  Modern: Kampil, Uttar Pradesh
+  Archaeology: Traditional South Panchala capital.
+  Corpora: maha_ganguli
+============================================================
+Kapilavastu  (×4)  [mapped]
+  Confidence: high
+  Modern: Kapilvastu district (Nepal/India border)
+  Archaeology: Buddha's childhood city; contested Tilaurakot vs Piprahwa excavations.
+  Corpora: hmvp
+============================================================
+Kashmir  (×4)  [mapped]
+  Confidence: high
+  Modern: Kashmir Valley
+  Archaeology: Burzahom Neolithic; historic temple and urban sites.
+  Corpora: hmvp, ift
+============================================================
+Magadh  (×4)  [mapped]
+  Confidence: high
+  Modern: South Bihar (Patna-Gaya region)
+  Archaeology: Political core of the Mauryan Empire; extensive early historic urban archaeology.
+  Corpora: dutt, rama
+============================================================
+Mallas  (×4)  [mapped]
+  Confidence: high
+  Modern: Kushinagar / Gorakhpur region
+  Archaeology: Buddha's death site; republican mahajanapada.
+  Corpora: maha_ganguli
+============================================================
+southern path  (×4)  [mapped]
+  Confidence: high
+  Modern: Deccan plateau, India
+  Archaeology: Broad region; diverse megalithic and early historic cultures.
+  Corpora: gpu, maha_ganguli
+============================================================
+Vindhyas  (×4)  [mapped]
+  Confidence: high
+  Modern: Vindhya Range, central India
+  Archaeology: Boundary between north and south in texts; rock shelters and forts.
+  Corpora: db, dutt, maha_ganguli
+============================================================
+Andhra  (×3)  [mapped]
+  Confidence: literary_historical
+  Modern: Andhra Pradesh / Telangana
+  Archaeology: Satavahana and Ikshvaku of Nagarjunakonda archaeology.
+  Corpora: maha_ganguli
+============================================================
+Asmakas  (×3)  [mapped]
+  Confidence: literary_historical
+  Modern: Godavari valley (Andhra / Telangana)
+  Archaeology: Southernmost mahajanapada in traditional lists.
+  Corpora: maha_ganguli
+============================================================
+Balkh  (×3)  [mapped]
+  Confidence: literary_historical
+  Modern: Balkh, Afghanistan (Bactria)
+  Archaeology: Bactrian city with deep Bronze Age–Islamic strata.
+  Corpora: db, iml, rama
+============================================================
+Chola  (×3)  [mapped]
+  Confidence: literary_historical
+  Modern: Tamil Nadu (Kaveri delta)
+  Archaeology: Major dynasty; temple urbanism and maritime trade archaeology.
+  Corpora: db, htss, maha_ganguli
+============================================================
+Ganges river  (×3)  [mapped]
+  Confidence: high
+  Modern: Ganges (Ganga) River
+  Archaeology: Major ritual and settlement corridor since the 1st millennium BCE; early urban centers appear along tributaries in the Gangetic plain.
+  Corpora: db, iml
+============================================================
+Kasmira  (×3)  [mapped]
+  Confidence: high
+  Modern: Kashmir Valley
+  Archaeology: Burzahom Neolithic; historic temple and urban sites.
+  Corpora: maha_ganguli
+============================================================
+Matsya kingdom  (×3)  [mapped]
+  Confidence: literary_historical
+  Modern: Rajasthan (Alwar/Bharatpur region)
+  Archaeology: Mahajanapada; Virata's kingdom in Mahabharata.
+  Corpora: dutt
+============================================================
+Saurashtra  (×3)  [mapped]
+  Confidence: high
+  Modern: Saurashtra peninsula, Gujarat
+  Archaeology: Harappan and Buddhist cave landscapes; Indo-Scythian material.
+  Corpora: maha_ganguli
+============================================================
+Surashtra  (×3)  [mapped]
+  Confidence: high
+  Modern: Saurashtra peninsula, Gujarat
+  Archaeology: Harappan and Buddhist cave landscapes; Indo-Scythian material.
+  Corpora: maha_ganguli
+============================================================
+Suvastu  (×3)  [mapped]
+  Confidence: high
+  Modern: Swat River
+  Archaeology: Gandhara region river; rich Buddhist-period archaeology.
+  Corpora: maha_ganguli, rigveda_griffith
+============================================================
+Vrindavana  (×3)  [mapped]
+  Confidence: literary_historical
+  Modern: Vrindavan, Uttar Pradesh
+  Archaeology: Krishna pilgrimage center; medieval temple archaeology.
+  Corpora: maha_ganguli
+============================================================
+Ahicchatra  (×2)  [mapped]
+  Confidence: high
+  Modern: Ramnagar (Bareilly district), Uttar Pradesh
+  Archaeology: Excavated North Panchala capital; PGW fortifications.
+  Corpora: maha_ganguli
+============================================================
+Berar  (×2)  [mapped]
+  Confidence: literary_historical
+  Modern: Vidarbha (Maharashtra)
+  Archaeology: Rukmini's kingdom in Mahabharata; Deccan megalithic and early historic sites.
+  Corpora: hmvp, rama
+============================================================
+Drishadvati  (×2)  [mapped]
+  Confidence: disputed_identification
+  Modern: Chautang / Drishadvati channel (Haryana)
+  Archaeology: With Sarasvati defines Brahmarshi/Brahmavarta in later tradition.
+  Corpora: hmvp, maha_ganguli
+============================================================
+Gauda  (×2)  [mapped]
+  Confidence: high
+  Modern: West Bengal and Bangladesh
+  Archaeology: Colonial and historic name cluster for Vanga.
+  Corpora: maha_ganguli
+============================================================
+Gokul  (×2)  [mapped]
+  Confidence: literary_historical
+  Modern: Gokul / Mathura district, Uttar Pradesh
+  Archaeology: Krishna youth traditions; part of Braj archaeology cluster.
+  Corpora: db
+============================================================
+Indus river  (×2)  [mapped]
+  Confidence: high
+  Modern: Indus River
+  Archaeology: Namesake of the Indus (Harappan) Civilization; Rigvedic 'Sindhu' refers to the river and sometimes the surrounding peoples.
+  Corpora: dutt, iml
+============================================================
+Krumu  (×2)  [mapped]
+  Confidence: high
+  Modern: Kurram River
+  Archaeology: Frontier river in Rigvedic lists.
+  Corpora: rigveda_griffith
+============================================================
+Kubha  (×2)  [mapped]
+  Confidence: high
+  Modern: Kabul River
+  Archaeology: Northwestern Rigvedic river; Kabul basin archaeology spans Bronze Age–Islamic.
+  Corpora: rigveda_griffith
+============================================================
+Lahore  (×2)  [mapped]
+  Confidence: literary_traditional
+  Modern: Lahore, Pakistan
+  Archaeology: Tradition links to Lav; Mughal and earlier urban layers.
+  Corpora: gork, kmu
+============================================================
+Narmadā  (×2)  [mapped]
+  Confidence: high
+  Modern: Narmada River
+  Archaeology: Sacred west-flowing river; Mesolithic–historic rock art and cities on banks.
+  Corpora: hmvp
+============================================================
+Nerbudda  (×2)  [mapped]
+  Confidence: high
+  Modern: Narmada River
+  Archaeology: Sacred west-flowing river; Mesolithic–historic rock art and cities on banks.
+  Corpora: cjw, hmvp
+============================================================
+Rajagriha  (×2)  [mapped]
+  Confidence: high
+  Modern: Rajgir, Bihar
+  Archaeology: Magadhan capital before Pataliputra; cyclopean walls.
+  Corpora: maha_ganguli
+============================================================
+Susoma  (×2)  [mapped]
+  Confidence: disputed_identification
+  Modern: Uncertain (Rigvedic river name)
+  Archaeology: Paired with Arjikiya in Nadistuti hymns.
+  Corpora: rigveda_griffith
+============================================================
+Sutudri  (×2)  [mapped]
+  Confidence: high
+  Modern: Sutlej River
+  Archaeology: Easternmost of the classic seven rivers in many lists.
+  Corpora: rigveda_griffith
+============================================================
+Virata's kingdom  (×2)  [mapped]
+  Confidence: literary_historical
+  Modern: Jaipur / Alwar region (Matsya, traditional)
+  Archaeology: Pandava exile court; Bairat (Viratnagar) has Buddhist and historic remains.
+  Corpora: maha_ganguli
+============================================================
+Western Sea  (×2)  [mapped]
+  Confidence: high
+  Modern: Arabian Sea
+  Archaeology: Maritime trade with Rome and Arabia; port sites on Gujarat and Kerala.
+  Corpora: dutt, rama
+============================================================
+Yamuna river  (×2)  [mapped]
+  Confidence: high
+  Modern: Yamuna River
+  Archaeology: Key tributary of the Ganga; paired with the Sarasvati and Ganga in Vedic geography. Dense historic and prehistoric settlement on its banks.
+  Corpora: hmvp, maha_ganguli
+============================================================
+Ahichatra  (×1)  [mapped]
+  Confidence: high
+  Modern: Ramnagar (Bareilly district), Uttar Pradesh
+  Archaeology: Excavated North Panchala capital; PGW fortifications.
+  Corpora: maha_ganguli
+============================================================
+Arabian Sea  (×1)  [mapped]
+  Confidence: high
+  Modern: Arabian Sea
+  Archaeology: Maritime trade with Rome and Arabia; port sites on Gujarat and Kerala.
+  Corpora: iml
+============================================================
+Ayodhyā  (×1)  [mapped]
+  Confidence: high
+  Modern: Ayodhya, Uttar Pradesh
+  Archaeology: Ramayana capital; extensive multi-period excavation (Saketa layers).
+  Corpora: gpu
+============================================================
+Bactria  (×1)  [mapped]
+  Confidence: literary_historical
+  Modern: Northern Afghanistan / Tajikistan
+  Archaeology: Greco-Bactrian and Kushan archaeology; Balkh ancient city.
+  Corpora: iml
+============================================================
+Banaras  (×1)  [mapped]
+  Confidence: high
+  Modern: Varanasi (Banaras), Uttar Pradesh
+  Archaeology: Among the world's longest continuously occupied cities; Vedic and Buddhist texts reference Kashi.
+  Corpora: maha_ganguli
+============================================================
+Banga  (×1)  [mapped]
+  Confidence: literary_historical
+  Modern: Bengal (West Bengal / Bangladesh)
+  Archaeology: Eastern mahajanapada; early historic ports and Buddhist missions.
+  Corpora: maha_ganguli
+============================================================
+Beas  (×1)  [mapped]
+  Confidence: high
+  Modern: Beas River
+  Archaeology: Rigvedic river of the Punjab pentapotamia.
+  Corpora: maha_ganguli
+============================================================
+Burma  (×1)  [mapped]
+  Confidence: literary_historical
+  Modern: Myanmar
+  Archaeology: Suvarnabhumi traditions; Pagan and Pyu archaeology.
+  Corpora: iml
+============================================================
+Chambal  (×1)  [mapped]
+  Confidence: high
+  Modern: Chambal River
+  Archaeology: Yamuna tributary; Mesolithic rock shelters and Rajput-era forts.
+  Corpora: dutt
+============================================================
+Chenab  (×1)  [mapped]
+  Confidence: high
+  Modern: Chenab River
+  Archaeology: Rigvedic eastern tributary of the Indus system.
+  Corpora: maha_ganguli
+============================================================
+Cheras  (×1)  [mapped]
+  Confidence: literary_historical
+  Modern: Kerala / western Tamil Nadu
+  Archaeology: West-coast Sangam kingdom; spice trade ports.
+  Corpora: dutt
+============================================================
+Godāvarī  (×1)  [mapped]
+  Confidence: high
+  Modern: Godavari River
+  Archaeology: Major Deccan river; Buddhist and Hindu sacred sites along course.
+  Corpora: hmvp
+============================================================
+Gāndhāra  (×1)  [mapped]
+  Confidence: high
+  Modern: Peshawar Valley and northwest Pakistan / eastern Afghanistan
+  Archaeology: Crossroads of South and Central Asia; Rigvedic hymns and later Buddhist art flourished here.
+  Corpora: hmvp
+============================================================
+ilium  (×1)  [mapped]
+  Confidence: high
+  Modern: Hisarlik, Çanakkale Province, Turkey
+  Archaeology: Multi-period tell identified with Homeric Troy; Schliemann and later excavations exposed nine cities.
+  Corpora: av
+============================================================
+Jhelum  (×1)  [mapped]
+  Confidence: high
+  Modern: Jhelum River
+  Archaeology: One of the five major Punjab tributaries in Vedic geography.
+  Corpora: maha_ganguli
+============================================================
+Kashi  (×1)  [mapped]
+  Confidence: high
+  Modern: Varanasi (Banaras), Uttar Pradesh
+  Archaeology: Among the world's longest continuously occupied cities; Vedic and Buddhist texts reference Kashi.
+  Corpora: maha_ganguli
+============================================================
+Malla  (×1)  [mapped]
+  Confidence: high
+  Modern: Kushinagar / Gorakhpur region
+  Archaeology: Buddha's death site; republican mahajanapada.
+  Corpora: maha_ganguli
+============================================================
+Manasasarovara  (×1)  [mapped]
+  Confidence: high
+  Modern: Lake Manasarovar, Tibet
+  Archaeology: Pilgrimage lake with Kailash; Tibetan Buddhist and Hindu sacred geography.
+  Corpora: maha_ganguli
+============================================================
+Mathurā  (×1)  [mapped]
+  Confidence: high
+  Modern: Mathura, Uttar Pradesh
+  Archaeology: Major city; Krishna traditions; Kushan archaeology.
+  Corpora: gpu
+============================================================
+Panjab  (×1)  [mapped]
+  Confidence: high
+  Modern: Punjab (India and Pakistan)
+  Archaeology: Five-river region; core Rigvedic and Harappan archaeology.
+  Corpora: ift
+============================================================
+Parushni  (×1)  [mapped]
+  Confidence: high
+  Modern: Ravi River
+  Archaeology: Site of the Battle of the Ten Kings (Dasarajna) in tradition.
+  Corpora: av
+============================================================
+Peukelaotis  (×1)  [mapped]
+  Confidence: high
+  Modern: Charsadda, Pakistan
+  Archaeology: Gandhara capital before Taxila prominence; Bala Hisar mound.
+  Corpora: dutt
+============================================================
+river Krishna  (×1)  [mapped]
+  Confidence: high
+  Modern: Krishna River
+  Archaeology: Major peninsular river; Satavahana and medieval capitals on banks.
+  Corpora: odd
+============================================================
+Saraju  (×1)  [mapped]
+  Confidence: high
+  Modern: Sarayu / Ghaghara river system
+  Archaeology: River of Ayodhya in Ramayana; historic ghats and multi-period settlement.
+  Corpora: db
+============================================================
+Simhala  (×1)  [mapped]
+  Confidence: high
+  Modern: Sri Lanka
+  Archaeology: Ramayana and Buddhist chronicles; Anuradhapura archaeology.
+  Corpora: db
+============================================================
+Sutlej  (×1)  [mapped]
+  Confidence: high
+  Modern: Sutlej River
+  Archaeology: Easternmost of the classic seven rivers in many lists.
+  Corpora: maha_ganguli
+============================================================
+Takshashila  (×1)  [mapped]
+  Confidence: high
+  Modern: Taxila, Punjab (Pakistan)
+  Archaeology: Renowned ancient university city; multi-period urban mounds (Bhir, Sirkap, Sirsukh).
+  Corpora: maha_ganguli
+============================================================
+Tamraparni  (×1)  [mapped]
+  Confidence: high
+  Modern: Thamirabarani / Tambraparni (Tamil Nadu)
+  Archaeology: Sangam-era riverine polities; links to Lanka traditions in some texts.
+  Corpora: maha_ganguli
+============================================================
+Taxila  (×1)  [mapped]
+  Confidence: high
+  Modern: Taxila, Punjab (Pakistan)
+  Archaeology: Renowned ancient university city; multi-period urban mounds (Bhir, Sirkap, Sirsukh).
+  Corpora: dutt
+============================================================
+Troy  (×1)  [mapped]
+  Confidence: high
+  Modern: Hisarlik, Çanakkale Province, Turkey
+  Archaeology: Multi-period tell identified with Homeric Troy; Schliemann and later excavations exposed nine cities.
+  Corpora: iml
+============================================================
+Vitastā  (×1)  [mapped]
+  Confidence: high
+  Modern: Jhelum River
+  Archaeology: One of the five major Punjab tributaries in Vedic geography.
+  Corpora: hmvp

@@ -1,0 +1,16 @@
+{
+  "id": "rigveda_griffith:5:21",
+  "corpus_id": "rigveda_griffith",
+  "corpus_name": "Rig Veda",
+  "translator": "Ralph T.H. Griffith",
+  "year": 1896,
+  "title": "HYMN XXI. Agni.",
+  "book": 5,
+  "hymn": 21,
+  "section": "rv05021",
+  "text": "2 For well, O Agni, art thou pleased when thou art kindled mid mankind\n3 Thee have all Gods of one accord established as their messenger\n4 Let mortal man adore your God, Agni, with worship due to Gods",
+  "line_count": 3,
+  "char_count": 200,
+  "source_url": "https://www.sacred-texts.com/hin/rigveda/rv05021.htm",
+  "scraped_at": "2026-05-31T06:50:56.023198+00:00"
+}

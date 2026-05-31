@@ -1,6 +1,6 @@
 # Deploy Archaeo NLP
 
-The app is a **FastAPI + uvicorn** server (`web/server.py`). It needs the **`data/`** folder (corpus + gazetteers). That folder is **~400MB** and is **gitignored** by default (`data/hin/`, `data/vedas/`), so a plain `git push` deploy will **not** include your scraped texts unless you change that.
+The app is a **FastAPI + uvicorn** server (`web/server.py`). It needs the **`data/`** folder (corpus + gazetteers). That folder is **~400MB** and is **included in this repository** (large `git clone`).
 
 ## Fastest: Docker on your machine (smoke test)
 
@@ -14,10 +14,8 @@ Open http://127.0.0.1:8000/vedas
 
 ## Deploy to Render (recommended, free tier)
 
-1. Commit deployment files; **include corpus data** (pick one):
-   - **Option A:** Temporarily allow data in git (large repo), or use [Git LFS](https://git-lfs.com/) for `data/hin/` and `data/vedas/`.
-   - **Option B:** Build Docker image locally and push to Docker Hub / GHCR, then point Render at the image.
-2. Push to GitHub.
+1. Push to GitHub (corpus data is already in the repo).
+2. Connect Render to the repo.
 3. [Render](https://render.com) → **New → Blueprint** (or Web Service) → connect repo.
 4. Render reads `render.yaml` and builds the `Dockerfile`.
 5. Set **Instance type** with ≥512MB RAM (sklearn loads at startup).

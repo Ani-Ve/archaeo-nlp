@@ -1,0 +1,15 @@
+{
+  "source": "/hin/index.htm",
+  "base_url": "https://www.sacred-texts.com",
+  "scraped_at": "2026-05-31T06:59:22.674865+00:00",
+  "corpora": [
+    {
+      "corpus_id": "rigveda_griffith",
+      "discovered": 1029,
+      "scraped": 1024,
+      "skipped": 5,
+      "failed": 0,
+      "errors": []
+    }
+  ]
+}

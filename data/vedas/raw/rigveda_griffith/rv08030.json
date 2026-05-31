@@ -1,0 +1,16 @@
+{
+  "id": "rigveda_griffith:8:30",
+  "corpus_id": "rigveda_griffith",
+  "corpus_name": "Rig Veda",
+  "translator": "Ralph T.H. Griffith",
+  "year": 1896,
+  "title": "HYMN XXX. Viśvedevas.",
+  "book": 8,
+  "hymn": 30,
+  "section": "rv08030",
+  "text": "2 Thus be ye lauded, ye destroyers of the foe, ye Three-and-Thirty Deities\n3 As such defend and succour us, with benedictions speak to us:\n4 Ye Deities who stay with us, and all ye Gods of all mankind",
+  "line_count": 3,
+  "char_count": 200,
+  "source_url": "https://www.sacred-texts.com/hin/rigveda/rv08030.htm",
+  "scraped_at": "2026-05-31T06:54:28.597142+00:00"
+}

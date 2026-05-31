@@ -1,0 +1,16 @@
+{
+  "id": "rigveda_griffith:5:23",
+  "corpus_id": "rigveda_griffith",
+  "corpus_name": "Rig Veda",
+  "translator": "Ralph T.H. Griffith",
+  "year": 1896,
+  "title": "HYMN XXIII. Agni.",
+  "book": 5,
+  "hymn": 23,
+  "section": "rv05023",
+  "text": "2 Victorious Agni, bring to us the wealth that vanquisheth in war;\n3 For all the folk with one accord, whose sacred grass is trimmed and strewn\n4 For he, the God of all men, hath gotten him might that quelleth foes",
+  "line_count": 3,
+  "char_count": 214,
+  "source_url": "https://www.sacred-texts.com/hin/rigveda/rv05023.htm",
+  "scraped_at": "2026-05-31T06:50:57.559744+00:00"
+}

@@ -1,0 +1,16 @@
+{
+  "id": "rigveda_griffith:2:42",
+  "corpus_id": "rigveda_griffith",
+  "corpus_name": "Rig Veda",
+  "translator": "Ralph T.H. Griffith",
+  "year": 1896,
+  "title": "HYMN XLII Kapiñjala.",
+  "book": 2,
+  "hymn": 42,
+  "section": "rv02042",
+  "text": "2 Let not the falcon kill thee, nor the eagle let not the arrow-bearing archer reach thee\n3 Bringing good tidings, Bird of happy omen, call thou out loudly southward of our dwellings",
+  "line_count": 2,
+  "char_count": 182,
+  "source_url": "https://www.sacred-texts.com/hin/rigveda/rv02042.htm",
+  "scraped_at": "2026-05-31T06:49:06.223433+00:00"
+}

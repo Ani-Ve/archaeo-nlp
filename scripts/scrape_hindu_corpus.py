@@ -71,15 +71,34 @@ def main() -> int:
         skip = set(args.skip or [])
         raw_root = args.output / "raw"
         catalog = scraper.load_catalog(refresh=args.refresh_catalog)
+
+        def _needs_scrape(cid: str) -> bool:
+            raw_dir = raw_root / cid
+            if not raw_dir.is_dir():
+                return True
+            pages = [
+                p
+                for p in raw_dir.glob("*.json")
+                if not p.name.startswith("_")
+            ]
+            return len(pages) == 0
+
         collection_ids = [
-            c.id
-            for c in catalog
-            if c.id not in skip and not (raw_root / c.id).is_dir()
+            c.id for c in catalog if c.id not in skip and _needs_scrape(c.id)
         ]
-        print(f"Only missing: {len(collection_ids)} collections")
+        print(f"Only missing/incomplete: {len(collection_ids)} collections")
+        if not collection_ids:
+            print("Nothing to scrape.")
+            return 0
+        # Stale checkpoints can mark URLs done while raw/ is empty — reset them.
+        for cid in collection_ids:
+            checkpoint = args.output / "checkpoints" / f"{cid}.json"
+            if checkpoint.is_file():
+                checkpoint.unlink()
+                print(f"  reset checkpoint: {cid}")
 
     stats = scraper.scrape_all(
-        collection_ids=collection_ids,
+        collection_ids=collection_ids if collection_ids is not None else None,
         skip_ids=args.skip,
         limit=args.limit,
         resume=not args.no_resume,

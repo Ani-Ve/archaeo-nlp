@@ -1,0 +1,16 @@
+{
+  "id": "rigveda_griffith:7:12",
+  "corpus_id": "rigveda_griffith",
+  "corpus_name": "Rig Veda",
+  "translator": "Ralph T.H. Griffith",
+  "year": 1896,
+  "title": "HYMN XII. Agni.",
+  "book": 7,
+  "hymn": 12,
+  "section": "rv07012",
+  "text": "2 Through his great might o’ercoming all misfortunes, praised in the house is Agni Jātavedas\n3 O Agni, thou art Varuṇa and Mitra: Vasisthas with their holy hymns exalt thee",
+  "line_count": 2,
+  "char_count": 172,
+  "source_url": "https://www.sacred-texts.com/hin/rigveda/rv07012.htm",
+  "scraped_at": "2026-05-31T06:52:54.255960+00:00"
+}

@@ -93,6 +93,17 @@ def extract_page_text(html: str, url: str) -> dict:
                 continue
             lines.append(ln)
 
+    if not lines:
+        # Sanskrit / older layouts often put text in tables or bare body nodes.
+        for ln in _lines_from_element(body):
+            if _is_boilerplate(ln):
+                continue
+            if ln.lower() in {"index", "english", "next", "previous", "sacred texts", "hinduism"}:
+                continue
+            if ATTRIBUTION.search(ln) and len(ln) < 120:
+                continue
+            lines.append(ln)
+
     # De-duplicate consecutive identical lines (nav repeats)
     deduped: list[str] = []
     for ln in lines:

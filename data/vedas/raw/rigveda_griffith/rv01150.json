@@ -1,0 +1,16 @@
+{
+  "id": "rigveda_griffith:1:150",
+  "corpus_id": "rigveda_griffith",
+  "corpus_name": "Rig Veda",
+  "translator": "Ralph T.H. Griffith",
+  "year": 1896,
+  "title": "HYMN CL. Agni.",
+  "book": 1,
+  "hymn": 150,
+  "section": "rv01150",
+  "text": "2 Thou who ne’er movest thee to aid the indolent, the godless man\n3 Splendid, O Singer, is that man, mightiest of the great in heaven",
+  "line_count": 2,
+  "char_count": 133,
+  "source_url": "https://www.sacred-texts.com/hin/rigveda/rv01150.htm",
+  "scraped_at": "2026-05-31T06:48:02.037374+00:00"
+}

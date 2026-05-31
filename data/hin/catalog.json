@@ -1,0 +1,821 @@
+[
+  {
+    "id": "av",
+    "name": "The Hymns of the Atharvaveda",
+    "index_url": "https://www.sacred-texts.com/hin/av/index.htm",
+    "path_prefix": "/hin/av/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "bain",
+    "name": "Bain",
+    "index_url": "https://www.sacred-texts.com/hin/bain/index.htm",
+    "path_prefix": "/hin/bain/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "bgs",
+    "name": "The Bhagavad Gita in Sanskrit",
+    "index_url": "https://www.sacred-texts.com/hin/bgs/index.htm",
+    "path_prefix": "/hin/bgs/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "bilhana",
+    "name": "Black Marigolds",
+    "index_url": "https://www.sacred-texts.com/hin/bilhana/index.htm",
+    "path_prefix": "/hin/bilhana/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "brk",
+    "name": "Brahma-Knowledge",
+    "index_url": "https://www.sacred-texts.com/hin/brk/index.htm",
+    "path_prefix": "/hin/brk/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "cjw",
+    "name": "The Crest-Jewel of Wisdom",
+    "index_url": "https://www.sacred-texts.com/hin/cjw/index.htm",
+    "path_prefix": "/hin/cjw/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "dast",
+    "name": "Dakshinamurti Stotra",
+    "index_url": "https://www.sacred-texts.com/hin/dast/index.htm",
+    "path_prefix": "/hin/dast/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "db",
+    "name": "The S'rimad Dev\u00ee Bh\u00e2gawatam",
+    "index_url": "https://www.sacred-texts.com/hin/db/index.htm",
+    "path_prefix": "/hin/db/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "dg",
+    "name": "The Dev\u00ee Gita",
+    "index_url": "https://www.sacred-texts.com/hin/dg/index.htm",
+    "path_prefix": "/hin/dg/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "dutt",
+    "name": "The Ramayana and Mahabharata",
+    "index_url": "https://www.sacred-texts.com/hin/dutt/index.htm",
+    "path_prefix": "/hin/dutt/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "etc",
+    "name": "Journal Articles: Hinduism",
+    "index_url": "https://www.sacred-texts.com/hin/etc/index.htm",
+    "path_prefix": "/hin/etc/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "ftu",
+    "name": "From the Upanishads",
+    "index_url": "https://www.sacred-texts.com/hin/ftu/index.htm",
+    "path_prefix": "/hin/ftu/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "gita",
+    "name": "The Bhagavad Gita",
+    "index_url": "https://www.sacred-texts.com/hin/gita/agsgita.htm",
+    "path_prefix": "/hin/gita/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "gita_2",
+    "name": "The Bhagavad Gita",
+    "index_url": "https://www.sacred-texts.com/hin/gita/index.htm",
+    "path_prefix": "/hin/gita/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "gork",
+    "name": "The Gospel of Ramakrishna",
+    "index_url": "https://www.sacred-texts.com/hin/gork/index.htm",
+    "path_prefix": "/hin/gork/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "gpu",
+    "name": "The Garuda Purana",
+    "index_url": "https://www.sacred-texts.com/hin/gpu/index.htm",
+    "path_prefix": "/hin/gpu/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "gsoy",
+    "name": "Great Systems of Yoga",
+    "index_url": "https://www.sacred-texts.com/hin/gsoy/index.htm",
+    "path_prefix": "/hin/gsoy/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "hby",
+    "name": "How To Be A Yogi",
+    "index_url": "https://www.sacred-texts.com/hin/hby/index.htm",
+    "path_prefix": "/hin/hby/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "hm",
+    "name": "Hindu Mysticism",
+    "index_url": "https://www.sacred-texts.com/hin/hm/index.htm",
+    "path_prefix": "/hin/hm/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "hmvp",
+    "name": "Hindu Mythology, Vedic and Puranic",
+    "index_url": "https://www.sacred-texts.com/hin/hmvp/index.htm",
+    "path_prefix": "/hin/hmvp/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "htss",
+    "name": "Hymns of the Tamil Saivite Saints",
+    "index_url": "https://www.sacred-texts.com/hin/htss/index.htm",
+    "path_prefix": "/hin/htss/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "hyp",
+    "name": "The Hatha Yoga Pradipika",
+    "index_url": "https://www.sacred-texts.com/hin/hyp/index.htm",
+    "path_prefix": "/hin/hyp/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "ift",
+    "name": "Indian Fairy Tales",
+    "index_url": "https://www.sacred-texts.com/hin/ift/index.htm",
+    "path_prefix": "/hin/ift/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "iml",
+    "name": "Indian Myth and Legend",
+    "index_url": "https://www.sacred-texts.com/hin/iml/index.htm",
+    "path_prefix": "/hin/iml/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "kmu",
+    "name": "Kundalini: The Mother of the Universe",
+    "index_url": "https://www.sacred-texts.com/hin/kmu/index.htm",
+    "path_prefix": "/hin/kmu/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "ktm",
+    "name": "Kali the Mother",
+    "index_url": "https://www.sacred-texts.com/hin/ktm/index.htm",
+    "path_prefix": "/hin/ktm/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "kyog",
+    "name": "Karma-Yoga",
+    "index_url": "https://www.sacred-texts.com/hin/kyog/index.htm",
+    "path_prefix": "/hin/kyog/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "lad",
+    "name": "Love and Death",
+    "index_url": "https://www.sacred-texts.com/hin/lad/index.htm",
+    "path_prefix": "/hin/lad/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "lcc",
+    "name": "The Little Clay Cart",
+    "index_url": "https://www.sacred-texts.com/hin/lcc/index.htm",
+    "path_prefix": "/hin/lcc/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "maha_ganguli",
+    "name": "Mahabharata (Ganguli)",
+    "index_url": "https://www.sacred-texts.com/hin/maha/index.htm",
+    "path_prefix": "/hin/maha/",
+    "translator": "Kisari Mohan Ganguli",
+    "year": 1896,
+    "zip_url": "https://www.sacred-texts.com/hin/maha/mahatxt.zip"
+  },
+  {
+    "id": "manu_htm",
+    "name": "The Laws of Manu",
+    "index_url": "https://www.sacred-texts.com/hin/manu.htm",
+    "path_prefix": "/hin/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "mbs",
+    "name": "The Mahabharata in Sanskrit",
+    "index_url": "https://www.sacred-texts.com/hin/mbs/index.htm",
+    "path_prefix": "/hin/mbs/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "niv",
+    "name": "Nivedita",
+    "index_url": "https://www.sacred-texts.com/hin/niv/index.htm",
+    "path_prefix": "/hin/niv/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "odd",
+    "name": "Old Deccan Days",
+    "index_url": "https://www.sacred-texts.com/hin/odd/index.htm",
+    "path_prefix": "/hin/odd/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "psa",
+    "name": "The Prem Sagur",
+    "index_url": "https://www.sacred-texts.com/hin/psa/index.htm",
+    "path_prefix": "/hin/psa/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "rama",
+    "name": "R\u00e1m\u00e1yan Of V\u00e1lm\u00edki",
+    "index_url": "https://www.sacred-texts.com/hin/rama/index.htm",
+    "path_prefix": "/hin/rama/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "rigveda",
+    "name": "The Rig-Veda",
+    "index_url": "https://www.sacred-texts.com/hin/rigveda/index.htm",
+    "path_prefix": "/hin/rigveda/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "rls",
+    "name": "Ramakrishna, His Life and Sayings",
+    "index_url": "https://www.sacred-texts.com/hin/rls/index.htm",
+    "path_prefix": "/hin/rls/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "rvsan",
+    "name": "Rig-Veda (Sanskrit)",
+    "index_url": "https://www.sacred-texts.com/hin/rvsan/index.htm",
+    "path_prefix": "/hin/rvsan/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "rwy",
+    "name": "Relax with Yoga",
+    "index_url": "https://www.sacred-texts.com/hin/rwy/index.htm",
+    "path_prefix": "/hin/rwy/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "rys",
+    "name": "The Ramayana in Sanskrit",
+    "index_url": "https://www.sacred-texts.com/hin/rys/index.htm",
+    "path_prefix": "/hin/rys/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "sak",
+    "name": "The S\u00e1nkhya Aphorisms of Kapila",
+    "index_url": "https://www.sacred-texts.com/hin/sak/index.htm",
+    "path_prefix": "/hin/sak/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "sbe01",
+    "name": "The Upanishads, Part I (SBE 1)",
+    "index_url": "https://www.sacred-texts.com/hin/sbe01/index.htm",
+    "path_prefix": "/hin/sbe01/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "sbe02",
+    "name": "The Sacred Laws of the \u00c2ryas, Part I (SBE 2)",
+    "index_url": "https://www.sacred-texts.com/hin/sbe02/index.htm",
+    "path_prefix": "/hin/sbe02/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "sbe07",
+    "name": "The Institutes of Vishnu (SBE 7)",
+    "index_url": "https://www.sacred-texts.com/hin/sbe07/index.htm",
+    "path_prefix": "/hin/sbe07/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "sbe08",
+    "name": "The Bhagavadg\u00eet\u00e2 (SBE 8)",
+    "index_url": "https://www.sacred-texts.com/hin/sbe08/index.htm",
+    "path_prefix": "/hin/sbe08/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "sbe14",
+    "name": "The Sacred Laws of the \u00c2ryas, Part II (SBE 14)",
+    "index_url": "https://www.sacred-texts.com/hin/sbe14/index.htm",
+    "path_prefix": "/hin/sbe14/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "sbe15",
+    "name": "The Upanishads, Part II (SBE 15)",
+    "index_url": "https://www.sacred-texts.com/hin/sbe15/index.htm",
+    "path_prefix": "/hin/sbe15/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "sbe29",
+    "name": "The Grihya Sutras, Part 1 (SBE 29)",
+    "index_url": "https://www.sacred-texts.com/hin/sbe29/index.htm",
+    "path_prefix": "/hin/sbe29/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "sbe30",
+    "name": "The Grihya Sutras, Part 2 (SBE 30)",
+    "index_url": "https://www.sacred-texts.com/hin/sbe30/index.htm",
+    "path_prefix": "/hin/sbe30/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "sbe32",
+    "name": "Vedic Hymns, Part I (SBE 32)",
+    "index_url": "https://www.sacred-texts.com/hin/sbe32/index.htm",
+    "path_prefix": "/hin/sbe32/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "sbe33",
+    "name": "The Minor Law Books (SBE 33)",
+    "index_url": "https://www.sacred-texts.com/hin/sbe33/index.htm",
+    "path_prefix": "/hin/sbe33/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "sbe34",
+    "name": "The Ved\u00e2nt\u00e2-S\u00fbtras Part I (SBE 34)",
+    "index_url": "https://www.sacred-texts.com/hin/sbe34/index.htm",
+    "path_prefix": "/hin/sbe34/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "sbe38",
+    "name": "The Ved\u00e2nt\u00e2-S\u00fbtras Part II (SBE 38)",
+    "index_url": "https://www.sacred-texts.com/hin/sbe38/index.htm",
+    "path_prefix": "/hin/sbe38/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "sbe42",
+    "name": "The Atharva-Veda",
+    "index_url": "https://www.sacred-texts.com/hin/sbe42/index.htm",
+    "path_prefix": "/hin/sbe42/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "sbe46",
+    "name": "Vedic Hymns, Part II (SBE 46)",
+    "index_url": "https://www.sacred-texts.com/hin/sbe46/index.htm",
+    "path_prefix": "/hin/sbe46/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "sbe48",
+    "name": "The Ved\u00e2nt\u00e2-S\u00fbtras (SBE 48)",
+    "index_url": "https://www.sacred-texts.com/hin/sbe48/index.htm",
+    "path_prefix": "/hin/sbe48/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "sbg",
+    "name": "Srimad-Bhagavad-Gita",
+    "index_url": "https://www.sacred-texts.com/hin/sbg/index.htm",
+    "path_prefix": "/hin/sbg/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "sbr",
+    "name": "Satapatha Brahmana",
+    "index_url": "https://www.sacred-texts.com/hin/sbr/index.htm",
+    "path_prefix": "/hin/sbr/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "sbr_2",
+    "name": "Satapatha Brahmana, Part I (SBE12)",
+    "index_url": "https://www.sacred-texts.com/hin/sbr/sbe12/index.htm",
+    "path_prefix": "/hin/sbr/sbe12/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "sbr_3",
+    "name": "Satapatha Brahmana, Part II (SBE26)",
+    "index_url": "https://www.sacred-texts.com/hin/sbr/sbe26/index.htm",
+    "path_prefix": "/hin/sbr/sbe26/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "sbr_4",
+    "name": "Satapatha Brahmana, Part III (SBE41)",
+    "index_url": "https://www.sacred-texts.com/hin/sbr/sbe41/index.htm",
+    "path_prefix": "/hin/sbr/sbe41/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "sbr_5",
+    "name": "Satapatha Brahmana, Part IV (SBE43)",
+    "index_url": "https://www.sacred-texts.com/hin/sbr/sbe43/index.htm",
+    "path_prefix": "/hin/sbr/sbe43/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "sbr_6",
+    "name": "Satapatha Brahmana, Part V (SBE44)",
+    "index_url": "https://www.sacred-texts.com/hin/sbr/sbe44/index.htm",
+    "path_prefix": "/hin/sbr/sbe44/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "seh",
+    "name": "Studies from an Eastern Home",
+    "index_url": "https://www.sacred-texts.com/hin/seh/index.htm",
+    "path_prefix": "/hin/seh/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "sha",
+    "name": "Kalidasa: Translations of Shakuntala and Other Works",
+    "index_url": "https://www.sacred-texts.com/hin/sha/index.htm",
+    "path_prefix": "/hin/sha/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "sok",
+    "name": "Songs of Kab\u00eer",
+    "index_url": "https://www.sacred-texts.com/hin/sok/index.htm",
+    "path_prefix": "/hin/sok/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "sv_htm",
+    "name": "The Sama-Veda",
+    "index_url": "https://www.sacred-texts.com/hin/sv.htm",
+    "path_prefix": "/hin/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "tagore",
+    "name": "Tagore",
+    "index_url": "https://www.sacred-texts.com/hin/tagore/index.htm",
+    "path_prefix": "/hin/tagore/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "tagore_2",
+    "name": "Gitanjali",
+    "index_url": "https://www.sacred-texts.com/hin/tagore/gitnjali.htm",
+    "path_prefix": "/hin/tagore/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "tagore_3",
+    "name": "Saddhana, The Realisation of Life",
+    "index_url": "https://www.sacred-texts.com/hin/tagore/sadh/index.htm",
+    "path_prefix": "/hin/tagore/sadh/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "tagore_4",
+    "name": "The Crescent Moon",
+    "index_url": "https://www.sacred-texts.com/hin/tagore/cresmoon/index.htm",
+    "path_prefix": "/hin/tagore/cresmoon/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "tagore_5",
+    "name": "Fruit-Gathering",
+    "index_url": "https://www.sacred-texts.com/hin/tagore/frutgath.htm",
+    "path_prefix": "/hin/tagore/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "tagore_6",
+    "name": "Stray Birds",
+    "index_url": "https://www.sacred-texts.com/hin/tagore/strybrds.htm",
+    "path_prefix": "/hin/tagore/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "tagore_7",
+    "name": "The Home and the World",
+    "index_url": "https://www.sacred-texts.com/hin/tagore/homewrld/index.htm",
+    "path_prefix": "/hin/tagore/homewrld/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "tagore_8",
+    "name": "Thought Relics",
+    "index_url": "https://www.sacred-texts.com/hin/tagore/tr/index.htm",
+    "path_prefix": "/hin/tagore/tr/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "tmu",
+    "name": "Thirty Minor Upanishads",
+    "index_url": "https://www.sacred-texts.com/hin/tmu/index.htm",
+    "path_prefix": "/hin/tmu/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "tsb",
+    "name": "The Transmigration of the Seven Brahmans",
+    "index_url": "https://www.sacred-texts.com/hin/tsb/index.htm",
+    "path_prefix": "/hin/tsb/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "ttg",
+    "name": "Twenty-two Goblins",
+    "index_url": "https://www.sacred-texts.com/hin/ttg/index.htm",
+    "path_prefix": "/hin/ttg/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "upan",
+    "name": "Upanishads",
+    "index_url": "https://www.sacred-texts.com/hin/upan/index.htm",
+    "path_prefix": "/hin/upan/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "vedaread_htm",
+    "name": "A Vedic Reader for Students",
+    "index_url": "https://www.sacred-texts.com/hin/vedaread.htm",
+    "path_prefix": "/hin/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "vov",
+    "name": "Verses of Vemana",
+    "index_url": "https://www.sacred-texts.com/hin/vov/index.htm",
+    "path_prefix": "/hin/vov/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "vp",
+    "name": "The Vishnu Purana",
+    "index_url": "https://www.sacred-texts.com/hin/vp/index.htm",
+    "path_prefix": "/hin/vp/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "wil",
+    "name": "The Web of Indian Life",
+    "index_url": "https://www.sacred-texts.com/hin/wil/index.htm",
+    "path_prefix": "/hin/wil/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "wos",
+    "name": "Select Works of Sri Sankaracharya",
+    "index_url": "https://www.sacred-texts.com/hin/wos/index.htm",
+    "path_prefix": "/hin/wos/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "wyv",
+    "name": "The Texts of the White Yajurveda",
+    "index_url": "https://www.sacred-texts.com/hin/wyv/index.htm",
+    "path_prefix": "/hin/wyv/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "yoga",
+    "name": "Yoga",
+    "index_url": "https://www.sacred-texts.com/hin/yoga/index.htm",
+    "path_prefix": "/hin/yoga/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "yogasutr_htm",
+    "name": "The Yoga Sutras of Patanjali",
+    "index_url": "https://www.sacred-texts.com/hin/yogasutr.htm",
+    "path_prefix": "/hin/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "ysp",
+    "name": "The Yoga Sutras of Patanjali",
+    "index_url": "https://www.sacred-texts.com/hin/ysp/index.htm",
+    "path_prefix": "/hin/ysp/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "yv",
+    "name": "The Yajur Veda (Taittiriya Sanhita)",
+    "index_url": "https://www.sacred-texts.com/hin/yv/index.htm",
+    "path_prefix": "/hin/yv/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  },
+  {
+    "id": "yvhf",
+    "name": "Yoga Vashisht or Heaven Found",
+    "index_url": "https://www.sacred-texts.com/hin/yvhf/index.htm",
+    "path_prefix": "/hin/yvhf/",
+    "translator": null,
+    "year": null,
+    "zip_url": null
+  }
+]

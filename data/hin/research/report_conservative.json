@@ -1,0 +1,300 @@
+{
+  "generated_at": "2026-05-31T10:42:18.726952+00:00",
+  "preset": "conservative",
+  "confidence_filter": [
+    "high"
+  ],
+  "method": {
+    "detection": "dictionary_gazetteer_word_boundary",
+    "gazetteer_files": [
+      "candidates_to_map.json",
+      "gazetteer.json",
+      "indic_geography.json",
+      "indic_geography_extended.json"
+    ],
+    "note": "Counts are string matches, not manually validated entity labels."
+  },
+  "caveats": [
+    "Detection is gazetteer substring matching on English translations.",
+    "Homonyms (e.g. Bharata tribe vs. person) are not disambiguated.",
+    "Archaeology fields are brief summaries, not excavation citations.",
+    "Use audit_sample.jsonl for manual precision checks before publishing."
+  ],
+  "total_mentions_in_filter": 3326,
+  "unique_surface_forms_in_filter": 101,
+  "unique_place_ids_in_filter": 51,
+  "mentions_by_confidence": {
+    "high": 3326
+  },
+  "top_forms": [
+    {
+      "form": "ganga",
+      "count": 595
+    },
+    {
+      "form": "bengal",
+      "count": 338
+    },
+    {
+      "form": "ganges",
+      "count": 325
+    },
+    {
+      "form": "gandhari",
+      "count": 304
+    },
+    {
+      "form": "himavat",
+      "count": 225
+    },
+    {
+      "form": "sindhu",
+      "count": 155
+    },
+    {
+      "form": "ayodhya",
+      "count": 119
+    },
+    {
+      "form": "benares",
+      "count": 113
+    },
+    {
+      "form": "kasi",
+      "count": 111
+    },
+    {
+      "form": "yamuna",
+      "count": 79
+    },
+    {
+      "form": "magadha",
+      "count": 76
+    },
+    {
+      "form": "gandhara",
+      "count": 59
+    },
+    {
+      "form": "ceylon",
+      "count": 58
+    },
+    {
+      "form": "avanti",
+      "count": 55
+    },
+    {
+      "form": "mathura",
+      "count": 37
+    },
+    {
+      "form": "kalinga",
+      "count": 36
+    },
+    {
+      "form": "vindhya",
+      "count": 35
+    },
+    {
+      "form": "manasa",
+      "count": 34
+    },
+    {
+      "form": "gangā",
+      "count": 31
+    },
+    {
+      "form": "jumna",
+      "count": 28
+    },
+    {
+      "form": "sarayu",
+      "count": 27
+    },
+    {
+      "form": "seven rivers",
+      "count": 26
+    },
+    {
+      "form": "godavari",
+      "count": 26
+    },
+    {
+      "form": "gomati",
+      "count": 24
+    },
+    {
+      "form": "himalaya",
+      "count": 23
+    },
+    {
+      "form": "narmada",
+      "count": 21
+    },
+    {
+      "form": "prayaga",
+      "count": 21
+    },
+    {
+      "form": "punjab",
+      "count": 21
+    },
+    {
+      "form": "indus",
+      "count": 18
+    },
+    {
+      "form": "ravi",
+      "count": 17
+    }
+  ],
+  "top_place_ids": [
+    {
+      "place_id": "ganges",
+      "count": 954
+    },
+    {
+      "place_id": "gandhara",
+      "count": 364
+    },
+    {
+      "place_id": "bengal_region",
+      "count": 340
+    },
+    {
+      "place_id": "himalaya",
+      "count": 257
+    },
+    {
+      "place_id": "indus",
+      "count": 201
+    },
+    {
+      "place_id": "varanasi",
+      "count": 128
+    },
+    {
+      "place_id": "ayodhya",
+      "count": 120
+    },
+    {
+      "place_id": "yamuna",
+      "count": 114
+    },
+    {
+      "place_id": "kashi",
+      "count": 111
+    },
+    {
+      "place_id": "magadha",
+      "count": 77
+    },
+    {
+      "place_id": "uajjeni",
+      "count": 75
+    },
+    {
+      "place_id": "ceylon",
+      "count": 59
+    },
+    {
+      "place_id": "vindhya",
+      "count": 51
+    },
+    {
+      "place_id": "mathura",
+      "count": 38
+    },
+    {
+      "place_id": "kalinga",
+      "count": 36
+    },
+    {
+      "place_id": "punjab_region",
+      "count": 35
+    },
+    {
+      "place_id": "manasa_sarovara",
+      "count": 35
+    },
+    {
+      "place_id": "parushni",
+      "count": 34
+    },
+    {
+      "place_id": "sarayu",
+      "count": 28
+    },
+    {
+      "place_id": "godavari",
+      "count": 27
+    },
+    {
+      "place_id": "narmada",
+      "count": 25
+    },
+    {
+      "place_id": "gomati_rigvedic",
+      "count": 24
+    },
+    {
+      "place_id": "prayaga",
+      "count": 21
+    },
+    {
+      "place_id": "asikni",
+      "count": 16
+    },
+    {
+      "place_id": "vipash",
+      "count": 15
+    },
+    {
+      "place_id": "deccan",
+      "count": 14
+    },
+    {
+      "place_id": "kaveri",
+      "count": 14
+    },
+    {
+      "place_id": "vitasta",
+      "count": 14
+    },
+    {
+      "place_id": "vatsa",
+      "count": 13
+    },
+    {
+      "place_id": "girivraja",
+      "count": 13
+    }
+  ],
+  "mentions_by_corpus": {
+    "maha_ganguli": 2149,
+    "dutt": 231,
+    "db": 215,
+    "iml": 213,
+    "hmvp": 181,
+    "gork": 58,
+    "rigveda": 41,
+    "rigveda_griffith": 41,
+    "gpu": 39,
+    "ift": 34,
+    "av": 25,
+    "lcc": 17,
+    "bain": 16,
+    "hm": 15,
+    "htss": 14,
+    "ktm": 10,
+    "lad": 6,
+    "cjw": 5,
+    "hyp": 5,
+    "gita_2": 3,
+    "kmu": 3,
+    "dast": 2,
+    "dg": 2,
+    "brk": 1
+  },
+  "index_forms_in_filter": 101
+}

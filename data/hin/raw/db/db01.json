@@ -1,0 +1,16 @@
+{
+  "id": "db:db01",
+  "corpus_id": "db",
+  "corpus_name": "The S'rimad Devî Bhâgawatam",
+  "translator": null,
+  "year": null,
+  "title": "The Devi Bhagavatam: Dedication",
+  "book": null,
+  "hymn": null,
+  "section": "db01",
+  "text": "Inscribed\nThe sacred memory\nRai Bahadur Srisa Chandra Vidayarnava\nthe translator\nSwami Vijñanananda",
+  "line_count": 5,
+  "char_count": 99,
+  "source_url": "https://www.sacred-texts.com/hin/db/db01.htm",
+  "scraped_at": "2026-05-31T07:51:55.824279+00:00"
+}

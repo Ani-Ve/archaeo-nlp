@@ -1,0 +1,16 @@
+{
+  "id": "sbe32:sbe3264",
+  "corpus_id": "sbe32",
+  "corpus_name": "Vedic Hymns, Part I (SBE 32)",
+  "translator": null,
+  "year": null,
+  "title": "APPENDICES.",
+  "book": null,
+  "hymn": null,
+  "section": "sbe3264",
+  "text": "Vedic Hymns, Part I (SBE32)\nby Max Müller\np. 452\nII. LIST OF THE MORE IMPORTANT PASSAGES QUOTED IN THE PREFACE AND IN THE NOTES\nIII. A BIBLIOGRAPHICAL LIST OF THE MORE IMPORTANT PUBLICATIONS ON THE RIG-VEDA\np. 453\np. 454\nNote that the original lexicographic ordering of this index, preserved in this transcription, is based on the Sanskrit alphabet. Also see the transcription notes, below.—\nfollowing Index of Words was commenced by Professor Thibaut, and continued and finished by Dr. Winternitz. I beg to express my gratitude to both of them, more particularly to Dr. Winternitz, who has spared no pains in order to make the Index as complete and as accurate as possible.—F. M. M\nThe Index contains all the words of the hymns translated in this volume, and besides, all the words about which something is said in the Notes\nThe lists of passages are complete, except when three dots (…) are put after the word (e. g. á\na …)\nThree figures refer to Ma\nala, hymn, and verse, a small figure to a note, e. g. X, 77, 2:1, stands for Ma\nala X, hymn 77, verse 2, note 1 (the word occurs in X, 77, 2, and also in note 1)\nIf a word occurs in a note only, the passage is put in parentheses, e. g. (V, 61, 4\n) means that the word occurs in note 1 on V, 61, 4, but\nin V, 61, 4\nIn the case of longer notes, it seemed advisable to refer to the page\nnumber refers to the page, e. g. (287) means that the word occurs in a note on page 287\nThe format of this transcription of the index varies slightly from the printed version so that this section can be parsed automatically if needed\nIn the printed edition, the main entry appeared on a line by itself, followed by a colon, with successive forms on the next line indented one level. Sub-entries appeared on separate lines, with more indentation. The entries have been, essentially, flattened in this transcription: in other words, there is a one-to-one correspondence between entries and lines\nOnly explicit page number references have been hyperlinked\nIn the printed version, footnotes are indicated by superscripts. In this transcription, footnotes are prefixed by a colon following the verse number. For instance, X, 77, 2:1 originally appeared as X, 77, 2\nIn the case where multiple superscripts appeared, a colon followed by the footnotes in square brackets: X, 77, 2:[1, 2] was originally X, 77, 2\n1, 2\nHowever, footnotes with lowercase letters (a, b, c, etc.) are transcribed with a superscript, e. g. Note\nas in the original. This only applies to the Index of Words section: everywhere else in the transcription of this book, superscripts are used to indicate footnotes as in the original.—",
+  "line_count": 28,
+  "char_count": 2634,
+  "source_url": "https://www.sacred-texts.com/hin/sbe32/sbe3264.htm#page_454",
+  "scraped_at": "2026-05-31T12:02:44.173741+00:00"
+}

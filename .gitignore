@@ -2,5 +2,4 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
-data/vedas/
-data/hin/
+# Corpus data is tracked in git (large clone ~400MB). See DEPLOY.md.

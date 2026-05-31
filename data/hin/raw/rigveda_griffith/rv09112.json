@@ -1,0 +1,16 @@
+{
+  "id": "rigveda_griffith:9:112",
+  "corpus_id": "rigveda_griffith",
+  "corpus_name": "Rig Veda",
+  "translator": "Ralph T.H. Griffith",
+  "year": 1896,
+  "title": "HYMN CXII. Soma Pavamana.",
+  "book": 9,
+  "hymn": 112,
+  "section": "rv09112",
+  "text": "2 The smith with ripe and seasoned plants, with feathers of the birds of air\n3 A bard am I, my dad's a leech, mammy lays corn upon the stones\n4 The horse would draw an easy car, gay hosts attract the laugh and jest",
+  "line_count": 3,
+  "char_count": 214,
+  "source_url": "https://www.sacred-texts.com/hin/rigveda/rv09112.htm",
+  "scraped_at": "2026-05-31T06:56:51.948535+00:00"
+}

@@ -1,0 +1,46 @@
+{
+  "source": "/hin/index.htm",
+  "scraped_at": "2026-05-31T16:03:00.390956+00:00",
+  "collections": [
+    {
+      "corpus_id": "etc",
+      "discovered": 0,
+      "scraped": 0,
+      "skipped": 0,
+      "failed": 0,
+      "errors": []
+    },
+    {
+      "corpus_id": "niv",
+      "discovered": 0,
+      "scraped": 0,
+      "skipped": 0,
+      "failed": 0,
+      "errors": []
+    },
+    {
+      "corpus_id": "upan",
+      "discovered": 5,
+      "scraped": 5,
+      "skipped": 0,
+      "failed": 0,
+      "errors": []
+    },
+    {
+      "corpus_id": "yoga",
+      "discovered": 0,
+      "scraped": 0,
+      "skipped": 0,
+      "failed": 0,
+      "errors": []
+    },
+    {
+      "corpus_id": "yv",
+      "discovered": 0,
+      "scraped": 0,
+      "skipped": 0,
+      "failed": 0,
+      "errors": []
+    }
+  ]
+}

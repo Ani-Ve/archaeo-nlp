@@ -1,0 +1,16 @@
+{
+  "id": "rigveda_griffith:5:84",
+  "corpus_id": "rigveda_griffith",
+  "corpus_name": "Rig Veda",
+  "translator": "Ralph T.H. Griffith",
+  "year": 1896,
+  "title": "HYMN LXXXIV. Prthivi.",
+  "book": 5,
+  "hymn": 84,
+  "section": "rv05084",
+  "text": "2 To thee, O wanderer at will, ring out the lauds with beams of day\n3 Who graspest with thy might on earth. e’en the strong sovrans of the wood",
+  "line_count": 2,
+  "char_count": 143,
+  "source_url": "https://www.sacred-texts.com/hin/rigveda/rv05084.htm",
+  "scraped_at": "2026-05-31T06:51:44.672508+00:00"
+}

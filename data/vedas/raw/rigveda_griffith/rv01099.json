@@ -1,0 +1,16 @@
+{
+  "id": "rigveda_griffith:1:99",
+  "corpus_id": "rigveda_griffith",
+  "corpus_name": "Rig Veda",
+  "translator": "Ralph T.H. Griffith",
+  "year": 1896,
+  "title": "HYMN XCIX. Agni.",
+  "book": 1,
+  "hymn": 99,
+  "section": "rv01099",
+  "text": "1. FOR Jātavedas let us press the Soma: may he consume the wealth of the malignant\nMay Agni carry us through all our troubles, through grief as in a boat across the river",
+  "line_count": 2,
+  "char_count": 170,
+  "source_url": "https://www.sacred-texts.com/hin/rigveda/rv01099.htm",
+  "scraped_at": "2026-05-31T06:47:22.603084+00:00"
+}

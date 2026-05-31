@@ -1,0 +1,16 @@
+{
+  "id": "rigveda_griffith:7:13",
+  "corpus_id": "rigveda_griffith",
+  "corpus_name": "Rig Veda",
+  "translator": "Ralph T.H. Griffith",
+  "year": 1896,
+  "title": "HYMN XIII. Agni.",
+  "book": 7,
+  "hymn": 13,
+  "section": "rv07013",
+  "text": "2 Thou with thy flame, O Agni, brightly glowing, hast at thy birth filled full the earth and heaven\n3 Agni, when, born thou lookedst on all creatures, like a brisk herdsman moving round his cattle",
+  "line_count": 2,
+  "char_count": 196,
+  "source_url": "https://www.sacred-texts.com/hin/rigveda/rv07013.htm",
+  "scraped_at": "2026-05-31T06:52:55.028166+00:00"
+}

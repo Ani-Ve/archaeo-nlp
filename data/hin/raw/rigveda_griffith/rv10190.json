@@ -1,0 +1,16 @@
+{
+  "id": "rigveda_griffith:10:190",
+  "corpus_id": "rigveda_griffith",
+  "corpus_name": "Rig Veda",
+  "translator": "Ralph T.H. Griffith",
+  "year": 1896,
+  "title": "HYMN CXC. Creation.",
+  "book": 10,
+  "hymn": 190,
+  "section": "rv10190",
+  "text": "2 From that same billowy flood of sea the Year was afterwards produced\n3 Dhātar, the great Creator, then formed in due order Sun and Moon",
+  "line_count": 2,
+  "char_count": 137,
+  "source_url": "https://www.sacred-texts.com/hin/rigveda/rv10190.htm",
+  "scraped_at": "2026-05-31T06:59:20.990753+00:00"
+}

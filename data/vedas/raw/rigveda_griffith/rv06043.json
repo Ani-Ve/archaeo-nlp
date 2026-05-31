@@ -1,0 +1,16 @@
+{
+  "id": "rigveda_griffith:6:43",
+  "corpus_id": "rigveda_griffith",
+  "corpus_name": "Rig Veda",
+  "translator": "Ralph T.H. Griffith",
+  "year": 1896,
+  "title": "HYMN XLIII. Indra",
+  "book": 6,
+  "hymn": 43,
+  "section": "rv06043",
+  "text": "2 Whose gladdening draught, shed from the points, thou guardest in the midst and end\n3 In whose wild joy thou settest free the kine held fast within the rock\n4 This, in whose juice delighting thou gainest the might of Maghavan",
+  "line_count": 3,
+  "char_count": 226,
+  "source_url": "https://www.sacred-texts.com/hin/rigveda/rv06043.htm",
+  "scraped_at": "2026-05-31T06:52:20.218435+00:00"
+}
