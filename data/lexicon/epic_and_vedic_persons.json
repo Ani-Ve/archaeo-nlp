@@ -1,0 +1,19 @@
+{
+  "description": "Exact surface forms to reject in archaeology-only place matching (case-insensitive word boundary).",
+  "person_names": [
+    "Indra", "Agni", "Varuna", "Mitra", "Soma", "Rudra", "Vayu", "Marut",
+    "Krishna", "Arjuna", "Yudhishthira", "Yudhishthir", "Bhima", "Bhishma",
+    "Drona", "Karna", "Duryodhana", "Dushasana", "Nakula", "Sahadeva",
+    "Draupadi", "Gandhari", "Gandhari's", "Kunti", "Madri", "Amba", "Ambika",
+    "Ambalika", "Dhritarashtra", "Dhritarashtra's", "Pandu", "Pandu's",
+    "Vidura", "Shakuni", "Ekalavya", "Abhimanyu", "Parikshit", "Janamejaya",
+    "Rama", "Sita", "Lakshmana", "Lakshman", "Bharata's", "Ravana", "Hanuman",
+    "Vasishtha", "Vishvamitra", "Visvamitra", "Vasistha", "Jamadagni",
+    "Parashurama", "Parasurama", "Nala", "Damayanti", "Savitri", "Satyavan",
+    "Thou", "Thee", "Thy", "Ye", "The", "This", "That", "They", "What", "When",
+    "Where", "There", "Here", "Thus", "Then", "Having", "Let", "One", "All",
+    "God", "Lord", "King", "Son", "Daughter", "Father", "Mother", "Him", "Her",
+    "His", "Who", "Pandavas", "Pandava", "Kauravas", "Kaurava", "Brahmana",
+    "Brahmanas", "Vedas", "Veda"
+  ]
+}

@@ -1,0 +1,322 @@
+[
+  {
+    "id": "sarasvati",
+    "ancient_names": ["Sarasvati", "Sarasvatī", "Sarasvati River", "Sarasvatī River"],
+    "modern_name": "Ghaggar-Hakra river system (often identified with Rigvedic Sarasvati)",
+    "modern_names": ["Ghaggar River", "Hakra River", "Nara Canal region"],
+    "region": "Haryana, Rajasthan, and Punjab (India/Pakistan)",
+    "country": "India / Pakistan",
+    "periods": ["Rigvedic", "Late Harappan", "Vedic"],
+    "confidence": "disputed_identification",
+    "archaeology": {
+      "summary": "The 'lost' Vedic river is widely—but not universally—linked to the monsoon-fed Ghaggar-Hakra. Along its course lie numerous Chalcolithic and Harappan settlements.",
+      "notable_sites": ["Kalibangan", "Banawali", "Rakhigarhi (nearby drainage)"],
+      "findings": ["Harappan fire altars", "fortified settlements", "cattle and barley remains", "cylinder seals"],
+      "dating": "Harappan Phase (~2600–1900 BCE) with Late Harappan persistence; Rigvedic references traditionally placed earlier (scholarly dates vary)."
+    }
+  },
+  {
+    "id": "ganges",
+    "ancient_names": ["Ganga", "Ganges", "Gangā", "Ganges River"],
+    "modern_name": "Ganges (Ganga) River",
+    "modern_names": ["Ganga", "Ganges"],
+    "region": "Northern and eastern India",
+    "country": "India / Bangladesh",
+    "periods": ["Vedic", "Mahajanapada", "Historic"],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Major ritual and settlement corridor since the 1st millennium BCE; early urban centers appear along tributaries in the Gangetic plain.",
+      "notable_sites": ["Kaushambi", "Rajghat (Varanasi)", "Sarnath", "Chirand"],
+      "findings": ["Northern Black Polished Ware", "iron tools", "Buddhist stupas", "urban ramparts"],
+      "dating": "Second urbanization of the Gangetic plain c. 600–300 BCE; Vedic texts reference gradual opening of the eastern plains."
+    }
+  },
+  {
+    "id": "yamuna",
+    "ancient_names": ["Yamuna", "Yamunā", "Jumna", "Yamuna River"],
+    "modern_name": "Yamuna River",
+    "modern_names": ["Yamuna"],
+    "region": "Delhi, Uttar Pradesh, Haryana (India)",
+    "country": "India",
+    "periods": ["Vedic", "Historic"],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Key tributary of the Ganga; paired with the Sarasvati and Ganga in Vedic geography. Dense historic and prehistoric settlement on its banks.",
+      "notable_sites": ["Indraprastha (Purana Qila, Delhi)", "Mathura", "Baghpat"],
+      "findings": ["Painted Grey Ware", "historic city mounds", "coin hoards", "temple remains"],
+      "dating": "PGW cultures often associated with early Iron Age (~1200–600 BCE) in the upper Gangetic plain."
+    }
+  },
+  {
+    "id": "indus",
+    "ancient_names": ["Sindhu", "Indus", "Indus River", "Seven Rivers"],
+    "modern_name": "Indus River",
+    "modern_names": ["Indus", "Sindh"],
+    "region": "Pakistan (Punjab and Sindh)",
+    "country": "Pakistan",
+    "periods": ["Rigvedic", "Harappan", "Historic"],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Namesake of the Indus (Harappan) Civilization; Rigvedic 'Sindhu' refers to the river and sometimes the surrounding peoples.",
+      "notable_sites": ["Mohenjo-daro", "Harappa", "Chanhu-daro", "Dholavira"],
+      "findings": ["urban planning", "seals with script", "bead workshops", "dockyard (Lothal)"],
+      "dating": "Mature Harappan ~2600–1900 BCE; Vedic texts post-date collapse of many Indus cities."
+    }
+  },
+  {
+    "id": "kurukshetra",
+    "ancient_names": ["Kurukshetra", "Kurukshetra plain", "Dharamkshetra"],
+    "modern_name": "Kurukshetra, Haryana",
+    "modern_names": ["Kurukshetra", "Thanesar"],
+    "region": "Haryana, India",
+    "country": "India",
+    "periods": ["Mahabharata", "Vedic", "Historic"],
+    "confidence": "traditional_literary",
+    "archaeology": {
+      "summary": "Epic battlefield of the Mahabharata; modern city and pilgrimage center with long historic occupation.",
+      "notable_sites": ["Bhirrana (early Harappan antecedents nearby)", "Thanesar mounds", "Sheikh Chilli's Tomb area surveys"],
+      "findings": ["PGW ceramics", "brick structures", "coins", "inscriptions"],
+      "dating": "Material cultures from Harappan decline through early historic kingdoms; epic events not directly attested archaeologically."
+    }
+  },
+  {
+    "id": "panchala",
+    "ancient_names": ["Panchala", "Pañcāla", "Kampila"],
+    "modern_name": "Rohilkhand and upper Gangetic plain (Uttar Pradesh)",
+    "modern_names": ["Kannauj region", "Farrukhabad district"],
+    "region": "Uttar Pradesh, India",
+    "country": "India",
+    "periods": ["Late Vedic", "Mahajanapada"],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Mentioned in Vedic and epic literature as a powerful kingdom; archaeological correlates sought in PGW–early historic horizons.",
+      "notable_sites": ["Ahichchhatra (often linked to North Panchala)", "Kampilya (tradition)"],
+      "findings": ["fortified PGW sites", "terracotta figurines", "early iron"],
+      "dating": "PGW and early historic layers c. 1000–500 BCE in the central Gangetic plain."
+    }
+  },
+  {
+    "id": "gandhara",
+    "ancient_names": ["Gandhara", "Gāndhāra", "Gandhara kingdom"],
+    "modern_name": "Peshawar Valley and northwest Pakistan / eastern Afghanistan",
+    "modern_names": ["Peshawar", "Swat Valley", "Taxila region"],
+    "region": "Khyber Pakhtunkhwa, Pakistan",
+    "country": "Pakistan / Afghanistan",
+    "periods": ["Rigvedic", "Achaemenid", "Buddhist"],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Crossroads of South and Central Asia; Rigvedic hymns and later Buddhist art flourished here.",
+      "notable_sites": ["Taxila", "Charsadda (Pushkalavati)", "Butkara Stupa (Swat)"],
+      "findings": ["Gandhara schist sculpture", "Indo-Greek coins", "stupa complexes", "urban craft quarters"],
+      "dating": "Iron Age through Kushan period (c. 6th century BCE–5th century CE peak for Buddhist material)."
+    }
+  },
+  {
+    "id": "magadha",
+    "ancient_names": ["Magadha", "Magadh", "Magadha kingdom"],
+    "modern_name": "South Bihar (Patna-Gaya region)",
+    "modern_names": ["Patna", "Rajgir", "Gaya"],
+    "region": "Bihar, India",
+    "country": "India",
+    "periods": ["Mahajanapada", "Mauryan"],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Political core of the Mauryan Empire; extensive early historic urban archaeology.",
+      "notable_sites": ["Rajgir", "Pataliputra (Patna)", "Nalanda"],
+      "findings": ["Northern Black Polished Ware", "Mauryan pillars", "fortification rings", "Buddhist monasteries"],
+      "dating": "Rise from 6th century BCE; Mauryan peak 3rd century BCE."
+    }
+  },
+  {
+    "id": "kosala",
+    "ancient_names": ["Kosala", "Kośala", "Kausalya"],
+    "modern_name": "Awadh region (eastern Uttar Pradesh)",
+    "modern_names": ["Ayodhya", "Shravasti", "Faizabad"],
+    "region": "Uttar Pradesh, India",
+    "country": "India",
+    "periods": ["Mahajanapada", "Buddhist"],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Epic and Buddhist heartland kingdom; Shravasti is a major monastic archaeology complex.",
+      "notable_sites": ["Shravasti", "Ayodhya", "Sohgaura copper plate find area"],
+      "findings": ["monastery layouts", "stupa bases", "inscriptions", "PGW–NBPW ceramics"],
+      "dating": "6th century BCE onward for Buddhist layers; earlier PGW horizons debated."
+    }
+  },
+  {
+    "id": "prayaga",
+    "ancient_names": ["Prayaga", "Prayāga", "Pratishthana at confluence"],
+    "modern_name": "Prayagraj (Allahabad), Uttar Pradesh",
+    "modern_names": ["Prayagraj", "Allahabad"],
+    "region": "Uttar Pradesh, India",
+    "country": "India",
+    "periods": ["Vedic", "Historic", "Mughal"],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Sacred confluence (Triveni) of Ganga, Yamuna, and mythical Sarasvati; long pilgrimage and fort archaeology.",
+      "notable_sites": ["Allahabad Fort (Ashokan pillar)", "Jhusi mound"],
+      "findings": ["Ashokan pillar inscriptions", "medieval fortifications", "ceramic sequences"],
+      "dating": "Ashokan epigraphy 3rd century BCE; deeper mounds with earlier ceramics."
+    }
+  },
+  {
+    "id": "varanasi",
+    "ancient_names": ["Kashi", "Kāśī", "Benares", "Varanasi", "Banaras"],
+    "modern_name": "Varanasi (Banaras), Uttar Pradesh",
+    "modern_names": ["Varanasi"],
+    "region": "Uttar Pradesh, India",
+    "country": "India",
+    "periods": ["Vedic", "Historic"],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Among the world's longest continuously occupied cities; Vedic and Buddhist texts reference Kashi.",
+      "notable_sites": ["Rajghat", "Sarnath (nearby)", "Ramnagar"],
+      "findings": ["continuous ceramic sequences", "beads", "coins", "temple rebuild phases"],
+      "dating": "Occupation traced from c. 800 BCE (Rajghat) with major historic growth."
+    }
+  },
+  {
+    "id": "taxila",
+    "ancient_names": ["Taxila", "Takshashila", "Takṣaśilā"],
+    "modern_name": "Taxila, Punjab (Pakistan)",
+    "modern_names": ["Taxila", "Rawalpindi district"],
+    "region": "Punjab, Pakistan",
+    "country": "Pakistan",
+    "periods": ["Historic", "Buddhist", "Indo-Greek"],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Renowned ancient university city; multi-period urban mounds (Bhir, Sirkap, Sirsukh).",
+      "notable_sites": ["Bhir Mound", "Dharmarajika Stupa", "Jaulian monastery"],
+      "findings": ["stupas", "syncretic sculpture", "coins", "craft workshops"],
+      "dating": "6th century BCE through Kushan periods; UNESCO World Heritage Site."
+    }
+  },
+  {
+    "id": "pataliputra",
+    "ancient_names": ["Pataliputra", "Pāṭaliputra", "Pataliputra"],
+    "modern_name": "Patna, Bihar",
+    "modern_names": ["Patna"],
+    "region": "Bihar, India",
+    "country": "India",
+    "periods": ["Mauryan", "Gupta"],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Mauryan imperial capital; wooden palisades and megahabitats described in texts, partially excavated.",
+      "notable_sites": ["Bulandi Bagh", "Kumrahar", "Agam Kuan"],
+      "findings": ["Mauryan wooden remains", "terracotta figurines", "seals", "Pataliputra capital replicas"],
+      "dating": "Peak visibility 4th–2nd centuries BCE; Gupta layers overlie Mauryan."
+    }
+  },
+  {
+    "id": "himalaya",
+    "ancient_names": ["Himalaya", "Himālaya", "Himavat", "Himavant"],
+    "modern_name": "Himalaya mountain range",
+    "modern_names": ["Himalayas"],
+    "region": "South Asia",
+    "country": "Nepal / India / Bhutan / Tibet",
+    "periods": ["Vedic", "Historic"],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Vedic 'abode of snow' framing the northern ritual geography; high-altitude transhumance archaeology in foothills.",
+      "notable_sites": ["Uttarakhand rock shelters", "Mustang caves", "Burzahom (Kashmir)"],
+      "findings": ["microliths", "painted rock art", "Neolithic megaliths (Kashmir)"],
+      "dating": "Holocene occupation from Mesolithic; Burzahom Neolithic c. 3000–1000 BCE."
+    }
+  },
+  {
+    "id": "pompeii",
+    "ancient_names": ["Pompeii", "Pompeii settlement"],
+    "modern_name": "Pompeii, Campania, Italy",
+    "modern_names": ["Pompeii"],
+    "region": "Campania, Italy",
+    "country": "Italy",
+    "periods": ["Roman"],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Roman city buried by Vesuvius AD 79; exceptional preservation of architecture and daily life.",
+      "notable_sites": ["Forum", "Villa of the Mysteries", "House of the Faun"],
+      "findings": ["plaster casts of victims", "frescoes", "bread loaves", "graffiti"],
+      "dating": "Samnite origins; Roman colony from 80 BCE; destroyed 79 CE."
+    }
+  },
+  {
+    "id": "catalhoyuk",
+    "ancient_names": ["Çatalhöyük", "Catalhoyuk", "Catal Huyuk"],
+    "modern_name": "Çatalhöyük, Konya Province, Turkey",
+    "modern_names": ["Çatalhöyük"],
+    "region": "Central Anatolia, Turkey",
+    "country": "Turkey",
+    "periods": ["Neolithic"],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Large Neolithic tell with dense mudbrick houses and symbolic murals.",
+      "notable_sites": ["South and North mounds"],
+      "findings": ["bull horns installations", "obsidian tools", "burials under floors", "wall paintings"],
+      "dating": "c. 7100–5700 BCE (Cal)."
+    }
+  },
+  {
+    "id": "gobekli_tepe",
+    "ancient_names": ["Göbekli Tepe", "Gobekli Tepe", "Potbelly Hill"],
+    "modern_name": "Göbekli Tepe, Şanlıurfa Province, Turkey",
+    "modern_names": ["Göbekli Tepe"],
+    "region": "Southeastern Anatolia, Turkey",
+    "country": "Turkey",
+    "periods": ["Pre-Pottery Neolithic"],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Monumental T-shaped pillars predating pottery and agriculture at scale—reshaping Neolithic origins debates.",
+      "notable_sites": ["Enclosures A–D"],
+      "findings": ["T-shaped limestone pillars", "animal reliefs", "feasting debris"],
+      "dating": "c. 9500–8000 BCE (PPNA–PPNB)."
+    }
+  },
+  {
+    "id": "uruk",
+    "ancient_names": ["Uruk", "Erech", "Warka"],
+    "modern_name": "Warka (Uruk mound), Iraq",
+    "modern_names": ["Warka", "Tell Warka"],
+    "region": "Dhi Qar Governorate, Iraq",
+    "country": "Iraq",
+    "periods": ["Uruk", "Sumerian"],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Early Mesopotamian city giving its name to the Uruk period; writing and urbanism milestones.",
+      "notable_sites": ["Eanna district", "White Temple"],
+      "findings": ["cylinder seals", "clay tablets", "mass-produced pottery", "mudbrick temples"],
+      "dating": "Uruk period c. 4000–3100 BCE; major Sumerian center through 4th millennium BCE."
+    }
+  },
+  {
+    "id": "knossos",
+    "ancient_names": ["Knossos", "Cnossus", "Knossos palace"],
+    "modern_name": "Knossos, Crete, Greece",
+    "modern_names": ["Heraklion area, Crete"],
+    "region": "Crete, Greece",
+    "country": "Greece",
+    "periods": ["Minoan"],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Largest Minoan palace complex; Arthur Evans excavations revealed frescoes and Linear B precursors.",
+      "notable_sites": ["Palace of Knossos", "Royal Road", "Throne Room"],
+      "findings": ["frescoes", "clay tablets (Linear A/B)", "storage magazines", "drainage systems"],
+      "dating": "Neopalatial peak c. 1700–1450 BCE; Bronze Age Aegean."
+    }
+  },
+  {
+    "id": "troy",
+    "ancient_names": ["Troy", "Ilion", "Ilium", "Troia", "Wilusa"],
+    "modern_name": "Hisarlik, Çanakkale Province, Turkey",
+    "modern_names": ["Hisarlik", "Troy archaeological site"],
+    "region": "Northwest Anatolia, Turkey",
+    "country": "Turkey",
+    "periods": ["Bronze Age", "Greek", "Roman"],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Multi-period tell identified with Homeric Troy; Schliemann and later excavations exposed nine cities.",
+      "notable_sites": ["Troy VI–VII citadel", "fortification walls"],
+      "findings": ["Mycenaean pottery", "bronze weapons", "cyclopean walls", "Hittite texts referencing Wilusa"],
+      "dating": "Occupation c. 3000–500 BCE; Troy VI–VIIa often discussed for 'Trojan War' layer (~1300–1180 BCE)."
+    }
+  }
+]

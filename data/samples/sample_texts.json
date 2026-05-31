@@ -1,0 +1,32 @@
+[
+  {
+    "id": "excavation_1",
+    "label": "excavation_report",
+    "text": "Excavation at Sector B uncovered a Neolithic hearth feature dated to 6200 cal BP. Associated pottery sherds and flint debitage were recovered from a sealed context below the sterile subsoil."
+  },
+  {
+    "id": "survey_1",
+    "label": "survey",
+    "text": "Pedestrian survey along the river terrace recorded surface scatters of chert flakes and a possible Bronze Age tumulus at grid reference 452891. No in situ features were identified."
+  },
+  {
+    "id": "analysis_1",
+    "label": "artifact_analysis",
+    "text": "Microwear analysis of the obsidian blade suggests butchery activities. The artifact is attributed to the Upper Paleolithic based on typology and associated radiocarbon dates of 12,400 ± 80 BP."
+  },
+  {
+    "id": "bioarch_1",
+    "label": "bioarchaeology",
+    "text": "The inhumation burial contained an adult individual with healed cranial trauma. Stable isotope analysis indicates a diet rich in marine protein during the Roman period, circa 180 CE."
+  },
+  {
+    "id": "field_note_1",
+    "label": "field_notes",
+    "text": "Unit 14, locus 3: dense shell midden, charcoal lens at 45 cm b.s. Photographed and sampled. Possible posthole cut by later pit feature."
+  },
+  {
+    "id": "places_1",
+    "label": "excavation_report",
+    "text": "Comparative study linking Rigvedic references to the Sarasvati with Harappan sites at Kalibangan. Field team also surveyed Pompeii plaster contexts for methodological contrast."
+  }
+]

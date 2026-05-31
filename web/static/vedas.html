@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Veda Corpus · Archaeo NLP</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body class="vedas-theme">
+    <div class="page page-wide">
+      <nav class="site-nav">
+        <a class="brand" href="/">Archaeo NLP</a>
+        <div class="nav-links">
+          <a href="/">Home</a>
+          <a href="/archaeo">Archaeology</a>
+          <a href="/vedas" class="active">Vedas</a>
+        </div>
+      </nav>
+
+      <header class="hero hero-compact">
+        <div class="hero-copy">
+          <p class="eyebrow">sacred-texts.com corpus</p>
+          <h1>Veda reader &amp; NLP</h1>
+          <p class="lede">
+            Browse English Veda translations, search hymns, and analyze word
+            statistics with deity and concept highlighting.
+          </p>
+        </div>
+      </header>
+
+      <main class="vedas-layout">
+        <aside class="panel veda-sidebar">
+          <div class="panel-head">
+            <h2>Corpus</h2>
+          </div>
+          <label class="field-label" for="corpus-select">Translation</label>
+          <select id="corpus-select"></select>
+
+          <label class="field-label" for="search-input">Search</label>
+          <input
+            id="search-input"
+            type="search"
+            placeholder="Title or text…"
+            autocomplete="off"
+          />
+
+          <label class="field-label" for="book-select">Book</label>
+          <select id="book-select">
+            <option value="">All books</option>
+          </select>
+
+          <p id="corpus-meta" class="meta corpus-meta"></p>
+          <ul id="record-list" class="record-list"></ul>
+          <p id="list-status" class="meta"></p>
+        </aside>
+
+        <section class="panel veda-main">
+          <div class="panel-head">
+            <h2 id="record-title">Select a hymn</h2>
+            <button id="analyze-veda-btn" class="primary" type="button" disabled>
+              Analyze text
+            </button>
+          </div>
+          <p id="record-meta" class="meta"></p>
+          <article id="record-text" class="record-text empty-record">
+            Choose a corpus and hymn from the list, or run the scraper to load more
+            texts into <code>data/vedas/</code>.
+          </article>
+          <a id="source-link" class="source-link" href="#" target="_blank" rel="noopener" hidden
+            >View on sacred-texts.com</a
+          >
+        </section>
+
+        <aside class="panel veda-analytics" id="analytics-panel" hidden>
+          <div class="panel-head">
+            <h2>NLP stats</h2>
+            <p id="analytics-status" class="status-line"></p>
+          </div>
+          <div class="stats-grid">
+            <div class="stat">
+              <span class="stat-label">Words</span>
+              <strong id="stat-words">—</strong>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Unique</span>
+              <strong id="stat-unique">—</strong>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Lines</span>
+              <strong id="stat-lines">—</strong>
+            </div>
+            <div class="stat">
+              <span class="stat-label">Avg length</span>
+              <strong id="stat-avg">—</strong>
+            </div>
+          </div>
+          <article class="card">
+            <h3>Top terms</h3>
+            <ul id="top-terms-list" class="chip-list"></ul>
+          </article>
+          <article class="card">
+            <h3>Vedic terms</h3>
+            <div id="vedic-highlight" class="highlighted-text"></div>
+            <ul id="vedic-legend" class="legend"></ul>
+          </article>
+          <article class="card">
+            <h3>Places → modern names</h3>
+            <div id="locations-list" class="locations-list"></div>
+          </article>
+        </aside>
+      </main>
+    </div>
+
+    <script src="/static/vedas.js"></script>
+  </body>
+</html>

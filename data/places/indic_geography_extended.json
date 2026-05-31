@@ -1,0 +1,3190 @@
+[
+  {
+    "id": "rasa",
+    "ancient_names": [
+      "Rasa",
+      "Rasā",
+      "Rasa River"
+    ],
+    "modern_name": "Oxus (Amu Darya) or mythical river (disputed)",
+    "modern_names": [
+      "Amu Darya"
+    ],
+    "region": "Central Asia / Vedic cosmography",
+    "country": "Afghanistan / Tajikistan (if Oxus)",
+    "periods": [
+      "Rigvedic"
+    ],
+    "confidence": "disputed_identification",
+    "archaeology": {
+      "summary": "Rigvedic river in Nadistuti; often linked to Oxus or a western stream.",
+      "notable_sites": [],
+      "findings": [],
+      "dating": "Rigvedic geography debate."
+    }
+  },
+  {
+    "id": "sarayu",
+    "ancient_names": [
+      "Sarayu",
+      "Sarayū",
+      "Saraju"
+    ],
+    "modern_name": "Sarayu / Ghaghara river system",
+    "modern_names": [
+      "Ghaghara",
+      "Ayodhya riverfront"
+    ],
+    "region": "Uttar Pradesh",
+    "country": "India",
+    "periods": [
+      "Epic",
+      "Vedic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "River of Ayodhya in Ramayana; historic ghats and multi-period settlement.",
+      "notable_sites": [
+        "Ayodhya"
+      ],
+      "findings": [
+        "ceramic sequences",
+        "brick ghats"
+      ],
+      "dating": "Early historic through medieval."
+    }
+  },
+  {
+    "id": "gandaki",
+    "ancient_names": [
+      "Gandaki",
+      "Gandak",
+      "Kali Gandaki"
+    ],
+    "modern_name": "Gandaki River, Nepal/India",
+    "modern_names": [
+      "Gandaki"
+    ],
+    "region": "Nepal / Bihar border",
+    "country": "Nepal / India",
+    "periods": [
+      "Epic",
+      "Historic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Major Himalayan tributary; saligram stones and pilgrimage archaeology.",
+      "notable_sites": [
+        "Muktinath corridor"
+      ],
+      "findings": [
+        "temple remains"
+      ],
+      "dating": "Historic pilgrimage landscape."
+    }
+  },
+  {
+    "id": "narmada",
+    "ancient_names": [
+      "Narmada",
+      "Narmadā",
+      "Nerbudda"
+    ],
+    "modern_name": "Narmada River",
+    "modern_names": [
+      "Narmada"
+    ],
+    "region": "Madhya Pradesh / Gujarat",
+    "country": "India",
+    "periods": [
+      "Epic",
+      "Puranic",
+      "Historic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Sacred west-flowing river; Mesolithic–historic rock art and cities on banks.",
+      "notable_sites": [
+        "Bhimbetka (nearby)",
+        "Mandu",
+        "Omkareshwar"
+      ],
+      "findings": [
+        "rock shelters",
+        "forts",
+        "temples"
+      ],
+      "dating": "Upper Paleolithic art to medieval capitals."
+    }
+  },
+  {
+    "id": "godavari",
+    "ancient_names": [
+      "Godavari",
+      "Godāvarī",
+      "Dakshina Ganga"
+    ],
+    "modern_name": "Godavari River",
+    "modern_names": [
+      "Godavari"
+    ],
+    "region": "Maharashtra / Telangana / Andhra Pradesh",
+    "country": "India",
+    "periods": [
+      "Epic",
+      "Puranic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Major Deccan river; Buddhist and Hindu sacred sites along course.",
+      "notable_sites": [
+        "Paithan (ancient Pratishthana)",
+        "Nasik (Panchavati tradition)"
+      ],
+      "findings": [
+        "Satavahana coins",
+        "stupas"
+      ],
+      "dating": "Early historic through Satavahana."
+    }
+  },
+  {
+    "id": "kaveri",
+    "ancient_names": [
+      "Kaveri",
+      "Kāverī",
+      "Cauvery"
+    ],
+    "modern_name": "Kaveri River",
+    "modern_names": [
+      "Cauvery"
+    ],
+    "region": "Karnataka / Tamil Nadu",
+    "country": "India",
+    "periods": [
+      "Puranic",
+      "Historic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Core river of Chola heartland; irrigation and urban temple landscapes.",
+      "notable_sites": [
+        "Tanjore",
+        "Srirangam"
+      ],
+      "findings": [
+        "Chola temples",
+        "inscriptions"
+      ],
+      "dating": "Sangam through Chola periods."
+    }
+  },
+  {
+    "id": "krishna_river",
+    "ancient_names": [
+      "Krishna River",
+      "Krishnaveni",
+      "Krishnavenī",
+      "river Krishna"
+    ],
+    "modern_name": "Krishna River",
+    "modern_names": [
+      "Krishna River"
+    ],
+    "region": "Maharashtra / Karnataka / Andhra Pradesh",
+    "country": "India",
+    "periods": [
+      "Epic",
+      "Historic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Major peninsular river; Satavahana and medieval capitals on banks.",
+      "notable_sites": [
+        "Amaravati",
+        "Vijayawada region"
+      ],
+      "findings": [
+        "stupas",
+        "inscriptions"
+      ],
+      "dating": "3rd century BCE onward."
+    }
+  },
+  {
+    "id": "tamraparni",
+    "ancient_names": [
+      "Tamraparni",
+      "Tāmraparṇī",
+      "Tamraparni River"
+    ],
+    "modern_name": "Thamirabarani / Tambraparni (Tamil Nadu)",
+    "modern_names": [
+      "Thamirabarani"
+    ],
+    "region": "Tamil Nadu",
+    "country": "India",
+    "periods": [
+      "Puranic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Sangam-era riverine polities; links to Lanka traditions in some texts.",
+      "notable_sites": [
+        "Korkai (tradition)"
+      ],
+      "findings": [
+        "Sangam ports (debated)"
+      ],
+      "dating": "Early historic Tamilakam."
+    }
+  },
+  {
+    "id": "tapti",
+    "ancient_names": [
+      "Tapti",
+      "Tāptī",
+      "Tapi"
+    ],
+    "modern_name": "Tapti River",
+    "modern_names": [
+      "Tapi"
+    ],
+    "region": "Gujarat / Maharashtra",
+    "country": "India",
+    "periods": [
+      "Epic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "West-coast river opening to Surat trade archaeology.",
+      "notable_sites": [
+        "Surat historic port"
+      ],
+      "findings": [
+        "medieval trade ceramics"
+      ],
+      "dating": "Historic maritime trade."
+    }
+  },
+  {
+    "id": "chambal",
+    "ancient_names": [
+      "Chambal",
+      "Chambal River"
+    ],
+    "modern_name": "Chambal River",
+    "modern_names": [
+      "Chambal"
+    ],
+    "region": "Madhya Pradesh / Rajasthan",
+    "country": "India",
+    "periods": [
+      "Epic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Yamuna tributary; Mesolithic rock shelters and Rajput-era forts.",
+      "notable_sites": [
+        "Bhimlat",
+        "Chambal ravines surveys"
+      ],
+      "findings": [
+        "microliths",
+        "forts"
+      ],
+      "dating": "Multi-period."
+    }
+  },
+  {
+    "id": "son_river",
+    "ancient_names": [
+      "Son River",
+      "Sone River",
+      "the Son River",
+      "river Sone"
+    ],
+    "modern_name": "Son River",
+    "modern_names": [
+      "Son"
+    ],
+    "region": "Bihar / Madhya Pradesh",
+    "country": "India",
+    "periods": [
+      "Epic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Southern tributary of Ganga; Chalcolithic and early historic sites.",
+      "notable_sites": [
+        "Chirand (Ganga plain)"
+      ],
+      "findings": [
+        "Neolithic–Chalcolithic"
+      ],
+      "dating": "2nd millennium BCE villages."
+    }
+  },
+  {
+    "id": "gomati_up",
+    "ancient_names": [
+      "Gomati",
+      "Gomatī River",
+      "Gomti"
+    ],
+    "modern_name": "Gomti River (Uttar Pradesh)",
+    "modern_names": [
+      "Gomti"
+    ],
+    "region": "Uttar Pradesh",
+    "country": "India",
+    "periods": [
+      "Epic",
+      "Historic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Flows through Lucknow; distinct from Rigvedic northwest Gomal.",
+      "notable_sites": [
+        "Lucknow",
+        "Ayodhya region"
+      ],
+      "findings": [
+        "historic urbanism"
+      ],
+      "dating": "Medieval–modern capitals."
+    }
+  },
+  {
+    "id": "arjikiya",
+    "ancient_names": [
+      "Arjikiya",
+      "Arjīkiya"
+    ],
+    "modern_name": "Vipasha (Beas) tributary region (traditional)",
+    "modern_names": [
+      "Beas valley"
+    ],
+    "region": "Punjab",
+    "country": "India",
+    "periods": [
+      "Rigvedic"
+    ],
+    "confidence": "disputed_identification",
+    "archaeology": {
+      "summary": "Named in Rigvedic river lists near Vipash and Shutudri.",
+      "notable_sites": [],
+      "findings": [],
+      "dating": "Rigvedic."
+    }
+  },
+  {
+    "id": "susoma",
+    "ancient_names": [
+      "Susoma",
+      "Susomā"
+    ],
+    "modern_name": "Uncertain (Rigvedic river name)",
+    "modern_names": [],
+    "region": "Northwest India",
+    "country": "India",
+    "periods": [
+      "Rigvedic"
+    ],
+    "confidence": "disputed_identification",
+    "archaeology": {
+      "summary": "Paired with Arjikiya in Nadistuti hymns.",
+      "notable_sites": [],
+      "findings": [],
+      "dating": "Rigvedic."
+    }
+  },
+  {
+    "id": "kuru",
+    "ancient_names": [
+      "Kuru",
+      "Kurus",
+      "Kuru kingdom",
+      "Kuru race"
+    ],
+    "modern_name": "Kurukshetra / upper Doab (traditional Kuru lands)",
+    "modern_names": [
+      "Kurukshetra",
+      "Meerut region"
+    ],
+    "region": "Haryana / Uttar Pradesh",
+    "country": "India",
+    "periods": [
+      "Rigvedic",
+      "Epic",
+      "Mahajanapada"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Central Mahabharata polity; correlated with PGW–early historic Doab sites.",
+      "notable_sites": [
+        "Hastinapura",
+        "Kurukshetra",
+        "Indraprastha"
+      ],
+      "findings": [
+        "PGW",
+        "NBPW"
+      ],
+      "dating": "Iron Age Gangetic development."
+    }
+  },
+  {
+    "id": "ikshvaku",
+    "ancient_names": [
+      "Ikshvaku",
+      "Ikṣvāku",
+      "Ikshvakus"
+    ],
+    "modern_name": "Kosala / Ayodhya lineage lands (traditional)",
+    "modern_names": [
+      "Ayodhya region"
+    ],
+    "region": "Uttar Pradesh",
+    "country": "India",
+    "periods": [
+      "Epic",
+      "Puranic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Solar dynasty of Ramayana; overlaps Kosala archaeology.",
+      "notable_sites": [
+        "Ayodhya",
+        "Shravasti"
+      ],
+      "findings": [
+        "early historic layers"
+      ],
+      "dating": "Epic tradition; material culture early historic."
+    }
+  },
+  {
+    "id": "kamboja",
+    "ancient_names": [
+      "Kamboja",
+      "Kāmboja",
+      "Kambojas"
+    ],
+    "modern_name": "Eastern Afghanistan / northwest Pakistan (traditional)",
+    "modern_names": [
+      "Kabul region"
+    ],
+    "region": "Gandhara frontier",
+    "country": "Afghanistan / Pakistan",
+    "periods": [
+      "Rigvedic",
+      "Epic",
+      "Mahajanapada"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Northwest frontier mahajanapada in Buddhist lists; horse-trade polity in texts.",
+      "notable_sites": [
+        "Taxila region"
+      ],
+      "findings": [
+        "Indo-Greek layers"
+      ],
+      "dating": "6th century BCE–CE historic."
+    }
+  },
+  {
+    "id": "madra",
+    "ancient_names": [
+      "Madra",
+      "Madraka",
+      "Madrakas",
+      "Madra kingdom"
+    ],
+    "modern_name": "Sialkot / central Punjab (Pakistan)",
+    "modern_names": [
+      "Sialkot"
+    ],
+    "region": "Punjab",
+    "country": "Pakistan",
+    "periods": [
+      "Epic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Mahabharata ally kingdom; northwest Punjab archaeology.",
+      "notable_sites": [
+        "Sialkot"
+      ],
+      "findings": [
+        "historic urban surveys"
+      ],
+      "dating": "Early historic."
+    }
+  },
+  {
+    "id": "kekaya",
+    "ancient_names": [
+      "Kekaya",
+      "Kekaya",
+      "Kekayas"
+    ],
+    "modern_name": "Punjab (Jalandhar / Sutlej region, traditional)",
+    "modern_names": [
+      "Jalandhar"
+    ],
+    "region": "Punjab",
+    "country": "India / Pakistan",
+    "periods": [
+      "Epic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Allied kingdom west of Kurus in epic geography.",
+      "notable_sites": [],
+      "findings": [
+        "PGW horizons"
+      ],
+      "dating": "Iron Age Punjab."
+    }
+  },
+  {
+    "id": "salva",
+    "ancient_names": [
+      "Salva",
+      "Salvas",
+      "Salwa"
+    ],
+    "modern_name": "Rajasthan / Gujarat border (traditional)",
+    "modern_names": [],
+    "region": "West India",
+    "country": "India",
+    "periods": [
+      "Epic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Epic kingdom hostile to Krishna in some traditions.",
+      "notable_sites": [],
+      "findings": [],
+      "dating": "Epic literary."
+    }
+  },
+  {
+    "id": "anarta",
+    "ancient_names": [
+      "Anarta",
+      "Anartas",
+      "Anarta kingdom"
+    ],
+    "modern_name": "North Gujarat / Kathiawar",
+    "modern_names": [
+      "Kathiawar"
+    ],
+    "region": "Gujarat",
+    "country": "India",
+    "periods": [
+      "Epic",
+      "Puranic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Region of Dvaraka in Puranic geography; Harappan post-urban coasts nearby.",
+      "notable_sites": [
+        "Dholavira",
+        "Bet Dwarka"
+      ],
+      "findings": [
+        "Harappan",
+        "historic ports"
+      ],
+      "dating": "Harappan through historic."
+    }
+  },
+  {
+    "id": "surashtra",
+    "ancient_names": [
+      "Surashtra",
+      "Saurashtra",
+      "Saurastra"
+    ],
+    "modern_name": "Saurashtra peninsula, Gujarat",
+    "modern_names": [
+      "Saurashtra"
+    ],
+    "region": "Gujarat",
+    "country": "India",
+    "periods": [
+      "Epic",
+      "Historic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Harappan and Buddhist cave landscapes; Indo-Scythian material.",
+      "notable_sites": [
+        "Junagadh",
+        "Uparkot"
+      ],
+      "findings": [
+        "coins",
+        "caves"
+      ],
+      "dating": "Harappan decline through Kushan."
+    }
+  },
+  {
+    "id": "rishika",
+    "ancient_names": [
+      "Rishika",
+      "Rishikas",
+      "Rishika land"
+    ],
+    "modern_name": "Central Asia steppe–frontier (traditional)",
+    "modern_names": [],
+    "region": "Northwest frontier",
+    "country": "Central Asia",
+    "periods": [
+      "Rigvedic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Rigvedic people linked to horse-breeding frontiers.",
+      "notable_sites": [],
+      "findings": [],
+      "dating": "Vedic."
+    }
+  },
+  {
+    "id": "balhika",
+    "ancient_names": [
+      "Balhika",
+      "Bahlika",
+      "Balkh"
+    ],
+    "modern_name": "Balkh, Afghanistan (Bactria)",
+    "modern_names": [
+      "Balkh"
+    ],
+    "region": "Afghanistan",
+    "country": "Afghanistan",
+    "periods": [
+      "Epic",
+      "Mahabharata"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Bactrian city with deep Bronze Age–Islamic strata.",
+      "notable_sites": [
+        "Balkh ancient city"
+      ],
+      "findings": [
+        "Bactrian coins",
+        "Buddhist stupas"
+      ],
+      "dating": "2nd millennium BCE–medieval."
+    }
+  },
+  {
+    "id": "asmaka",
+    "ancient_names": [
+      "Asmaka",
+      "Assaka",
+      "Asmakas"
+    ],
+    "modern_name": "Godavari valley (Andhra / Telangana)",
+    "modern_names": [
+      "Paithan region"
+    ],
+    "region": "Deccan",
+    "country": "India",
+    "periods": [
+      "Mahajanapada"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Southernmost mahajanapada in traditional lists.",
+      "notable_sites": [
+        "Pratishthana (Paithan)"
+      ],
+      "findings": [
+        "Satavahana layers"
+      ],
+      "dating": "6th century BCE onward."
+    }
+  },
+  {
+    "id": "surasena",
+    "ancient_names": [
+      "Surasena",
+      "Surasenas",
+      "Surasena kingdom"
+    ],
+    "modern_name": "Mathura region, Uttar Pradesh",
+    "modern_names": [
+      "Mathura"
+    ],
+    "region": "Uttar Pradesh",
+    "country": "India",
+    "periods": [
+      "Mahajanapada",
+      "Epic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Krishna–Vrishni heartland; Kushan archaeology peak.",
+      "notable_sites": [
+        "Mathura"
+      ],
+      "findings": [
+        "sculpture",
+        "coins"
+      ],
+      "dating": "6th century BCE–Kushan."
+    }
+  },
+  {
+    "id": "chedi",
+    "ancient_names": [
+      "Chedi",
+      "Chedis",
+      "Chedi kingdom"
+    ],
+    "modern_name": "Bundelkhand / Madhya Pradesh (traditional)",
+    "modern_names": [
+      "Damoh",
+      "Bundelkhand"
+    ],
+    "region": "Madhya Pradesh",
+    "country": "India",
+    "periods": [
+      "Epic",
+      "Mahajanapada"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Epic kingdom of Shishupala; mahajanapada in Buddhist lists.",
+      "notable_sites": [],
+      "findings": [
+        "PGW"
+      ],
+      "dating": "Iron Age."
+    }
+  },
+  {
+    "id": "malla",
+    "ancient_names": [
+      "Malla",
+      "Mallas",
+      "Malla republic"
+    ],
+    "modern_name": "Kushinagar / Gorakhpur region",
+    "modern_names": [
+      "Kushinagar"
+    ],
+    "region": "Uttar Pradesh",
+    "country": "India",
+    "periods": [
+      "Buddhist",
+      "Mahajanapada"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Buddha's death site; republican mahajanapada.",
+      "notable_sites": [
+        "Kushinagar"
+      ],
+      "findings": [
+        "stupa",
+        "NBPW"
+      ],
+      "dating": "5th century BCE."
+    }
+  },
+  {
+    "id": "vajji",
+    "ancient_names": [
+      "Vajji",
+      "Vrijji",
+      "Vajji confederacy",
+      "Licchavi"
+    ],
+    "modern_name": "Vaishali region, Bihar",
+    "modern_names": [
+      "Vaishali"
+    ],
+    "region": "Bihar",
+    "country": "India",
+    "periods": [
+      "Buddhist",
+      "Mahajanapada"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Republican league; major Buddhist archaeology at Vaishali.",
+      "notable_sites": [
+        "Vaishali"
+      ],
+      "findings": [
+        "pillars",
+        "relic stupa"
+      ],
+      "dating": "6th–5th century BCE."
+    }
+  },
+  {
+    "id": "vanga",
+    "ancient_names": [
+      "Vanga",
+      "Vanga kingdom",
+      "Banga"
+    ],
+    "modern_name": "Bengal (West Bengal / Bangladesh)",
+    "modern_names": [
+      "Bengal"
+    ],
+    "region": "West Bengal",
+    "country": "India / Bangladesh",
+    "periods": [
+      "Epic",
+      "Mahajanapada"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Eastern mahajanapada; early historic ports and Buddhist missions.",
+      "notable_sites": [
+        "Mahasthan",
+        "Tamralipti (tradition)"
+      ],
+      "findings": [
+        "Northern Black Polished Ware",
+        "inscriptions"
+      ],
+      "dating": "6th century BCE onward."
+    }
+  },
+  {
+    "id": "pragyotisha",
+    "ancient_names": [
+      "Pragjyotisha",
+      "Prāgjyotiṣa",
+      "Pragjyotishapura",
+      "Kamarupa"
+    ],
+    "modern_name": "Assam (Guwahati region)",
+    "modern_names": [
+      "Guwahati"
+    ],
+    "region": "Assam",
+    "country": "India",
+    "periods": [
+      "Epic",
+      "Puranic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Narakasura kingdom in epics; Ahom and earlier Kamakhya landscapes.",
+      "notable_sites": [
+        "Ambari excavations (Guwahati)"
+      ],
+      "findings": [
+        "urban mounds"
+      ],
+      "dating": "Early historic Assam."
+    }
+  },
+  {
+    "id": "mithila",
+    "ancient_names": [
+      "Mithila",
+      "Mithilā",
+      "Videha"
+    ],
+    "modern_name": "Tirhut / Janakpur region (Bihar / Nepal)",
+    "modern_names": [
+      "Janakpur",
+      "Darbhanga"
+    ],
+    "region": "Bihar / Nepal",
+    "country": "India / Nepal",
+    "periods": [
+      "Epic",
+      "Ramayana"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Sita's kingdom; Janakpur archaeology and Maithili tradition.",
+      "notable_sites": [
+        "Janakpur"
+      ],
+      "findings": [
+        "temple layers"
+      ],
+      "dating": "Epic through medieval."
+    }
+  },
+  {
+    "id": "videha",
+    "ancient_names": [
+      "Videha",
+      "Videhas"
+    ],
+    "modern_name": "Mithila region (north Bihar / Nepal)",
+    "modern_names": [
+      "Janakpur"
+    ],
+    "region": "Bihar",
+    "country": "India / Nepal",
+    "periods": [
+      "Late Vedic",
+      "Epic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Late Vedic kingdom of Janaka; overlaps Mithila.",
+      "notable_sites": [
+        "Janakpur"
+      ],
+      "findings": [],
+      "dating": "Vedic–epic."
+    }
+  },
+  {
+    "id": "virata",
+    "ancient_names": [
+      "Virata",
+      "Virāṭa",
+      "Virata kingdom",
+      "Virata's city"
+    ],
+    "modern_name": "Jaipur / Alwar region (Matsya, traditional)",
+    "modern_names": [
+      "Bairat (Viratnagar)"
+    ],
+    "region": "Rajasthan",
+    "country": "India",
+    "periods": [
+      "Epic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Pandava exile court; Bairat (Viratnagar) has Buddhist and historic remains.",
+      "notable_sites": [
+        "Bairat"
+      ],
+      "findings": [
+        "Ashokan inscription nearby",
+        "Buddhist monasteries"
+      ],
+      "dating": "3rd century BCE Ashokan evidence."
+    }
+  },
+  {
+    "id": "kampilya",
+    "ancient_names": [
+      "Kampilya",
+      "Kāmpilya",
+      "Kampil"
+    ],
+    "modern_name": "Kampil, Uttar Pradesh",
+    "modern_names": [
+      "Kampil"
+    ],
+    "region": "Uttar Pradesh",
+    "country": "India",
+    "periods": [
+      "Epic",
+      "Mahajanapada"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Traditional South Panchala capital.",
+      "notable_sites": [
+        "Kampilya mound"
+      ],
+      "findings": [
+        "PGW"
+      ],
+      "dating": "Iron Age."
+    }
+  },
+  {
+    "id": "upaplavya",
+    "ancient_names": [
+      "Upaplavya",
+      "Upaplavya city"
+    ],
+    "modern_name": "Near Kampilya / Panchala (traditional)",
+    "modern_names": [],
+    "region": "Uttar Pradesh",
+    "country": "India",
+    "periods": [
+      "Epic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Pandava camp city before Kurukshetra war.",
+      "notable_sites": [],
+      "findings": [],
+      "dating": "Epic literary."
+    }
+  },
+  {
+    "id": "champa",
+    "ancient_names": [
+      "Champa",
+      "Champā",
+      "Champa city"
+    ],
+    "modern_name": "Bhagalpur region, Bihar (traditional Anga capital)",
+    "modern_names": [
+      "Bhagalpur"
+    ],
+    "region": "Bihar",
+    "country": "India",
+    "periods": [
+      "Epic",
+      "Mahajanapada"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Capital of Anga; historic mound sites debated.",
+      "notable_sites": [
+        "Champa (tradition)"
+      ],
+      "findings": [],
+      "dating": "Iron Age."
+    }
+  },
+  {
+    "id": "pratishthana",
+    "ancient_names": [
+      "Pratishthana",
+      "Pratiṣṭhāna",
+      "Pratishthana on Godavari"
+    ],
+    "modern_name": "Paithan, Maharashtra",
+    "modern_names": [
+      "Paithan"
+    ],
+    "region": "Maharashtra",
+    "country": "India",
+    "periods": [
+      "Epic",
+      "Satavahana"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Satavahana capital; Godavari trade and Buddhist caves nearby.",
+      "notable_sites": [
+        "Paithan"
+      ],
+      "findings": [
+        "Satavahana inscriptions",
+        "coins"
+      ],
+      "dating": "2nd century BCE–3rd century CE."
+    }
+  },
+  {
+    "id": "girivraja",
+    "ancient_names": [
+      "Girivraja",
+      "Girivraja",
+      "Rajagaha"
+    ],
+    "modern_name": "Rajgir, Bihar",
+    "modern_names": [
+      "Rajgir"
+    ],
+    "region": "Bihar",
+    "country": "India",
+    "periods": [
+      "Epic",
+      "Buddhist"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Alternate name for Rajagriha; cyclopean walls and monasteries.",
+      "notable_sites": [
+        "Rajgir"
+      ],
+      "findings": [
+        "fortifications"
+      ],
+      "dating": "6th century BCE."
+    }
+  },
+  {
+    "id": "kishkindha",
+    "ancient_names": [
+      "Kishkindha",
+      "Kiṣkindhā",
+      "Kishkindhya"
+    ],
+    "modern_name": "Hampi region, Karnataka (traditional)",
+    "modern_names": [
+      "Hampi"
+    ],
+    "region": "Karnataka",
+    "country": "India",
+    "periods": [
+      "Epic"
+    ],
+    "confidence": "literary_traditional",
+    "archaeology": {
+      "summary": "Vanara kingdom in Ramayana; identified with Vijayanagara–Hampi landscape.",
+      "notable_sites": [
+        "Hampi"
+      ],
+      "findings": [
+        "Virupaksha temple layers",
+        "megaliths nearby"
+      ],
+      "dating": "Epic tradition; Vijayanagara medieval."
+    }
+  },
+  {
+    "id": "vrindavan",
+    "ancient_names": [
+      "Vrindavan",
+      "Vrindāvan",
+      "Vrindavana",
+      "Brindaban"
+    ],
+    "modern_name": "Vrindavan, Uttar Pradesh",
+    "modern_names": [
+      "Vrindavan"
+    ],
+    "region": "Uttar Pradesh",
+    "country": "India",
+    "periods": [
+      "Puranic",
+      "Epic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Krishna pilgrimage center; medieval temple archaeology.",
+      "notable_sites": [
+        "Vrindavan ghats"
+      ],
+      "findings": [
+        "temple remains"
+      ],
+      "dating": "Medieval through modern pilgrimage."
+    }
+  },
+  {
+    "id": "gokula",
+    "ancient_names": [
+      "Gokula",
+      "Gokul",
+      "Gokula village"
+    ],
+    "modern_name": "Gokul / Mathura district, Uttar Pradesh",
+    "modern_names": [
+      "Gokul"
+    ],
+    "region": "Uttar Pradesh",
+    "country": "India",
+    "periods": [
+      "Puranic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Krishna youth traditions; part of Braj archaeology cluster.",
+      "notable_sites": [
+        "Mathura region"
+      ],
+      "findings": [
+        "historic temples"
+      ],
+      "dating": "Medieval pilgrimage landscape."
+    }
+  },
+  {
+    "id": "pushkalavati",
+    "ancient_names": [
+      "Pushkalavati",
+      "Pushkalavatī",
+      "Peukelaotis"
+    ],
+    "modern_name": "Charsadda, Pakistan",
+    "modern_names": [
+      "Charsadda"
+    ],
+    "region": "Gandhara",
+    "country": "Pakistan",
+    "periods": [
+      "Historic",
+      "Greek"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Gandhara capital before Taxila prominence; Bala Hisar mound.",
+      "notable_sites": [
+        "Bala Hisar"
+      ],
+      "findings": [
+        "Achaemenid",
+        "Greek layers"
+      ],
+      "dating": "6th century BCE onward."
+    }
+  },
+  {
+    "id": "saketa",
+    "ancient_names": [
+      "Saketa",
+      "Sāketa"
+    ],
+    "modern_name": "Ayodhya, Uttar Pradesh",
+    "modern_names": [
+      "Ayodhya"
+    ],
+    "region": "Uttar Pradesh",
+    "country": "India",
+    "periods": [
+      "Buddhist",
+      "Epic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Historic name for Ayodhya; Buddhist and Brahmanical layers.",
+      "notable_sites": [
+        "Ayodhya mound"
+      ],
+      "findings": [
+        "NBPW",
+        "temple phases"
+      ],
+      "dating": "Early historic."
+    }
+  },
+  {
+    "id": "ahichchhatra",
+    "ancient_names": [
+      "Ahichchhatra",
+      "Ahicchatra",
+      "Ahichatra"
+    ],
+    "modern_name": "Ramnagar (Bareilly district), Uttar Pradesh",
+    "modern_names": [
+      "Ahichhatra"
+    ],
+    "region": "Uttar Pradesh",
+    "country": "India",
+    "periods": [
+      "Mahajanapada"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Excavated North Panchala capital; PGW fortifications.",
+      "notable_sites": [
+        "Ahichchhatra mound"
+      ],
+      "findings": [
+        "PGW",
+        "fort walls"
+      ],
+      "dating": "c. 1000–500 BCE."
+    }
+  },
+  {
+    "id": "vidarbha",
+    "ancient_names": [
+      "Vidarbha",
+      "Vidarbhas",
+      "Berar"
+    ],
+    "modern_name": "Vidarbha (Maharashtra)",
+    "modern_names": [
+      "Nagpur region"
+    ],
+    "region": "Maharashtra",
+    "country": "India",
+    "periods": [
+      "Epic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Rukmini's kingdom in Mahabharata; Deccan megalithic and early historic sites.",
+      "notable_sites": [
+        "Nagpur area mounds"
+      ],
+      "findings": [
+        "megaliths"
+      ],
+      "dating": "Iron Age Deccan."
+    }
+  },
+  {
+    "id": "dasharna",
+    "ancient_names": [
+      "Dasharna",
+      "Daśārṇa"
+    ],
+    "modern_name": "Malwa / Narmada region (traditional)",
+    "modern_names": [
+      "Malwa"
+    ],
+    "region": "Madhya Pradesh",
+    "country": "India",
+    "periods": [
+      "Epic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Epic kingdom on Narmada fringes.",
+      "notable_sites": [
+        "Ujjain region"
+      ],
+      "findings": [],
+      "dating": "Epic."
+    }
+  },
+  {
+    "id": "vaishali",
+    "ancient_names": [
+      "Vaishali",
+      "Vaiśālī",
+      "Vesali"
+    ],
+    "modern_name": "Vaishali, Bihar",
+    "modern_names": [
+      "Vaishali"
+    ],
+    "region": "Bihar",
+    "country": "India",
+    "periods": [
+      "Buddhist",
+      "Mahajanapada"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "First republic; Buddha's last sermon tradition; Lion pillar.",
+      "notable_sites": [
+        "Vaishali"
+      ],
+      "findings": [
+        "Ashokan pillar",
+        "relic stupa"
+      ],
+      "dating": "6th century BCE."
+    }
+  },
+  {
+    "id": "kapilavastu",
+    "ancient_names": [
+      "Kapilavastu",
+      "Kapilavastu",
+      "Kapilavatthu"
+    ],
+    "modern_name": "Kapilvastu district (Nepal/India border)",
+    "modern_names": [
+      "Tilaurakot",
+      "Piprahwa"
+    ],
+    "region": "Nepal / Uttar Pradesh",
+    "country": "Nepal / India",
+    "periods": [
+      "Buddhist"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Buddha's childhood city; contested Tilaurakot vs Piprahwa excavations.",
+      "notable_sites": [
+        "Tilaurakot",
+        "Piprahwa"
+      ],
+      "findings": [
+        "stupa relics",
+        "seals"
+      ],
+      "dating": "6th–5th century BCE."
+    }
+  },
+  {
+    "id": "lumbini",
+    "ancient_names": [
+      "Lumbini",
+      "Lumbinī"
+    ],
+    "modern_name": "Lumbini, Nepal",
+    "modern_names": [
+      "Lumbini"
+    ],
+    "region": "Rupandehi, Nepal",
+    "country": "Nepal",
+    "periods": [
+      "Buddhist"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Buddha's birthplace; Ashokan pillar inscription.",
+      "notable_sites": [
+        "Maya Devi Temple"
+      ],
+      "findings": [
+        "Ashokan pillar",
+        "votive stupas"
+      ],
+      "dating": "3rd century BCE Ashoka."
+    }
+  },
+  {
+    "id": "bodh_gaya",
+    "ancient_names": [
+      "Bodh Gaya",
+      "Bodhgaya",
+      "Uruvela",
+      "Buddhagaya"
+    ],
+    "modern_name": "Bodh Gaya, Bihar",
+    "modern_names": [
+      "Bodh Gaya"
+    ],
+    "region": "Bihar",
+    "country": "India",
+    "periods": [
+      "Buddhist"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Enlightenment site; Mahabodhi Temple UNESCO complex.",
+      "notable_sites": [
+        "Mahabodhi Temple"
+      ],
+      "findings": [
+        "temple rebuild phases",
+        "inscriptions"
+      ],
+      "dating": "Ashokan era onward."
+    }
+  },
+  {
+    "id": "sarnath",
+    "ancient_names": [
+      "Sarnath",
+      "Sārnāth",
+      "Isipatana",
+      "Rishipatana"
+    ],
+    "modern_name": "Sarnath, Uttar Pradesh",
+    "modern_names": [
+      "Sarnath"
+    ],
+    "region": "Uttar Pradesh",
+    "country": "India",
+    "periods": [
+      "Buddhist"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "First sermon; Dhamek Stupa and Ashokan pillar.",
+      "notable_sites": [
+        "Dhamek Stupa"
+      ],
+      "findings": [
+        "sculpture",
+        "monasteries"
+      ],
+      "dating": "3rd century BCE onward."
+    }
+  },
+  {
+    "id": "kushinagar",
+    "ancient_names": [
+      "Kushinagar",
+      "Kuśinagara",
+      "Kusinara"
+    ],
+    "modern_name": "Kushinagar, Uttar Pradesh",
+    "modern_names": [
+      "Kushinagar"
+    ],
+    "region": "Uttar Pradesh",
+    "country": "India",
+    "periods": [
+      "Buddhist"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Parinirvana site; Malla republic archaeology.",
+      "notable_sites": [
+        "Parinirvana Stupa"
+      ],
+      "findings": [
+        "relic stupa",
+        "statue"
+      ],
+      "dating": "5th century BCE onward."
+    }
+  },
+  {
+    "id": "nalanda",
+    "ancient_names": [
+      "Nalanda",
+      "Nālandā"
+    ],
+    "modern_name": "Nalanda, Bihar",
+    "modern_names": [
+      "Nalanda"
+    ],
+    "region": "Bihar",
+    "country": "India",
+    "periods": [
+      "Buddhist",
+      "Historic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Great monastic university; extensive brick monastery excavations.",
+      "notable_sites": [
+        "Nalanda ruins"
+      ],
+      "findings": [
+        "monastery layout",
+        "sculpture"
+      ],
+      "dating": "5th–12th century CE peak."
+    }
+  },
+  {
+    "id": "pandya",
+    "ancient_names": [
+      "Pandya",
+      "Pāṇḍya",
+      "Pandyas",
+      "Pandya kingdom"
+    ],
+    "modern_name": "Tamil Nadu (south)",
+    "modern_names": [
+      "Madurai"
+    ],
+    "region": "Tamil Nadu",
+    "country": "India",
+    "periods": [
+      "Sangam",
+      "Puranic",
+      "Epic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Sangam polity; Madurai megalithic and early historic inscriptions.",
+      "notable_sites": [
+        "Madurai",
+        "Korkai"
+      ],
+      "findings": [
+        "Sangam literature correlation",
+        "megaliths"
+      ],
+      "dating": "3rd century BCE–3rd century CE historic."
+    }
+  },
+  {
+    "id": "chola",
+    "ancient_names": [
+      "Chola",
+      "Cholas",
+      "Chola kingdom",
+      "Cola"
+    ],
+    "modern_name": "Tamil Nadu (Kaveri delta)",
+    "modern_names": [
+      "Thanjavur"
+    ],
+    "region": "Tamil Nadu",
+    "country": "India",
+    "periods": [
+      "Sangam",
+      "Historic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Major dynasty; temple urbanism and maritime trade archaeology.",
+      "notable_sites": [
+        "Tanjore",
+        "Gangaikonda Cholapuram"
+      ],
+      "findings": [
+        "temple inscriptions",
+        "bronzes"
+      ],
+      "dating": "Sangam through medieval Chola."
+    }
+  },
+  {
+    "id": "chera",
+    "ancient_names": [
+      "Chera",
+      "Kerala",
+      "Cheras",
+      "Chera kingdom"
+    ],
+    "modern_name": "Kerala / western Tamil Nadu",
+    "modern_names": [
+      "Kerala"
+    ],
+    "region": "Kerala",
+    "country": "India",
+    "periods": [
+      "Sangam"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "West-coast Sangam kingdom; spice trade ports.",
+      "notable_sites": [
+        "Muziris (Pattanam debates)"
+      ],
+      "findings": [
+        "Roman amphorae (Kerala coast)"
+      ],
+      "dating": "Early historic trade."
+    }
+  },
+  {
+    "id": "tamilakam",
+    "ancient_names": [
+      "Tamilakam",
+      "Tamil country",
+      "Dravida"
+    ],
+    "modern_name": "Tamil Nadu and Kerala",
+    "modern_names": [
+      "Tamil Nadu"
+    ],
+    "region": "South India",
+    "country": "India",
+    "periods": [
+      "Sangam",
+      "Puranic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Sangam literary culture; megalithic burials and port sites.",
+      "notable_sites": [
+        "Adichanallur",
+        "Korkai"
+      ],
+      "findings": [
+        "megaliths",
+        "black-and-red ware"
+      ],
+      "dating": "Iron Age–early historic."
+    }
+  },
+  {
+    "id": "malabar",
+    "ancient_names": [
+      "Malabar",
+      "Malabar coast"
+    ],
+    "modern_name": "Kerala coast",
+    "modern_names": [
+      "Malabar"
+    ],
+    "region": "Kerala",
+    "country": "India",
+    "periods": [
+      "Historic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Pepper trade coast; historic port archaeology.",
+      "notable_sites": [
+        "Pattanam"
+      ],
+      "findings": [
+        "Roman trade goods"
+      ],
+      "dating": "Early centuries CE."
+    }
+  },
+  {
+    "id": "konkan",
+    "ancient_names": [
+      "Konkan",
+      "Konkana",
+      "Konkan coast"
+    ],
+    "modern_name": "Konkan coast (Maharashtra / Goa / Karnataka)",
+    "modern_names": [
+      "Konkan"
+    ],
+    "region": "West India",
+    "country": "India",
+    "periods": [
+      "Epic",
+      "Historic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Coastal trade and cave monasteries.",
+      "notable_sites": [
+        "Elephanta",
+        "Kanheri"
+      ],
+      "findings": [
+        "Buddhist caves"
+      ],
+      "dating": "Early historic."
+    }
+  },
+  {
+    "id": "andhra",
+    "ancient_names": [
+      "Andhra",
+      "Andhras",
+      "Andhra kingdom"
+    ],
+    "modern_name": "Andhra Pradesh / Telangana",
+    "modern_names": [
+      "Amaravati"
+    ],
+    "region": "Andhra Pradesh",
+    "country": "India",
+    "periods": [
+      "Epic",
+      "Satavahana"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Satavahana and Ikshvaku of Nagarjunakonda archaeology.",
+      "notable_sites": [
+        "Amaravati",
+        "Nagarjunakonda"
+      ],
+      "findings": [
+        "stupas",
+        "inscriptions"
+      ],
+      "dating": "3rd century BCE onward."
+    }
+  },
+  {
+    "id": "aryavarta",
+    "ancient_names": [
+      "Aryavarta",
+      "Āryāvarta",
+      "Aryavarta land"
+    ],
+    "modern_name": "North Indian plains (Ganga–Yamuna doab and west)",
+    "modern_names": [
+      "Indo-Gangetic plain"
+    ],
+    "region": "North India",
+    "country": "India",
+    "periods": [
+      "Vedic",
+      "Dharmashastra"
+    ],
+    "confidence": "traditional",
+    "archaeology": {
+      "summary": "Textual heartland of orthodox Vedic culture; PGW–NBPW archaeology.",
+      "notable_sites": [
+        "Kurukshetra",
+        "Kaushambi"
+      ],
+      "findings": [
+        "PGW",
+        "NBPW"
+      ],
+      "dating": "Iron Age."
+    }
+  },
+  {
+    "id": "madhyadesha",
+    "ancient_names": [
+      "Madhyadesha",
+      "Madhyadeśa",
+      "Middle Country"
+    ],
+    "modern_name": "Central Gangetic plain",
+    "modern_names": [
+      "Allahabad–Kanpur belt"
+    ],
+    "region": "Uttar Pradesh",
+    "country": "India",
+    "periods": [
+      "Vedic",
+      "Buddhist"
+    ],
+    "confidence": "traditional",
+    "archaeology": {
+      "summary": "Defined as central sacred geography between Himalaya and Vindhya.",
+      "notable_sites": [
+        "Kaushambi",
+        "Shravasti"
+      ],
+      "findings": [
+        "urbanization"
+      ],
+      "dating": "6th century BCE second urbanization."
+    }
+  },
+  {
+    "id": "dakshinapatha",
+    "ancient_names": [
+      "Dakshinapatha",
+      "Dakṣiṇāpatha",
+      "southern road"
+    ],
+    "modern_name": "Peninsular India trade routes",
+    "modern_names": [
+      "Deccan"
+    ],
+    "region": "South India",
+    "country": "India",
+    "periods": [
+      "Historic",
+      "Epic"
+    ],
+    "confidence": "traditional",
+    "archaeology": {
+      "summary": "Trade and pilgrimage routes to the Deccan.",
+      "notable_sites": [
+        "Brahmagiri"
+      ],
+      "findings": [
+        "megaliths"
+      ],
+      "dating": "Iron Age onward."
+    }
+  },
+  {
+    "id": "uttarapatha",
+    "ancient_names": [
+      "Uttarapatha",
+      "Uttarāpatha",
+      "northern road"
+    ],
+    "modern_name": "Northwest India to Central Asia routes",
+    "modern_names": [
+      "Gandhara",
+      "Punjab"
+    ],
+    "region": "Northwest India",
+    "country": "India / Pakistan",
+    "periods": [
+      "Historic"
+    ],
+    "confidence": "traditional",
+    "archaeology": {
+      "summary": "Overland silk and trade routes through Gandhara.",
+      "notable_sites": [
+        "Taxila"
+      ],
+      "findings": [
+        "coins",
+        "stupas"
+      ],
+      "dating": "6th century BCE–Kushan."
+    }
+  },
+  {
+    "id": "vindhya",
+    "ancient_names": [
+      "Vindhya",
+      "Vindhyas",
+      "Vindhya mountains",
+      "Vindhyan range"
+    ],
+    "modern_name": "Vindhya Range, central India",
+    "modern_names": [
+      "Vindhyas"
+    ],
+    "region": "Madhya Pradesh",
+    "country": "India",
+    "periods": [
+      "Epic",
+      "Puranic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Boundary between north and south in texts; rock shelters and forts.",
+      "notable_sites": [
+        "Bhimbetka"
+      ],
+      "findings": [
+        "rock art"
+      ],
+      "dating": "Paleolithic through historic."
+    }
+  },
+  {
+    "id": "sahya",
+    "ancient_names": [
+      "Sahya",
+      "Sahyadri",
+      "Western Ghats"
+    ],
+    "modern_name": "Western Ghats (Sahyadri)",
+    "modern_names": [
+      "Western Ghats"
+    ],
+    "region": "West India",
+    "country": "India",
+    "periods": [
+      "Epic",
+      "Puranic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Coastal escarpment; Buddhist caves and monsoon ecology.",
+      "notable_sites": [
+        "Ajanta",
+        "Ellora"
+      ],
+      "findings": [
+        "cave temples"
+      ],
+      "dating": "2nd century BCE onward."
+    }
+  },
+  {
+    "id": "panchanada",
+    "ancient_names": [
+      "Panchanada",
+      "Pañcanada",
+      "land of five rivers"
+    ],
+    "modern_name": "Punjab (India and Pakistan)",
+    "modern_names": [
+      "Punjab"
+    ],
+    "region": "Punjab",
+    "country": "India / Pakistan",
+    "periods": [
+      "Rigvedic",
+      "Epic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Synonym for Punjab; overlaps Sapta Sindhu concept.",
+      "notable_sites": [
+        "Harappa"
+      ],
+      "findings": [
+        "Indus civilization"
+      ],
+      "dating": "Harappan–historic."
+    }
+  },
+  {
+    "id": "kashmir",
+    "ancient_names": [
+      "Kashmir",
+      "Kaśmīra",
+      "Kasmira",
+      "Kasmir"
+    ],
+    "modern_name": "Kashmir Valley",
+    "modern_names": [
+      "Srinagar"
+    ],
+    "region": "Jammu and Kashmir",
+    "country": "India",
+    "periods": [
+      "Epic",
+      "Puranic",
+      "Historic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Burzahom Neolithic; historic temple and urban sites.",
+      "notable_sites": [
+        "Burzahom",
+        "Martand"
+      ],
+      "findings": [
+        "megaliths",
+        "temples"
+      ],
+      "dating": "Neolithic–medieval."
+    }
+  },
+  {
+    "id": "nepal",
+    "ancient_names": [
+      "Nepal",
+      "Nepala",
+      "Nepāl"
+    ],
+    "modern_name": "Nepal (Kathmandu Valley and hills)",
+    "modern_names": [
+      "Kathmandu"
+    ],
+    "region": "Nepal",
+    "country": "Nepal",
+    "periods": [
+      "Buddhist",
+      "Historic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Kathmandu Valley UNESCO sites; Licchavi inscriptions.",
+      "notable_sites": [
+        "Pashupatinath",
+        "Swayambhu"
+      ],
+      "findings": [
+        "stupas",
+        "inscriptions"
+      ],
+      "dating": "Licchavi 4th–9th century CE."
+    }
+  },
+  {
+    "id": "persia_ancient",
+    "ancient_names": [
+      "Persia",
+      "Pārasīka",
+      "Parasika"
+    ],
+    "modern_name": "Iran (Achaemenid and later empires)",
+    "modern_names": [
+      "Iran"
+    ],
+    "region": "Iran",
+    "country": "Iran",
+    "periods": [
+      "Epic",
+      "Historic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Referenced in later epics and trade; Persepolis and Achaemenid archaeology.",
+      "notable_sites": [
+        "Persepolis",
+        "Susa"
+      ],
+      "findings": [
+        "reliefs",
+        "tablets"
+      ],
+      "dating": "6th century BCE Achaemenid."
+    }
+  },
+  {
+    "id": "bactria",
+    "ancient_names": [
+      "Bactria",
+      "Bāhlīka",
+      "Bahlika country"
+    ],
+    "modern_name": "Northern Afghanistan / Tajikistan",
+    "modern_names": [
+      "Balkh",
+      "Bactra"
+    ],
+    "region": "Central Asia",
+    "country": "Afghanistan",
+    "periods": [
+      "Epic",
+      "Historic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Greco-Bactrian and Kushan archaeology; Balkh ancient city.",
+      "notable_sites": [
+        "Balkh",
+        "Ai-Khanoum"
+      ],
+      "findings": [
+        "Greek cities",
+        "coins"
+      ],
+      "dating": "2nd millennium BCE–Kushan."
+    }
+  },
+  {
+    "id": "ceylon",
+    "ancient_names": [
+      "Ceylon",
+      "Simhala",
+      "Sinhala",
+      "Taprobane"
+    ],
+    "modern_name": "Sri Lanka",
+    "modern_names": [
+      "Sri Lanka"
+    ],
+    "region": "Sri Lanka",
+    "country": "Sri Lanka",
+    "periods": [
+      "Epic",
+      "Buddhist"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Ramayana and Buddhist chronicles; Anuradhapura archaeology.",
+      "notable_sites": [
+        "Anuradhapura",
+        "Sigiriya"
+      ],
+      "findings": [
+        "stupas",
+        "irrigation"
+      ],
+      "dating": "3rd century BCE onward."
+    }
+  },
+  {
+    "id": "china_ancient",
+    "ancient_names": [
+      "Cīna",
+      "Cina",
+      "land of Cina",
+      "Cina country"
+    ],
+    "modern_name": "China (Han and earlier contacts)",
+    "modern_names": [
+      "China"
+    ],
+    "region": "East Asia",
+    "country": "China",
+    "periods": [
+      "Historic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Late references in Indian texts; silk trade archaeology.",
+      "notable_sites": [],
+      "findings": [
+        "silk road goods in India"
+      ],
+      "dating": "Early centuries CE trade."
+    }
+  },
+  {
+    "id": "sindhu_region",
+    "ancient_names": [
+      "Sind",
+      "Sindh region",
+      "Lower Indus"
+    ],
+    "modern_name": "Sindh province, Pakistan",
+    "modern_names": [
+      "Sindh"
+    ],
+    "region": "Pakistan",
+    "country": "Pakistan",
+    "periods": [
+      "Harappan",
+      "Historic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Lower Indus; Mohenjo-daro and Chalcolithic sequences.",
+      "notable_sites": [
+        "Mohenjo-daro",
+        "Chanhu-daro"
+      ],
+      "findings": [
+        "urban planning"
+      ],
+      "dating": "Harappan."
+    }
+  },
+  {
+    "id": "maru",
+    "ancient_names": [
+      "Maru",
+      "Maru desert",
+      "Marudesa",
+      "Marwar"
+    ],
+    "modern_name": "Thar Desert / Rajasthan",
+    "modern_names": [
+      "Marwar"
+    ],
+    "region": "Rajasthan",
+    "country": "India",
+    "periods": [
+      "Puranic",
+      "Epic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Desert polities; oasis and trade archaeology.",
+      "notable_sites": [
+        "Kalibangan (edge of aridity)"
+      ],
+      "findings": [
+        "Harappan",
+        "medieval forts"
+      ],
+      "dating": "Multi-period."
+    }
+  },
+  {
+    "id": "multan",
+    "ancient_names": [
+      "Multan",
+      "Mulasthana",
+      "Moolasthan"
+    ],
+    "modern_name": "Multan, Pakistan",
+    "modern_names": [
+      "Multan"
+    ],
+    "region": "Punjab, Pakistan",
+    "country": "Pakistan",
+    "periods": [
+      "Historic",
+      "Puranic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Ancient Sun temple city; prehistoric mound under city.",
+      "notable_sites": [
+        "Multan mound"
+      ],
+      "findings": [
+        "historic temples"
+      ],
+      "dating": "Early historic through medieval."
+    }
+  },
+  {
+    "id": "lahore",
+    "ancient_names": [
+      "Lahore",
+      "Lavapura",
+      "Lohara"
+    ],
+    "modern_name": "Lahore, Pakistan",
+    "modern_names": [
+      "Lahore"
+    ],
+    "region": "Punjab, Pakistan",
+    "country": "Pakistan",
+    "periods": [
+      "Historic"
+    ],
+    "confidence": "literary_traditional",
+    "archaeology": {
+      "summary": "Tradition links to Lav; Mughal and earlier urban layers.",
+      "notable_sites": [
+        "Lahore Fort"
+      ],
+      "findings": [
+        "Mughal architecture"
+      ],
+      "dating": "Medieval peak visibility."
+    }
+  },
+  {
+    "id": "sindhu_sea",
+    "ancient_names": [
+      "Arabian Sea",
+      "Western sea",
+      "Sindhu sagar"
+    ],
+    "modern_name": "Arabian Sea",
+    "modern_names": [
+      "Arabian Sea"
+    ],
+    "region": "Indian Ocean",
+    "country": "International waters",
+    "periods": [
+      "Epic",
+      "Historic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Maritime trade with Rome and Arabia; port sites on Gujarat and Kerala.",
+      "notable_sites": [
+        "Lothal dock (Harappan)"
+      ],
+      "findings": [
+        "beads",
+        "ceramics"
+      ],
+      "dating": "Harappan through historic trade."
+    }
+  },
+  {
+    "id": "benares",
+    "ancient_names": [
+      "Benares",
+      "Banaras",
+      "Benaras"
+    ],
+    "modern_name": "Varanasi, Uttar Pradesh",
+    "modern_names": [
+      "Varanasi"
+    ],
+    "region": "Uttar Pradesh",
+    "country": "India",
+    "periods": [
+      "Vedic",
+      "Historic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Colonial-era name for Kashi; continuous occupation at Rajghat.",
+      "notable_sites": [
+        "Rajghat"
+      ],
+      "findings": [
+        "ceramic sequences"
+      ],
+      "dating": "c. 800 BCE onward."
+    }
+  },
+  {
+    "id": "kashi",
+    "ancient_names": [
+      "Kashi",
+      "Kāśī",
+      "Kasi"
+    ],
+    "modern_name": "Varanasi, Uttar Pradesh",
+    "modern_names": [
+      "Varanasi"
+    ],
+    "region": "Uttar Pradesh",
+    "country": "India",
+    "periods": [
+      "Vedic",
+      "Epic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Vedic name for Varanasi; same material culture as Kashi.",
+      "notable_sites": [
+        "Rajghat",
+        "Sarnath"
+      ],
+      "findings": [
+        "NBPW",
+        "stupas nearby"
+      ],
+      "dating": "Early historic."
+    }
+  },
+  {
+    "id": "giriprastha",
+    "ancient_names": [
+      "Giriprastha",
+      "Girivraja hill capital"
+    ],
+    "modern_name": "Rajgir hills, Bihar",
+    "modern_names": [
+      "Rajgir"
+    ],
+    "region": "Bihar",
+    "country": "India",
+    "periods": [
+      "Epic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Hill-fort capital variant of Magadhan geography.",
+      "notable_sites": [
+        "Rajgir"
+      ],
+      "findings": [
+        "cyclopean walls"
+      ],
+      "dating": "6th century BCE."
+    }
+  },
+  {
+    "id": "patala",
+    "ancient_names": [
+      "Patala",
+      "Pāṭalā",
+      "Patala city"
+    ],
+    "modern_name": "Hyderabad / Indus delta region (debated)",
+    "modern_names": [],
+    "region": "Sindh / Gujarat",
+    "country": "Pakistan / India",
+    "periods": [
+      "Epic",
+      "Greek"
+    ],
+    "confidence": "disputed_identification",
+    "archaeology": {
+      "summary": "Alexander-era port city identification debated between Indus delta sites.",
+      "notable_sites": [],
+      "findings": [],
+      "dating": "4th century BCE Greek accounts."
+    }
+  },
+  {
+    "id": "sindomana",
+    "ancient_names": [
+      "Sindomana",
+      "Lower Indus port"
+    ],
+    "modern_name": "Indus delta (traditional)",
+    "modern_names": [],
+    "region": "Sindh",
+    "country": "Pakistan",
+    "periods": [
+      "Historic"
+    ],
+    "confidence": "disputed_identification",
+    "archaeology": {
+      "summary": "Historic port names in Indus mouth region.",
+      "notable_sites": [],
+      "findings": [],
+      "dating": "Historic."
+    }
+  },
+  {
+    "id": "trigarta",
+    "ancient_names": [
+      "Trigarta",
+      "Trigartas",
+      "Trigarta kingdom"
+    ],
+    "modern_name": "Kangra valley, Himachal Pradesh",
+    "modern_names": [
+      "Kangra"
+    ],
+    "region": "Himachal Pradesh",
+    "country": "India",
+    "periods": [
+      "Epic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Himalayan foothill kingdom in Mahabharata.",
+      "notable_sites": [
+        "Kangra Fort"
+      ],
+      "findings": [
+        "fort archaeology"
+      ],
+      "dating": "Medieval fort on older sites."
+    }
+  },
+  {
+    "id": "kuluta",
+    "ancient_names": [
+      "Kuluta",
+      "Kuluta kingdom"
+    ],
+    "modern_name": "Kullu valley, Himachal Pradesh",
+    "modern_names": [
+      "Kullu"
+    ],
+    "region": "Himachal Pradesh",
+    "country": "India",
+    "periods": [
+      "Epic",
+      "Puranic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Himalayan valley polity in Puranic lists.",
+      "notable_sites": [
+        "Kullu"
+      ],
+      "findings": [
+        "temple traditions"
+      ],
+      "dating": "Medieval–modern."
+    }
+  },
+  {
+    "id": "kosala_north",
+    "ancient_names": [
+      "North Kosala",
+      "Uttara Kosala"
+    ],
+    "modern_name": "Awadh / Shravasti region",
+    "modern_names": [
+      "Shravasti"
+    ],
+    "region": "Uttar Pradesh",
+    "country": "India",
+    "periods": [
+      "Epic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Rama's eastern Kosala branch traditions.",
+      "notable_sites": [
+        "Shravasti"
+      ],
+      "findings": [
+        "Buddhist monasteries"
+      ],
+      "dating": "6th century BCE."
+    }
+  },
+  {
+    "id": "avanti_kingdom",
+    "ancient_names": [
+      "Avanti kingdom",
+      "Avantis"
+    ],
+    "modern_name": "Malwa (Ujjain region)",
+    "modern_names": [
+      "Ujjain"
+    ],
+    "region": "Madhya Pradesh",
+    "country": "India",
+    "periods": [
+      "Mahajanapada"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Duplicate geographic focus of Ujjain mahajanapada.",
+      "notable_sites": [
+        "Ujjain"
+      ],
+      "findings": [
+        "coins"
+      ],
+      "dating": "6th century BCE."
+    }
+  },
+  {
+    "id": "dasapura",
+    "ancient_names": [
+      "Dasapura",
+      "Dasapura city"
+    ],
+    "modern_name": "Mandsaur region, Madhya Pradesh (traditional)",
+    "modern_names": [
+      "Mandsaur"
+    ],
+    "region": "Madhya Pradesh",
+    "country": "India",
+    "periods": [
+      "Epic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Malwa epic city name.",
+      "notable_sites": [],
+      "findings": [],
+      "dating": "Epic."
+    }
+  },
+  {
+    "id": "giri_vana",
+    "ancient_names": [
+      "Dandaka",
+      "Dandaka forest",
+      "Dandakaranya"
+    ],
+    "modern_name": "Central India forests (Chhattisgarh / Odisha / MP)",
+    "modern_names": [
+      "Dandakaranya"
+    ],
+    "region": "Central India",
+    "country": "India",
+    "periods": [
+      "Epic",
+      "Ramayana"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Rama exile forest; tribal and megalithic archaeology.",
+      "notable_sites": [
+        "Bastar region"
+      ],
+      "findings": [
+        "megaliths"
+      ],
+      "dating": "Iron Age tribal."
+    }
+  },
+  {
+    "id": "dandakaranya",
+    "ancient_names": [
+      "Dandakaranya",
+      "Dandaka aranya"
+    ],
+    "modern_name": "Dandakaranya plateau and forests",
+    "modern_names": [],
+    "region": "Chhattisgarh / Odisha",
+    "country": "India",
+    "periods": [
+      "Ramayana"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Forest exile zone in Ramayana.",
+      "notable_sites": [],
+      "findings": [],
+      "dating": "Epic geography."
+    }
+  },
+  {
+    "id": "kuru_jangala",
+    "ancient_names": [
+      "Kuru Jangala",
+      "Kurujangala"
+    ],
+    "modern_name": "Thorn-forest Kuru country (Haryana)",
+    "modern_names": [
+      "Kurukshetra"
+    ],
+    "region": "Haryana",
+    "country": "India",
+    "periods": [
+      "Epic",
+      "Vedic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Subtype of Kuru territory in Mahabharata.",
+      "notable_sites": [
+        "Kurukshetra"
+      ],
+      "findings": [
+        "PGW"
+      ],
+      "dating": "Iron Age."
+    }
+  },
+  {
+    "id": "bahlika_desha",
+    "ancient_names": [
+      "Bahlika",
+      "Bāhlikas"
+    ],
+    "modern_name": "Punjab frontier / Bactria (context-dependent)",
+    "modern_names": [
+      "Balkh"
+    ],
+    "region": "Northwest",
+    "country": "India / Afghanistan",
+    "periods": [
+      "Epic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Epic warriors from northwest; overlaps Bactria traditions.",
+      "notable_sites": [
+        "Balkh"
+      ],
+      "findings": [],
+      "dating": "Epic."
+    }
+  },
+  {
+    "id": "sindhu_kingdom",
+    "ancient_names": [
+      "Sindhu kingdom",
+      "Sindhu kings"
+    ],
+    "modern_name": "Lower Indus / Sindh",
+    "modern_names": [
+      "Sindh"
+    ],
+    "region": "Pakistan",
+    "country": "Pakistan",
+    "periods": [
+      "Rigvedic",
+      "Epic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "People of the Indus in Vedic lists.",
+      "notable_sites": [
+        "Mohenjo-daro"
+      ],
+      "findings": [
+        "Harappan"
+      ],
+      "dating": "Harappan–Vedic literary."
+    }
+  },
+  {
+    "id": "raivataka",
+    "ancient_names": [
+      "Raivataka",
+      "Revataka",
+      "Girnar"
+    ],
+    "modern_name": "Girnar hill, Gujarat",
+    "modern_names": [
+      "Junagadh"
+    ],
+    "region": "Gujarat",
+    "country": "India",
+    "periods": [
+      "Epic",
+      "Historic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Hill with Ashokan rock edicts.",
+      "notable_sites": [
+        "Girnar"
+      ],
+      "findings": [
+        "Ashokan inscriptions"
+      ],
+      "dating": "3rd century BCE."
+    }
+  },
+  {
+    "id": "sauraseni",
+    "ancient_names": [
+      "Sauraseni",
+      "Saurasena country"
+    ],
+    "modern_name": "Mathura–Vrindavan region",
+    "modern_names": [
+      "Mathura"
+    ],
+    "region": "Uttar Pradesh",
+    "country": "India",
+    "periods": [
+      "Epic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Overlaps Surasena mahajanapada.",
+      "notable_sites": [
+        "Mathura"
+      ],
+      "findings": [
+        "Kushan art"
+      ],
+      "dating": "Early historic."
+    }
+  },
+  {
+    "id": "pandu_prastha",
+    "ancient_names": [
+      "Panduprastha",
+      "Pandava city"
+    ],
+    "modern_name": "Delhi region (Indraprastha tradition)",
+    "modern_names": [
+      "Delhi"
+    ],
+    "region": "Delhi",
+    "country": "India",
+    "periods": [
+      "Epic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Synonym tradition for Indraprastha.",
+      "notable_sites": [
+        "Purana Qila"
+      ],
+      "findings": [
+        "historic layers"
+      ],
+      "dating": "Early historic."
+    }
+  },
+  {
+    "id": "giri_vatika",
+    "ancient_names": [
+      "Vatika",
+      "Vatika grove"
+    ],
+    "modern_name": "Braj region groves (traditional)",
+    "modern_names": [
+      "Vrindavan area"
+    ],
+    "region": "Uttar Pradesh",
+    "country": "India",
+    "periods": [
+      "Puranic"
+    ],
+    "confidence": "literary_traditional",
+    "archaeology": {
+      "summary": "Pastoral landscape in Krishna bhakti traditions.",
+      "notable_sites": [],
+      "findings": [],
+      "dating": "Medieval pilgrimage."
+    }
+  },
+  {
+    "id": "sarasvati_lost",
+    "ancient_names": [
+      "lost Sarasvati",
+      "disappeared Sarasvati",
+      "Sarasvati vanishes"
+    ],
+    "modern_name": "Ghaggar-Hakra (identification disputed)",
+    "modern_names": [
+      "Ghaggar"
+    ],
+    "region": "Haryana / Rajasthan",
+    "country": "India",
+    "periods": [
+      "Rigvedic",
+      "Puranic"
+    ],
+    "confidence": "disputed_identification",
+    "archaeology": {
+      "summary": "Textual drying-up tradition; mapped to Ghaggar-Hakra paleochannel research.",
+      "notable_sites": [
+        "Kalibangan",
+        "Banawali"
+      ],
+      "findings": [
+        "paleochannel studies"
+      ],
+      "dating": "Harappan–late Harappan."
+    }
+  },
+  {
+    "id": "brahma_saras",
+    "ancient_names": [
+      "Brahmasara",
+      "Brahma lake"
+    ],
+    "modern_name": "Sacred tanks near Kurukshetra (traditional)",
+    "modern_names": [
+      "Kurukshetra"
+    ],
+    "region": "Haryana",
+    "country": "India",
+    "periods": [
+      "Puranic"
+    ],
+    "confidence": "literary_traditional",
+    "archaeology": {
+      "summary": "Pilgrimage tanks in Kurukshetra complex.",
+      "notable_sites": [
+        "Brahma Sarovar"
+      ],
+      "findings": [],
+      "dating": "Historic pilgrimage."
+    }
+  },
+  {
+    "id": "plaksha_prasravana",
+    "ancient_names": [
+      "Plaksha",
+      "Plaksha Prasravana"
+    ],
+    "modern_name": "Sapta Sindhu region (traditional)",
+    "modern_names": [],
+    "region": "Punjab",
+    "country": "India",
+    "periods": [
+      "Vedic"
+    ],
+    "confidence": "literary_traditional",
+    "archaeology": {
+      "summary": "Vedic sacred tree and river source tradition.",
+      "notable_sites": [],
+      "findings": [],
+      "dating": "Vedic."
+    }
+  },
+  {
+    "id": "manasa_sarovara",
+    "ancient_names": [
+      "Manasa",
+      "Manasasarovara",
+      "Manasarovar"
+    ],
+    "modern_name": "Lake Manasarovar, Tibet",
+    "modern_names": [
+      "Manasarovar"
+    ],
+    "region": "Tibet / Himalaya",
+    "country": "China / India",
+    "periods": [
+      "Puranic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Pilgrimage lake with Kailash; Tibetan Buddhist and Hindu sacred geography.",
+      "notable_sites": [
+        "Lake Manasarovar"
+      ],
+      "findings": [],
+      "dating": "Historic pilgrimage."
+    }
+  },
+  {
+    "id": "kailasa",
+    "ancient_names": [
+      "Kailasa",
+      "Kailash",
+      "Kailasa mountain"
+    ],
+    "modern_name": "Mount Kailash, Tibet",
+    "modern_names": [
+      "Mount Kailash"
+    ],
+    "region": "Himalaya",
+    "country": "China (Tibet)",
+    "periods": [
+      "Puranic"
+    ],
+    "confidence": "traditional",
+    "archaeology": {
+      "summary": "Sacred peak; archaeological focus on surrounding monasteries rather than summit.",
+      "notable_sites": [
+        "Darchen"
+      ],
+      "findings": [],
+      "dating": "Historic pilgrimage."
+    }
+  },
+  {
+    "id": "meru",
+    "ancient_names": [
+      "Mount Meru",
+      "Sumeru",
+      "Mount Sumeru"
+    ],
+    "modern_name": "Cosmographic world-axis (not a single terrestrial site)",
+    "modern_names": [],
+    "region": "Cosmographic",
+    "country": "N/A",
+    "periods": [
+      "Puranic"
+    ],
+    "confidence": "mythic_cosmographic",
+    "archaeology": {
+      "summary": "Cosmic mountain in Puranic cosmography; occasionally identified with Kailash in syncretic traditions.",
+      "notable_sites": [],
+      "findings": [],
+      "dating": "Textual cosmography."
+    }
+  },
+  {
+    "id": "jambudvipa",
+    "ancient_names": [
+      "Jambudvipa",
+      "Jambu Dvipa"
+    ],
+    "modern_name": "Indian subcontinent (cosmographic)",
+    "modern_names": [
+      "South Asia"
+    ],
+    "region": "South Asia",
+    "country": "N/A",
+    "periods": [
+      "Puranic",
+      "Buddhist"
+    ],
+    "confidence": "mythic_cosmographic",
+    "archaeology": {
+      "summary": "Continent in Buddhist and Puranic world-systems; not a dig site.",
+      "notable_sites": [],
+      "findings": [],
+      "dating": "Textual."
+    }
+  },
+  {
+    "id": "bengal_region",
+    "ancient_names": [
+      "Bengal",
+      "Gauda",
+      "Vanga desha"
+    ],
+    "modern_name": "West Bengal and Bangladesh",
+    "modern_names": [
+      "Bengal"
+    ],
+    "region": "Bengal",
+    "country": "India / Bangladesh",
+    "periods": [
+      "Historic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Colonial and historic name cluster for Vanga.",
+      "notable_sites": [
+        "Mahasthan"
+      ],
+      "findings": [
+        "urban mounds"
+      ],
+      "dating": "Early historic."
+    }
+  },
+  {
+    "id": "gujarat_region",
+    "ancient_names": [
+      "Gujarat",
+      "Gurjara",
+      "Lata country",
+      "Lata region"
+    ],
+    "modern_name": "Gujarat state",
+    "modern_names": [
+      "Gujarat"
+    ],
+    "region": "Gujarat",
+    "country": "India",
+    "periods": [
+      "Historic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Harappan ports and medieval Jain temple cities.",
+      "notable_sites": [
+        "Dholavira",
+        "Lothal",
+        "Modhera"
+      ],
+      "findings": [
+        "dockyard",
+        "temples"
+      ],
+      "dating": "Harappan–medieval."
+    }
+  },
+  {
+    "id": "punjab_region",
+    "ancient_names": [
+      "Punjab",
+      "Panjab",
+      "Five rivers"
+    ],
+    "modern_name": "Punjab (India and Pakistan)",
+    "modern_names": [
+      "Punjab"
+    ],
+    "region": "Punjab",
+    "country": "India / Pakistan",
+    "periods": [
+      "Rigvedic",
+      "Historic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Five-river region; core Rigvedic and Harappan archaeology.",
+      "notable_sites": [
+        "Harappa",
+        "Ropar"
+      ],
+      "findings": [
+        "Harappan",
+        "PGW"
+      ],
+      "dating": "3rd millennium BCE onward."
+    }
+  },
+  {
+    "id": "assam_region",
+    "ancient_names": [
+      "Assam",
+      "Kamarupa",
+      "Pragjyotisha land"
+    ],
+    "modern_name": "Assam, India",
+    "modern_names": [
+      "Assam"
+    ],
+    "region": "Assam",
+    "country": "India",
+    "periods": [
+      "Epic",
+      "Historic"
+    ],
+    "confidence": "high",
+    "archaeology": {
+      "summary": "Ahom and earlier Kamakhya and Ambari urban archaeology.",
+      "notable_sites": [
+        "Ambari",
+        "Madan Kamdev"
+      ],
+      "findings": [
+        "temples",
+        "urban mounds"
+      ],
+      "dating": "Early historic–medieval."
+    }
+  },
+  {
+    "id": "burma_ancient",
+    "ancient_names": [
+      "Burma",
+      "Myanmar",
+      "Suvarnabhumi"
+    ],
+    "modern_name": "Myanmar",
+    "modern_names": [
+      "Myanmar"
+    ],
+    "region": "Southeast Asia",
+    "country": "Myanmar",
+    "periods": [
+      "Buddhist",
+      "Historic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Suvarnabhumi traditions; Pagan and Pyu archaeology.",
+      "notable_sites": [
+        "Bagan",
+        "Sri Ksetra"
+      ],
+      "findings": [
+        "stupas",
+        "Pyu cities"
+      ],
+      "dating": "Pyu 2nd century BCE–9th century CE."
+    }
+  },
+  {
+    "id": "java_ancient",
+    "ancient_names": [
+      "Yavadvipa",
+      "Yava dvipa",
+      "Yavadvipa island"
+    ],
+    "modern_name": "Java, Indonesia",
+    "modern_names": [
+      "Java"
+    ],
+    "region": "Indonesia",
+    "country": "Indonesia",
+    "periods": [
+      "Puranic",
+      "Historic"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Indianized kingdoms; Borobudur and Hindu temples.",
+      "notable_sites": [
+        "Borobudur",
+        "Prambanan"
+      ],
+      "findings": [
+        "temples"
+      ],
+      "dating": "8th–9th century CE."
+    }
+  },
+  {
+    "id": "siam_ancient",
+    "ancient_names": [
+      "Suvarnabhumi",
+      "Golden land"
+    ],
+    "modern_name": "Thailand / Myanmar region (traditional)",
+    "modern_names": [
+      "Southeast Asia"
+    ],
+    "region": "Southeast Asia",
+    "country": "Thailand / Myanmar",
+    "periods": [
+      "Buddhist"
+    ],
+    "confidence": "literary_historical",
+    "archaeology": {
+      "summary": "Buddhist golden land legends; overlaps Pyu and Dvaravati archaeology.",
+      "notable_sites": [],
+      "findings": [],
+      "dating": "Early historic SE Asia."
+    }
+  }
+]

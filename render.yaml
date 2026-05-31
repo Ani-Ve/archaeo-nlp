@@ -1,0 +1,13 @@
+# Render Blueprint: https://render.com/docs/blueprint-spec
+# Push repo with data/ included (see DEPLOY.md) or attach a persistent disk.
+services:
+  - type: web
+    name: archaeo-nlp
+    runtime: docker
+    plan: starter
+    healthCheckPath: /
+    envVars:
+      - key: PORT
+        value: "8000"
+      - key: PYTHONPATH
+        value: /app/src

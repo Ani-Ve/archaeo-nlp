@@ -1,0 +1,23 @@
+{
+  "description": "Filters gazetteer to excavatable geography: sites, rivers, regions with archaeology—not tribal names or epic characters.",
+  "exclude_entity_kinds": ["literary_polity", "tribal_name", "cosmographic", "literary_epithet"],
+  "exclude_ids": [
+    "bharata", "puru", "yadu", "turvasa", "anu", "druhyu", "ikshvaku", "rishika",
+    "kuru", "kekaya", "salva", "bahlika_desha", "sindhu_kingdom",
+    "meru", "jambudvipa", "brahmavarta", "aryavarta", "madhyadesha",
+    "dakshinapatha", "uttarapatha", "sapta_sindhu", "sarasvati_lost",
+    "giri_vana", "dandakaranya", "giri_vatika", "pandu_prastha", "sauraseni",
+    "avanti_kingdom", "kosala_north", "dasapura", "upaplavya", "giriprastha",
+    "sindomana", "plaksha_prasravana", "brahma_saras", "giri_vana"
+  ],
+  "alias_drop": {
+    "gandhara": ["Gandhari"],
+    "bharata": ["Bharata", "Bharatas", "Bharatas tribe"],
+    "krishna_river": ["Krishna"],
+    "yamuna": [],
+    "sarasvati": []
+  },
+  "require_multi_word_aliases": {
+    "virata": ["Virata kingdom", "Viratnagar", "Virata's kingdom"]
+  }
+}

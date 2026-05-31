@@ -1,0 +1,2002 @@
+[
+  {
+    "form": "Thou",
+    "count": 6572
+  },
+  {
+    "form": "Indra",
+    "count": 6210
+  },
+  {
+    "form": "Yudhishthira",
+    "count": 3498
+  },
+  {
+    "form": "Agni",
+    "count": 3258
+  },
+  {
+    "form": "Arjuna",
+    "count": 3095
+  },
+  {
+    "form": "One",
+    "count": 3033
+  },
+  {
+    "form": "What",
+    "count": 2895
+  },
+  {
+    "form": "Brahmanas",
+    "count": 2738
+  },
+  {
+    "form": "There",
+    "count": 2648
+  },
+  {
+    "form": "God",
+    "count": 2605
+  },
+  {
+    "form": "Krishna",
+    "count": 2552
+  },
+  {
+    "form": "Karna",
+    "count": 2548
+  },
+  {
+    "form": "Pandavas",
+    "count": 2535
+  },
+  {
+    "form": "Brahmana",
+    "count": 2527
+  },
+  {
+    "form": "Bhishma",
+    "count": 2516
+  },
+  {
+    "form": "Let",
+    "count": 2489
+  },
+  {
+    "form": "Vedas",
+    "count": 2375
+  },
+  {
+    "form": "Drona",
+    "count": 2256
+  },
+  {
+    "form": "All",
+    "count": 2134
+  },
+  {
+    "form": "Having",
+    "count": 2116
+  },
+  {
+    "form": "Soma",
+    "count": 2061
+  },
+  {
+    "form": "Gods",
+    "count": 2057
+  },
+  {
+    "form": "Bhima",
+    "count": 2057
+  },
+  {
+    "form": "Brahma",
+    "count": 2021
+  },
+  {
+    "form": "Pandu",
+    "count": 2006
+  },
+  {
+    "form": "Duryodhana",
+    "count": 1969
+  },
+  {
+    "form": "Indeed",
+    "count": 1799
+  },
+  {
+    "form": "Those",
+    "count": 1768
+  },
+  {
+    "form": "She",
+    "count": 1653
+  },
+  {
+    "form": "Devas",
+    "count": 1591
+  },
+  {
+    "form": "Earth",
+    "count": 1590
+  },
+  {
+    "form": "These",
+    "count": 1582
+  },
+  {
+    "form": "Rama",
+    "count": 1567
+  },
+  {
+    "form": "Rishis",
+    "count": 1561
+  },
+  {
+    "form": "Hearing",
+    "count": 1457
+  },
+  {
+    "form": "Sun",
+    "count": 1401
+  },
+  {
+    "form": "Even",
+    "count": 1396
+  },
+  {
+    "form": "Thy",
+    "count": 1394
+  },
+  {
+    "form": "How",
+    "count": 1369
+  },
+  {
+    "form": "Therefore",
+    "count": 1337
+  },
+  {
+    "form": "Rishi",
+    "count": 1337
+  },
+  {
+    "form": "May",
+    "count": 1332
+  },
+  {
+    "form": "Dhritarashtra",
+    "count": 1328
+  },
+  {
+    "form": "Brahman",
+    "count": 1313
+  },
+  {
+    "form": "Now",
+    "count": 1254
+  },
+  {
+    "form": "Vaisampayana",
+    "count": 1246
+  },
+  {
+    "form": "After",
+    "count": 1244
+  },
+  {
+    "form": "Sanjaya",
+    "count": 1209
+  },
+  {
+    "form": "Vishnu",
+    "count": 1208
+  },
+  {
+    "form": "Beholding",
+    "count": 1207
+  },
+  {
+    "form": "Kurus",
+    "count": 1168
+  },
+  {
+    "form": "Bhimasena",
+    "count": 1116
+  },
+  {
+    "form": "Partha",
+    "count": 1111
+  },
+  {
+    "form": "Soul",
+    "count": 1107
+  },
+  {
+    "form": "Self",
+    "count": 1104
+  },
+  {
+    "form": "You",
+    "count": 1081
+  },
+  {
+    "form": "Yoga",
+    "count": 1073
+  },
+  {
+    "form": "Kunti",
+    "count": 1055
+  },
+  {
+    "form": "Yama",
+    "count": 1005
+  },
+  {
+    "form": "Kuru",
+    "count": 999
+  },
+  {
+    "form": "Supreme",
+    "count": 988
+  },
+  {
+    "form": "Here",
+    "count": 924
+  },
+  {
+    "form": "Mother",
+    "count": 924
+  },
+  {
+    "form": "Dhananjaya",
+    "count": 871
+  },
+  {
+    "form": "Why",
+    "count": 850
+  },
+  {
+    "form": "Asuras",
+    "count": 847
+  },
+  {
+    "form": "Kshatriya",
+    "count": 841
+  },
+  {
+    "form": "Thee",
+    "count": 837
+  },
+  {
+    "form": "Muni",
+    "count": 835
+  },
+  {
+    "form": "Like",
+    "count": 819
+  },
+  {
+    "form": "Vasudeva",
+    "count": 795
+  },
+  {
+    "form": "Draupadi",
+    "count": 785
+  },
+  {
+    "form": "Maruts",
+    "count": 779
+  },
+  {
+    "form": "Satyaki",
+    "count": 773
+  },
+  {
+    "form": "Heaven",
+    "count": 764
+  },
+  {
+    "form": "Atharva",
+    "count": 750
+  },
+  {
+    "form": "Hymns",
+    "count": 746
+  },
+  {
+    "form": "Kshatriyas",
+    "count": 738
+  },
+  {
+    "form": "Dharma",
+    "count": 733
+  },
+  {
+    "form": "Ralph",
+    "count": 732
+  },
+  {
+    "form": "Rakshasas",
+    "count": 726
+  },
+  {
+    "form": "Some",
+    "count": 723
+  },
+  {
+    "form": "Gandharvas",
+    "count": 703
+  },
+  {
+    "form": "Rudra",
+    "count": 694
+  },
+  {
+    "form": "Pandava",
+    "count": 693
+  },
+  {
+    "form": "Rakshasa",
+    "count": 691
+  },
+  {
+    "form": "Bharata's",
+    "count": 675
+  },
+  {
+    "form": "Pitris",
+    "count": 668
+  },
+  {
+    "form": "Listen",
+    "count": 665
+  },
+  {
+    "form": "Pritha",
+    "count": 664
+  },
+  {
+    "form": "Vedic",
+    "count": 662
+  },
+  {
+    "form": "Hari",
+    "count": 644
+  },
+  {
+    "form": "Vidura",
+    "count": 635
+  },
+  {
+    "form": "Deva",
+    "count": 614
+  },
+  {
+    "form": "Such",
+    "count": 606
+  },
+  {
+    "form": "Without",
+    "count": 604
+  },
+  {
+    "form": "Divine",
+    "count": 602
+  },
+  {
+    "form": "Narada",
+    "count": 601
+  },
+  {
+    "form": "Tell",
+    "count": 591
+  },
+  {
+    "form": "India",
+    "count": 584
+  },
+  {
+    "form": "Being",
+    "count": 583
+  },
+  {
+    "form": "Kauravas",
+    "count": 582
+  },
+  {
+    "form": "Death",
+    "count": 580
+  },
+  {
+    "form": "Kripa",
+    "count": 579
+  },
+  {
+    "form": "Drona's",
+    "count": 579
+  },
+  {
+    "form": "Sakra",
+    "count": 570
+  },
+  {
+    "form": "Varuna",
+    "count": 560
+  },
+  {
+    "form": "Vyasa",
+    "count": 559
+  },
+  {
+    "form": "Siva",
+    "count": 558
+  },
+  {
+    "form": "Narayana",
+    "count": 555
+  },
+  {
+    "form": "Alas",
+    "count": 552
+  },
+  {
+    "form": "Munis",
+    "count": 547
+  },
+  {
+    "form": "Time",
+    "count": 546
+  },
+  {
+    "form": "Dhrishtadyumna",
+    "count": 536
+  },
+  {
+    "form": "Great",
+    "count": 534
+  },
+  {
+    "form": "Mahadeva",
+    "count": 527
+  },
+  {
+    "form": "While",
+    "count": 520
+  },
+  {
+    "form": "Universe",
+    "count": 515
+  },
+  {
+    "form": "Come",
+    "count": 513
+  },
+  {
+    "form": "Mitra",
+    "count": 512
+  },
+  {
+    "form": "Seeing",
+    "count": 505
+  },
+  {
+    "form": "Moon",
+    "count": 502
+  },
+  {
+    "form": "Behold",
+    "count": 497
+  },
+  {
+    "form": "Emancipation",
+    "count": 486
+  },
+  {
+    "form": "Creator",
+    "count": 484
+  },
+  {
+    "form": "Eternal",
+    "count": 484
+  },
+  {
+    "form": "Daityas",
+    "count": 483
+  },
+  {
+    "form": "Asura",
+    "count": 481
+  },
+  {
+    "form": "Truth",
+    "count": 477
+  },
+  {
+    "form": "Hence",
+    "count": 477
+  },
+  {
+    "form": "Sita",
+    "count": 467
+  },
+  {
+    "form": "Drupada",
+    "count": 462
+  },
+  {
+    "form": "Sahadeva",
+    "count": 461
+  },
+  {
+    "form": "Goddess",
+    "count": 456
+  },
+  {
+    "form": "Know",
+    "count": 454
+  },
+  {
+    "form": "Parva",
+    "count": 453
+  },
+  {
+    "form": "Prakriti",
+    "count": 452
+  },
+  {
+    "form": "Through",
+    "count": 447
+  },
+  {
+    "form": "Nala",
+    "count": 447
+  },
+  {
+    "form": "Both",
+    "count": 446
+  },
+  {
+    "form": "Kesava",
+    "count": 439
+  },
+  {
+    "form": "Kri",
+    "count": 428
+  },
+  {
+    "form": "Nakula",
+    "count": 428
+  },
+  {
+    "form": "Kuru's",
+    "count": 428
+  },
+  {
+    "form": "Indra's",
+    "count": 427
+  },
+  {
+    "form": "Panchalas",
+    "count": 423
+  },
+  {
+    "form": "Janamejaya",
+    "count": 419
+  },
+  {
+    "form": "Danavas",
+    "count": 414
+  },
+  {
+    "form": "Abhimanyu",
+    "count": 411
+  },
+  {
+    "form": "Manu",
+    "count": 410
+  },
+  {
+    "form": "Grandsire",
+    "count": 410
+  },
+  {
+    "form": "Lak",
+    "count": 406
+  },
+  {
+    "form": "Hindu",
+    "count": 404
+  },
+  {
+    "form": "Mahar",
+    "count": 401
+  },
+  {
+    "form": "Yuga",
+    "count": 398
+  },
+  {
+    "form": "Though",
+    "count": 388
+  },
+  {
+    "form": "Indian",
+    "count": 387
+  },
+  {
+    "form": "Knowledge",
+    "count": 385
+  },
+  {
+    "form": "Whatever",
+    "count": 382
+  },
+  {
+    "form": "Hear",
+    "count": 380
+  },
+  {
+    "form": "Deity",
+    "count": 380
+  },
+  {
+    "form": "Surya",
+    "count": 378
+  },
+  {
+    "form": "Virata",
+    "count": 375
+  },
+  {
+    "form": "Bhrigu",
+    "count": 374
+  },
+  {
+    "form": "Suta's",
+    "count": 374
+  },
+  {
+    "form": "Endued",
+    "count": 370
+  },
+  {
+    "form": "Verily",
+    "count": 369
+  },
+  {
+    "form": "Karma",
+    "count": 368
+  },
+  {
+    "form": "Gandiva",
+    "count": 368
+  },
+  {
+    "form": "Hero",
+    "count": 355
+  },
+  {
+    "form": "Mighty",
+    "count": 352
+  },
+  {
+    "form": "Fire",
+    "count": 349
+  },
+  {
+    "form": "Highest",
+    "count": 346
+  },
+  {
+    "form": "Their",
+    "count": 344
+  },
+  {
+    "form": "Bengal",
+    "count": 338
+  },
+  {
+    "form": "Many",
+    "count": 337
+  },
+  {
+    "form": "Holy",
+    "count": 320
+  },
+  {
+    "form": "Mantra",
+    "count": 320
+  },
+  {
+    "form": "Once",
+    "count": 319
+  },
+  {
+    "form": "Vrihaspati",
+    "count": 319
+  },
+  {
+    "form": "Men",
+    "count": 317
+  },
+  {
+    "form": "Jayadratha",
+    "count": 317
+  },
+  {
+    "form": "Madhu",
+    "count": 315
+  },
+  {
+    "form": "Law",
+    "count": 314
+  },
+  {
+    "form": "Madras",
+    "count": 313
+  },
+  {
+    "form": "Sudra",
+    "count": 313
+  },
+  {
+    "form": "Next",
+    "count": 310
+  },
+  {
+    "form": "Vasus",
+    "count": 309
+  },
+  {
+    "form": "Jiva",
+    "count": 309
+  },
+  {
+    "form": "Upon",
+    "count": 307
+  },
+  {
+    "form": "Garuda",
+    "count": 307
+  },
+  {
+    "form": "Destroyer",
+    "count": 305
+  },
+  {
+    "form": "Thereupon",
+    "count": 302
+  },
+  {
+    "form": "Vasishtha",
+    "count": 301
+  },
+  {
+    "form": "Vrikodara",
+    "count": 299
+  },
+  {
+    "form": "Janardana",
+    "count": 299
+  },
+  {
+    "form": "Salya",
+    "count": 297
+  },
+  {
+    "form": "Kaurava",
+    "count": 297
+  },
+  {
+    "form": "Savitri",
+    "count": 295
+  },
+  {
+    "form": "Not",
+    "count": 291
+  },
+  {
+    "form": "Possessed",
+    "count": 291
+  },
+  {
+    "form": "See",
+    "count": 291
+  },
+  {
+    "form": "Give",
+    "count": 290
+  },
+  {
+    "form": "Guru",
+    "count": 290
+  },
+  {
+    "form": "Vritra",
+    "count": 288
+  },
+  {
+    "form": "Mad",
+    "count": 284
+  },
+  {
+    "form": "Shalya",
+    "count": 283
+  },
+  {
+    "form": "Gautama",
+    "count": 281
+  },
+  {
+    "form": "Waters",
+    "count": 279
+  },
+  {
+    "form": "Aditi",
+    "count": 279
+  },
+  {
+    "form": "Unto",
+    "count": 279
+  },
+  {
+    "form": "Meanwhile",
+    "count": 274
+  },
+  {
+    "form": "Sikhandin",
+    "count": 273
+  },
+  {
+    "form": "Bombay",
+    "count": 272
+  },
+  {
+    "form": "Your",
+    "count": 271
+  },
+  {
+    "form": "Nor",
+    "count": 271
+  },
+  {
+    "form": "Kasyapa",
+    "count": 270
+  },
+  {
+    "form": "Vasava",
+    "count": 270
+  },
+  {
+    "form": "Himself",
+    "count": 268
+  },
+  {
+    "form": "Apsaras",
+    "count": 266
+  },
+  {
+    "form": "Aswatthaman",
+    "count": 265
+  },
+  {
+    "form": "Nilakantha",
+    "count": 265
+  },
+  {
+    "form": "Savitar",
+    "count": 264
+  },
+  {
+    "form": "Father",
+    "count": 262
+  },
+  {
+    "form": "Arjun",
+    "count": 262
+  },
+  {
+    "form": "Arjuna's",
+    "count": 261
+  },
+  {
+    "form": "Yakshas",
+    "count": 260
+  },
+  {
+    "form": "Righteousness",
+    "count": 260
+  },
+  {
+    "form": "Purusha",
+    "count": 259
+  },
+  {
+    "form": "Ocean",
+    "count": 259
+  },
+  {
+    "form": "Similarly",
+    "count": 256
+  },
+  {
+    "form": "Kali",
+    "count": 254
+  },
+  {
+    "form": "Brihaspati",
+    "count": 250
+  },
+  {
+    "form": "Sakuni",
+    "count": 250
+  },
+  {
+    "form": "Ghatotkacha",
+    "count": 247
+  },
+  {
+    "form": "Dhritarashtra's",
+    "count": 243
+  },
+  {
+    "form": "Only",
+    "count": 242
+  },
+  {
+    "form": "Kuvera",
+    "count": 241
+  },
+  {
+    "form": "Fathers",
+    "count": 240
+  },
+  {
+    "form": "Strong",
+    "count": 240
+  },
+  {
+    "form": "Karna's",
+    "count": 240
+  },
+  {
+    "form": "Friend",
+    "count": 238
+  },
+  {
+    "form": "Madhava",
+    "count": 238
+  },
+  {
+    "form": "Maghavan",
+    "count": 236
+  },
+  {
+    "form": "Rajas",
+    "count": 236
+  },
+  {
+    "form": "Indu",
+    "count": 235
+  },
+  {
+    "form": "First",
+    "count": 233
+  },
+  {
+    "form": "Sage",
+    "count": 232
+  },
+  {
+    "form": "Whose",
+    "count": 231
+  },
+  {
+    "form": "Yogi",
+    "count": 228
+  },
+  {
+    "form": "Markandeya",
+    "count": 228
+  },
+  {
+    "form": "Madri",
+    "count": 226
+  },
+  {
+    "form": "Bull",
+    "count": 225
+  },
+  {
+    "form": "Sacrifice",
+    "count": 225
+  },
+  {
+    "form": "Brahmans",
+    "count": 224
+  },
+  {
+    "form": "Sindhus",
+    "count": 224
+  },
+  {
+    "form": "Master",
+    "count": 223
+  },
+  {
+    "form": "Heavens",
+    "count": 223
+  },
+  {
+    "form": "Santanu",
+    "count": 223
+  },
+  {
+    "form": "Atman",
+    "count": 222
+  },
+  {
+    "form": "Wind",
+    "count": 221
+  },
+  {
+    "form": "Priest",
+    "count": 220
+  },
+  {
+    "form": "Siddhas",
+    "count": 220
+  },
+  {
+    "form": "Nahusha",
+    "count": 220
+  },
+  {
+    "form": "Prince",
+    "count": 219
+  },
+  {
+    "form": "Daksha",
+    "count": 216
+  },
+  {
+    "form": "Absolute",
+    "count": 216
+  },
+  {
+    "form": "Never",
+    "count": 215
+  },
+  {
+    "form": "Queen",
+    "count": 215
+  },
+  {
+    "form": "Pandu's",
+    "count": 215
+  },
+  {
+    "form": "Our",
+    "count": 214
+  },
+  {
+    "form": "Knowing",
+    "count": 214
+  },
+  {
+    "form": "Again",
+    "count": 214
+  },
+  {
+    "form": "Vis",
+    "count": 214
+  },
+  {
+    "form": "Ones",
+    "count": 213
+  },
+  {
+    "form": "Upanishads",
+    "count": 213
+  },
+  {
+    "form": "Tamas",
+    "count": 211
+  },
+  {
+    "form": "Suta",
+    "count": 211
+  },
+  {
+    "form": "Bharadwaja",
+    "count": 210
+  },
+  {
+    "form": "Nagas",
+    "count": 209
+  },
+  {
+    "form": "Burdwan",
+    "count": 208
+  },
+  {
+    "form": "Yea",
+    "count": 206
+  },
+  {
+    "form": "Salutations",
+    "count": 206
+  },
+  {
+    "form": "Govinda",
+    "count": 205
+  },
+  {
+    "form": "Mantras",
+    "count": 205
+  },
+  {
+    "form": "Yama's",
+    "count": 204
+  },
+  {
+    "form": "Take",
+    "count": 204
+  },
+  {
+    "form": "Consciousness",
+    "count": 204
+  },
+  {
+    "form": "Subhadra",
+    "count": 204
+  },
+  {
+    "form": "Vrishnis",
+    "count": 204
+  },
+  {
+    "form": "Fate",
+    "count": 203
+  },
+  {
+    "form": "Child",
+    "count": 202
+  },
+  {
+    "form": "Heroes",
+    "count": 202
+  },
+  {
+    "form": "Bhakti",
+    "count": 202
+  },
+  {
+    "form": "Nara",
+    "count": 202
+  },
+  {
+    "form": "Agastya",
+    "count": 201
+  },
+  {
+    "form": "Mind",
+    "count": 201
+  },
+  {
+    "form": "Bring",
+    "count": 200
+  },
+  {
+    "form": "Deities",
+    "count": 199
+  },
+  {
+    "form": "Janaka",
+    "count": 199
+  },
+  {
+    "form": "Others",
+    "count": 199
+  },
+  {
+    "form": "Mahi",
+    "count": 197
+  },
+  {
+    "form": "Pancalas",
+    "count": 197
+  },
+  {
+    "form": "Light",
+    "count": 196
+  },
+  {
+    "form": "Kings",
+    "count": 196
+  },
+  {
+    "form": "Ravana",
+    "count": 196
+  },
+  {
+    "form": "Phalguna",
+    "count": 196
+  },
+  {
+    "form": "Sattwa",
+    "count": 195
+  },
+  {
+    "form": "Nature",
+    "count": 194
+  },
+  {
+    "form": "Rudras",
+    "count": 193
+  },
+  {
+    "form": "Darkness",
+    "count": 193
+  },
+  {
+    "form": "Meru",
+    "count": 193
+  },
+  {
+    "form": "Lakshman",
+    "count": 193
+  },
+  {
+    "form": "Sugriva",
+    "count": 193
+  },
+  {
+    "form": "Gandharva",
+    "count": 192
+  },
+  {
+    "form": "Understanding",
+    "count": 192
+  },
+  {
+    "form": "Chyavana",
+    "count": 192
+  },
+  {
+    "form": "Bhrigu's",
+    "count": 192
+  },
+  {
+    "form": "Most",
+    "count": 191
+  },
+  {
+    "form": "Since",
+    "count": 191
+  },
+  {
+    "form": "Every",
+    "count": 191
+  },
+  {
+    "form": "Radha",
+    "count": 191
+  },
+  {
+    "form": "Life",
+    "count": 190
+  },
+  {
+    "form": "Yayati",
+    "count": 190
+  },
+  {
+    "form": "Pavamana",
+    "count": 189
+  },
+  {
+    "form": "Brahmacharya",
+    "count": 189
+  },
+  {
+    "form": "Blessed",
+    "count": 188
+  },
+  {
+    "form": "Yet",
+    "count": 188
+  },
+  {
+    "form": "Said",
+    "count": 188
+  },
+  {
+    "form": "Steeds",
+    "count": 186
+  },
+  {
+    "form": "Kritavarman",
+    "count": 186
+  },
+  {
+    "form": "Prana",
+    "count": 185
+  },
+  {
+    "form": "Filled",
+    "count": 183
+  },
+  {
+    "form": "Dak",
+    "count": 183
+  },
+  {
+    "form": "Night",
+    "count": 182
+  },
+  {
+    "form": "Srinjayas",
+    "count": 182
+  },
+  {
+    "form": "Rama's",
+    "count": 182
+  },
+  {
+    "form": "Dussasana",
+    "count": 182
+  },
+  {
+    "form": "Buddha",
+    "count": 181
+  },
+  {
+    "form": "Lakshmana",
+    "count": 181
+  },
+  {
+    "form": "Suyodhana",
+    "count": 181
+  },
+  {
+    "form": "Skanda",
+    "count": 179
+  },
+  {
+    "form": "Vrishni",
+    "count": 179
+  },
+  {
+    "form": "Sanskrit",
+    "count": 178
+  },
+  {
+    "form": "Click",
+    "count": 177
+  },
+  {
+    "form": "Lords",
+    "count": 176
+  },
+  {
+    "form": "Before",
+    "count": 175
+  },
+  {
+    "form": "Vali",
+    "count": 174
+  },
+  {
+    "form": "Utanka",
+    "count": 174
+  },
+  {
+    "form": "Varu",
+    "count": 172
+  },
+  {
+    "form": "Sraddha",
+    "count": 172
+  },
+  {
+    "form": "Whether",
+    "count": 171
+  },
+  {
+    "form": "Love",
+    "count": 171
+  },
+  {
+    "form": "Each",
+    "count": 170
+  },
+  {
+    "form": "Homa",
+    "count": 170
+  },
+  {
+    "form": "Damayanti",
+    "count": 170
+  },
+  {
+    "form": "During",
+    "count": 170
+  },
+  {
+    "form": "Vaisya",
+    "count": 168
+  },
+  {
+    "form": "Spirit",
+    "count": 168
+  },
+  {
+    "form": "Bhima's",
+    "count": 168
+  },
+  {
+    "form": "Its",
+    "count": 166
+  },
+  {
+    "form": "Dawn",
+    "count": 165
+  },
+  {
+    "form": "Best",
+    "count": 165
+  },
+  {
+    "form": "Although",
+    "count": 165
+  },
+  {
+    "form": "Kunti's",
+    "count": 165
+  },
+  {
+    "form": "Shiva",
+    "count": 164
+  },
+  {
+    "form": "None",
+    "count": 163
+  },
+  {
+    "form": "Vibhatsu",
+    "count": 162
+  },
+  {
+    "form": "Atri",
+    "count": 161
+  },
+  {
+    "form": "Neither",
+    "count": 161
+  },
+  {
+    "form": "Ignorance",
+    "count": 161
+  },
+  {
+    "form": "Duryodhana's",
+    "count": 161
+  },
+  {
+    "form": "Jarasandha",
+    "count": 159
+  },
+  {
+    "form": "Prajapati",
+    "count": 158
+  },
+  {
+    "form": "Cow",
+    "count": 157
+  },
+  {
+    "form": "Uttara",
+    "count": 157
+  },
+  {
+    "form": "Duhsasana",
+    "count": 157
+  },
+  {
+    "form": "Bhagadatta",
+    "count": 156
+  },
+  {
+    "form": "Lady",
+    "count": 155
+  },
+  {
+    "form": "English",
+    "count": 155
+  },
+  {
+    "form": "Hindus",
+    "count": 155
+  },
+  {
+    "form": "Yuyudhana",
+    "count": 155
+  },
+  {
+    "form": "Strength",
+    "count": 154
+  },
+  {
+    "form": "Angiras",
+    "count": 154
+  },
+  {
+    "form": "Immortal",
+    "count": 154
+  },
+  {
+    "form": "Just",
+    "count": 154
+  },
+  {
+    "form": "Viswamitra",
+    "count": 154
+  },
+  {
+    "form": "Today",
+    "count": 153
+  },
+  {
+    "form": "Aryaman",
+    "count": 152
+  },
+  {
+    "form": "Well",
+    "count": 152
+  },
+  {
+    "form": "Amongst",
+    "count": 152
+  },
+  {
+    "form": "Sauti",
+    "count": 152
+  },
+  {
+    "form": "Excellent",
+    "count": 151
+  },
+  {
+    "form": "Yogins",
+    "count": 151
+  },
+  {
+    "form": "Seven",
+    "count": 150
+  },
+  {
+    "form": "Sankara",
+    "count": 150
+  },
+  {
+    "form": "Ashvatthama",
+    "count": 149
+  },
+  {
+    "form": "Two",
+    "count": 148
+  },
+  {
+    "form": "Kindly",
+    "count": 148
+  },
+  {
+    "form": "Lotus",
+    "count": 148
+  },
+  {
+    "form": "Destiny",
+    "count": 148
+  },
+  {
+    "form": "Saying",
+    "count": 148
+  },
+  {
+    "form": "Three",
+    "count": 147
+  },
+  {
+    "form": "Chandra",
+    "count": 147
+  },
+  {
+    "form": "Daitya",
+    "count": 147
+  },
+  {
+    "form": "Shakuni",
+    "count": 147
+  },
+  {
+    "form": "Wait",
+    "count": 146
+  },
+  {
+    "form": "Taking",
+    "count": 146
+  },
+  {
+    "form": "Sankhya",
+    "count": 146
+  },
+  {
+    "form": "Bliss",
+    "count": 145
+  },
+  {
+    "form": "Sini",
+    "count": 145
+  },
+  {
+    "form": "Chitrasena",
+    "count": 145
+  },
+  {
+    "form": "Parthas",
+    "count": 145
+  },
+  {
+    "form": "World",
+    "count": 144
+  },
+  {
+    "form": "Good",
+    "count": 144
+  },
+  {
+    "form": "Bay",
+    "count": 144
+  },
+  {
+    "form": "Yudhishthir",
+    "count": 144
+  },
+  {
+    "form": "Sudras",
+    "count": 144
+  },
+  {
+    "form": "Duryodhan",
+    "count": 143
+  },
+  {
+    "form": "Keshava",
+    "count": 143
+  },
+  {
+    "form": "Bhaga",
+    "count": 142
+  },
+  {
+    "form": "Sukra",
+    "count": 142
+  },
+  {
+    "form": "Sudars",
+    "count": 142
+  },
+  {
+    "form": "Soon",
+    "count": 141
+  },
+  {
+    "form": "Sir",
+    "count": 140
+  },
+  {
+    "form": "Age",
+    "count": 139
+  },
+  {
+    "form": "Cause",
+    "count": 139
+  },
+  {
+    "form": "Hanuman",
+    "count": 139
+  },
+  {
+    "form": "Intelligence",
+    "count": 138
+  },
+  {
+    "form": "Aswins",
+    "count": 138
+  },
+  {
+    "form": "Haris",
+    "count": 137
+  },
+  {
+    "form": "Make",
+    "count": 136
+  },
+  {
+    "form": "Bhishma's",
+    "count": 136
+  },
+  {
+    "form": "Saraswati",
+    "count": 135
+  },
+  {
+    "form": "Yogin",
+    "count": 135
+  },
+  {
+    "form": "Uma",
+    "count": 135
+  },
+  {
+    "form": "Which",
+    "count": 133
+  },
+  {
+    "form": "Krishna's",
+    "count": 133
+  },
+  {
+    "form": "Bathing",
+    "count": 133
+  },
+  {
+    "form": "Lomasa",
+    "count": 133
+  },
+  {
+    "form": "Jamadagni",
+    "count": 132
+  },
+  {
+    "form": "Karmas",
+    "count": 132
+  },
+  {
+    "form": "Wealth",
+    "count": 131
+  },
+  {
+    "form": "Passion",
+    "count": 131
+  },
+  {
+    "form": "Mahabharata",
+    "count": 131
+  },
+  {
+    "form": "Krita",
+    "count": 131
+  },
+  {
+    "form": "Astika",
+    "count": 131
+  },
+  {
+    "form": "Within",
+    "count": 130
+  },
+  {
+    "form": "True",
+    "count": 130
+  },
+  {
+    "form": "Celestial",
+    "count": 129
+  },
+  {
+    "form": "Will",
+    "count": 129
+  },
+  {
+    "form": "Vala",
+    "count": 128
+  },
+  {
+    "form": "Vaisyas",
+    "count": 128
+  },
+  {
+    "form": "Maheswara",
+    "count": 128
+  },
+  {
+    "form": "Yudhishthira's",
+    "count": 128
+  },
+  {
+    "form": "Among",
+    "count": 127
+  },
+  {
+    "form": "Fie",
+    "count": 127
+  },
+  {
+    "form": "Kundalini",
+    "count": 127
+  },
+  {
+    "form": "Kapila",
+    "count": 126
+  },
+  {
+    "form": "Maya",
+    "count": 126
+  },
+  {
+    "form": "Suka",
+    "count": 126
+  },
+  {
+    "form": "Unmanifest",
+    "count": 126
+  },
+  {
+    "form": "Singha",
+    "count": 126
+  },
+  {
+    "form": "Desire",
+    "count": 125
+  },
+  {
+    "form": "Yogis",
+    "count": 124
+  },
+  {
+    "form": "Vikarna",
+    "count": 124
+  },
+  {
+    "form": "Kalpa",
+    "count": 123
+  },
+  {
+    "form": "Ruru",
+    "count": 123
+  },
+  {
+    "form": "Somadatta",
+    "count": 123
+  },
+  {
+    "form": "Srutis",
+    "count": 123
+  },
+  {
+    "form": "Satwata",
+    "count": 123
+  },
+  {
+    "form": "Water",
+    "count": 122
+  },
+  {
+    "form": "Kichaka",
+    "count": 122
+  },
+  {
+    "form": "Srinjaya",
+    "count": 122
+  },
+  {
+    "form": "Besides",
+    "count": 121
+  },
+  {
+    "form": "Epic",
+    "count": 121
+  },
+  {
+    "form": "Bhurisravas",
+    "count": 121
+  },
+  {
+    "form": "Universal",
+    "count": 120
+  },
+  {
+    "form": "Yugas",
+    "count": 120
+  },
+  {
+    "form": "Prishata",
+    "count": 120
+  },
+  {
+    "form": "Order",
+    "count": 119
+  },
+  {
+    "form": "Bhava",
+    "count": 119
+  },
+  {
+    "form": "Kama",
+    "count": 119
+  },
+  {
+    "form": "Lakshmi",
+    "count": 119
+  },
+  {
+    "form": "Satyavati",
+    "count": 118
+  },
+  {
+    "form": "Still",
+    "count": 117
+  },
+  {
+    "form": "People",
+    "count": 117
+  },
+  {
+    "form": "Renunciation",
+    "count": 117
+  },
+  {
+    "form": "Dhaumya",
+    "count": 117
+  },
+  {
+    "form": "Desirous",
+    "count": 117
+  },
+  {
+    "form": "Twain",
+    "count": 117
+  },
+  {
+    "form": "Ruler",
+    "count": 116
+  },
+  {
+    "form": "Cha",
+    "count": 116
+  },
+  {
+    "form": "Pritha's",
+    "count": 116
+  },
+  {
+    "form": "Aryan",
+    "count": 115
+  },
+  {
+    "form": "Vasu",
+    "count": 115
+  },
+  {
+    "form": "Everything",
+    "count": 115
+  },
+  {
+    "form": "Kritavarma",
+    "count": 115
+  },
+  {
+    "form": "Prishata's",
+    "count": 115
+  },
+  {
+    "form": "Whom",
+    "count": 114
+  }
+]

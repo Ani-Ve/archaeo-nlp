@@ -1,0 +1,13 @@
+{
+  "deities": [
+    "Agni", "Indra", "Varuna", "Mitra", "Soma", "Rudra", "Vayu", "Vata",
+    "Marut", "Ashvin", "Aśvin", "Ushas", "Surya", "Savitar", "Brahmanaspati",
+    "Vishnu", "Viṣṇu", "Pushan", "Bhaga", "Dyaus", "Prithivi", "Sarasvati",
+    "Sarasvatī", "Aditi", "Daksha", "Yama", "Kubera", "Skanda", "Ganesha"
+  ],
+  "concepts": [
+    "sacrifice", "hymn", "rite", "oblation", "libation", "priest", "hotar",
+    "soma", "veda", "mantra", "deva", "asura", "brahman", "ṛta", "rta",
+    "immortal", "heaven", "earth", "dawn", "wealth", "glory", "praise"
+  ]
+}

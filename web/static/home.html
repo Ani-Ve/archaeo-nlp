@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Archaeo NLP</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <nav class="site-nav">
+        <a class="brand" href="/">Archaeo NLP</a>
+        <div class="nav-links">
+          <a href="/" class="active">Home</a>
+          <a href="/archaeo">Archaeology</a>
+          <a href="/vedas">Vedas</a>
+        </div>
+      </nav>
+
+      <header class="hero hero-home">
+        <div class="hero-copy">
+          <p class="eyebrow">Natural language processing</p>
+          <h1>Text tools for archaeology and sacred literature</h1>
+          <p class="lede">
+            Analyze excavation reports with domain-specific entity extraction, or
+            explore scraped Hindu Veda translations with search, statistics, and
+            term highlighting.
+          </p>
+        </div>
+      </header>
+
+      <section class="hub-grid">
+        <a class="hub-card" href="/archaeo">
+          <p class="hub-label">Archaeology</p>
+          <h2>Field &amp; lab reports</h2>
+          <p>
+            Classify document types, extract periods and artifacts, parse
+            radiocarbon and BCE/CE dates, and surface domain vocabulary.
+          </p>
+          <span class="hub-cta">Open analyzer →</span>
+        </a>
+        <a class="hub-card hub-card-vedas" href="/vedas">
+          <p class="hub-label">Sacred texts</p>
+          <h2>Hindu Vedas corpus</h2>
+          <p>
+            Browse Rig, Sama, Yajur, and Atharva translations from sacred-texts.com.
+            Search hymns, read full text, and run literary NLP statistics.
+          </p>
+          <span class="hub-cta">Browse corpus →</span>
+        </a>
+      </section>
+
+      <footer class="site-footer">
+        <p>
+          Veda source:
+          <a href="https://www.sacred-texts.com/hin/index.htm#vedas" target="_blank" rel="noopener"
+            >sacred-texts.com</a
+          >. Run <code>python scripts/scrape_vedas.py</code> to refresh local data.
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,11 @@
+[
+  "pottery", "sherd", "shard", "ceramic", "amphora", "vessel", "bowl", "jar",
+  "lithic", "flake", "blade", "biface", "handaxe", "microlith", "projectile point",
+  "arrowhead", "spear point", "scrapers", "core", "debitage",
+  "bead", "pendant", "figurine", "statuette", "idol", "amulet",
+  "coin", "seal", "stamp", "inscription", "ostracon", "tablet",
+  "bone tool", "antler", "shell midden", "midden", "hearth", "kiln",
+  "mortar", "pestle", "grindstone", "quern", "metate", "mano",
+  "burial", "inhumation", "cremation", "ossuary", "cist", "tumulus",
+  "structure", "posthole", "pit", "feature", "floor", "wall foundation"
+]

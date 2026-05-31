@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Archaeo NLP</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <nav class="site-nav">
+        <a class="brand" href="/">Archaeo NLP</a>
+        <div class="nav-links">
+          <a href="/">Home</a>
+          <a href="/archaeo" class="active">Archaeology</a>
+          <a href="/vedas">Vedas</a>
+        </div>
+      </nav>
+
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Archaeological text analysis</p>
+          <h1>Archaeo NLP</h1>
+          <p class="lede">
+            Paste excavation reports, survey notes, or field records. The pipeline
+            classifies the document, extracts entities, parses dates, and surfaces
+            domain vocabulary.
+          </p>
+        </div>
+        <div class="hero-badge" aria-hidden="true">
+          <span>NER</span>
+          <span>Dates</span>
+          <span>Classify</span>
+        </div>
+      </header>
+
+      <main class="layout">
+        <section class="panel input-panel">
+          <div class="panel-head">
+            <h2>Input text</h2>
+            <div class="sample-actions" id="sample-buttons"></div>
+          </div>
+          <textarea
+            id="input-text"
+            rows="10"
+            placeholder="Excavation at Sector B uncovered Neolithic pottery dated to 6200 cal BP..."
+          ></textarea>
+          <div class="actions">
+            <button id="analyze-btn" class="primary">Analyze text</button>
+            <button id="clear-btn" class="ghost" type="button">Clear</button>
+          </div>
+        </section>
+
+        <section class="panel results-panel" id="results-panel" hidden>
+          <div class="panel-head">
+            <h2>Analysis</h2>
+            <p id="status-line" class="status-line"></p>
+          </div>
+
+          <div class="result-grid">
+            <article class="card classification-card">
+              <h3>Document type</h3>
+              <p id="doc-type" class="doc-type"></p>
+              <div class="confidence-bar" aria-hidden="true">
+                <div id="confidence-fill" class="confidence-fill"></div>
+              </div>
+              <p id="confidence-label" class="meta"></p>
+              <ul id="score-list" class="score-list"></ul>
+            </article>
+
+            <article class="card">
+              <h3>Dates</h3>
+              <ul id="dates-list" class="chip-list"></ul>
+            </article>
+
+            <article class="card">
+              <h3>Key terms</h3>
+              <ul id="terms-list" class="chip-list"></ul>
+            </article>
+
+            <article class="card full-width locations-card">
+              <h3>Places → modern names</h3>
+              <div id="locations-list" class="locations-list"></div>
+            </article>
+          </div>
+
+          <article class="card full-width">
+            <h3>Highlighted text</h3>
+            <div id="highlighted-text" class="highlighted-text"></div>
+            <ul id="legend" class="legend"></ul>
+          </article>
+
+          <article class="card full-width">
+            <h3>Entities</h3>
+            <div id="entity-groups" class="entity-groups"></div>
+          </article>
+        </section>
+
+        <section class="panel empty-state" id="empty-state">
+          <p>Load a sample or paste archaeological text, then run analysis.</p>
+        </section>
+      </main>
+    </div>
+
+    <script src="/static/app.js"></script>
+  </body>
+</html>
